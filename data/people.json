@@ -6888,5 +6888,337 @@
     ],
     "features": [],
     "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "サトエリ"
+    ],
+    "id": "sato-eriko",
+    "name": "佐藤江梨子",
+    "kana": "さとうえりこ",
+    "en": "Eriko Sato",
+    "genre": "俳優・女優",
+    "status": "女優",
+    "retired": "現役",
+    "now": "タレントとしての露出は減ったが、女優としてNHK『あおぞらビール』や2026年3月放送の時代劇『眠狂四郎』などに出演",
+    "affiliations": "レディバード（元イエローキャブ）",
+    "achievements": "2000年代にグラビア・バラエティで活躍",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.nikkan-gendai.com/articles/view/geino/386794/2",
+        "label": "日刊ゲンダイ"
+      },
+      {
+        "url": "https://www.oricon.co.jp/prof/209854/drama/",
+        "label": "オリコン（ドラマ出演情報）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "yoshiki-risa",
+    "name": "吉木りさ",
+    "kana": "よしきりさ",
+    "en": "Risa Yoshiki",
+    "genre": "グラビアアイドル",
+    "status": "タレント",
+    "retired": "現役",
+    "now": "2024年に事務所を移籍し、タレントとして活動。2026年2月には演歌歌手・青山新とのイベントに出演した",
+    "affiliations": "リップ",
+    "achievements": "2010年代前半にグラビアで人気、アニメ『妖怪ウォッチ♪』主題歌を担当",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/list/persons/%E5%90%89%E6%9C%A8%E3%82%8A%E3%81%95",
+        "label": "東スポWEB（2026年2月）"
+      },
+      {
+        "url": "https://www.crank-in.net/gallery/person/15053/list/2",
+        "label": "クランクイン!（事務所移籍）"
+      }
+    ],
+    "features": [],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "ロイス"
+    ],
+    "id": "marco-reus",
+    "name": "マルコ・ロイス",
+    "kana": "まるころいす",
+    "en": "Marco Reus",
+    "genre": "サッカー",
+    "status": "現役続行（MLS）",
+    "retired": "現役",
+    "now": "ドルトムントで12シーズンを過ごしたのち、2024年からMLSのLAギャラクシーでプレー。2026年2月に2027年末までの契約延長を発表",
+    "affiliations": "ボルシアMG、ドルトムント、LAギャラクシー",
+    "achievements": "ドルトムントで公式戦429試合170得点、元ドイツ代表",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/20260301-la-galaxy-marco-reus/bltf343b21412ac0303",
+        "label": "GOAL（2026年3月1日）"
+      }
+    ],
+    "features": [
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "シャヒン"
+    ],
+    "id": "nuri-sahin",
+    "name": "ヌリ・シャヒン",
+    "kana": "ぬりしゃひん",
+    "en": "Nuri Şahin",
+    "genre": "サッカー",
+    "status": "監督",
+    "retired": 2022,
+    "now": "ドルトムント監督を経て、2025年9月からトルコのイスタンブール・バシャクシェヒルで監督を務めている",
+    "affiliations": "ドルトムント、レアル・マドリード、リバプール、ブレーメン、アンタルヤスポル",
+    "achievements": "2010-11シーズンにドルトムントでブンデスリーガ優勝",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.dailymercato.com/entraineur/nuri-sahin",
+        "label": "Daily Mercato（監督経歴）"
+      }
+    ],
+    "features": [
+      "overseas",
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "fukudome-kosuke",
+    "name": "福留孝介",
+    "kana": "ふくどめこうすけ",
+    "en": "Kosuke Fukudome",
+    "genre": "野球",
+    "status": "野球解説者",
+    "retired": 2022,
+    "now": "2022年に現役を引退し、野球解説者としてプロ野球中継などで解説している",
+    "affiliations": "中日、カブス、インディアンス、ホワイトソックス、阪神",
+    "achievements": "首位打者2回、2006年セ・リーグMVP、北京五輪・WBC日本代表",
+    "confirmed": "2025年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/tag/%e7%a6%8f%e7%95%99%e5%ad%9d%e4%bb%8b/",
+        "label": "BASEBALL KING（解説記事一覧）"
+      }
+    ],
+    "features": [
+      "overseas",
+      "koshien"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "icho-kaori",
+    "name": "伊調馨",
+    "kana": "いちょうかおり",
+    "en": "Kaori Icho",
+    "genre": "レスリング",
+    "status": "指導者",
+    "retired": "引退表明なし",
+    "now": "現役引退は表明していないが、指導者として活動。レスリング女子日本代表コーチに就任し、世界選手権でも選手を指導",
+    "affiliations": "ALSOK",
+    "achievements": "五輪4大会連続金メダル（2004〜2016年）",
+    "confirmed": "2025年9月",
+    "sources": [
+      {
+        "url": "https://www.nikkan-gendai.com/articles/view/sports/367074",
+        "label": "日刊ゲンダイ（女子代表コーチ就任）"
+      },
+      {
+        "url": "https://www.tokyo-sports.co.jp/list/persons/%E4%BC%8A%E8%AA%BF%E9%A6%A8",
+        "label": "東スポWEB（2025年9月・世界選手権）"
+      }
+    ],
+    "features": [
+      "olympic-medal"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "yamaguchi-shun",
+    "name": "山口俊",
+    "kana": "やまぐちしゅん",
+    "en": "Shun Yamaguchi",
+    "genre": "野球",
+    "status": "転身（飲食店経営）",
+    "retired": 2023,
+    "now": "2023年に現役を引退。六本木でちゃんこ鍋と大分料理の飲食店を経営している",
+    "affiliations": "横浜（DeNA）、巨人、ブルージェイズ",
+    "achievements": "2019年に最多勝・最多奪三振・最高勝率の投手三冠、NPB通算112セーブ",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.baseballchannel.jp/npb/299992/",
+        "label": "ベースボールチャンネル（2026年11月4日）"
+      },
+      {
+        "url": "https://sportiva.shueisha.co.jp/clm/baseball/npb/2024/04/11/yamaguchi_1/",
+        "label": "Sportiva（2024年4月）"
+      }
+    ],
+    "features": [
+      "career-change",
+      "draft1"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "オーフレイム"
+    ],
+    "id": "alistair-overeem",
+    "name": "アリスター・オーフレイム",
+    "kana": "ありすたーおーふれいむ",
+    "en": "Alistair Overeem",
+    "genre": "格闘家",
+    "status": "現役続行",
+    "retired": "現役",
+    "now": "PRIDE、K-1、UFCで活躍したのち、2026年12月24日に予定されている大会でボクシングの試合が組まれた",
+    "affiliations": "PRIDE、DREAM、K-1、UFC",
+    "achievements": "2010年K-1 WORLD GP優勝、DREAM・Strikeforceヘビー級王者",
+    "confirmed": "2026年12月（試合予定）",
+    "sources": [
+      {
+        "url": "https://www.espn.com/mma/fighter/_/id/5220971",
+        "label": "ESPN（Overeem-Manuwa戦の追加）"
+      }
+    ],
+    "features": [
+      "pride",
+      "k1",
+      "overseas"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "abe-hiroki",
+    "name": "安部裕葵",
+    "kana": "あべひろき",
+    "en": "Hiroki Abe",
+    "genre": "サッカー",
+    "status": "現役続行",
+    "retired": "現役",
+    "now": "鹿島からバルセロナに移籍し、主にBチームでプレー。浦和を経て、2026-27シーズンはJ2のFC今治に所属",
+    "affiliations": "鹿島、バルセロナB、浦和、FC今治",
+    "achievements": "2019年に鹿島からバルセロナへ移籍、日本代表",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.jleague.jp/player/1607183/?mode=pc",
+        "label": "Jリーグ公式（選手プロフィール）"
+      }
+    ],
+    "features": [
+      "overseas",
+      "prodigy"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "kawakami-kenshin",
+    "name": "川上憲伸",
+    "kana": "かわかみけんしん",
+    "en": "Kenshin Kawakami",
+    "genre": "野球",
+    "status": "野球解説者",
+    "retired": 2015,
+    "now": "野球解説者として活動し、CBCラジオの番組でコーナーを持つほか、YouTubeでも発信している",
+    "affiliations": "中日、ブレーブス",
+    "achievements": "2004年セ・リーグMVP・沢村賞、2006年最多勝",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://yutura.net/channel/90091/video/_bZQ24nwFk4/",
+        "label": "ユーチュラ（CBCラジオ竜党チャンネル・2026年1月）"
+      },
+      {
+        "url": "https://bunshun.jp/articles/-/37647",
+        "label": "文春オンライン（YouTubeチャンネル開設）"
+      }
+    ],
+    "features": [
+      "overseas"
+    ],
+    "era": "2000s"
   }
 ]
