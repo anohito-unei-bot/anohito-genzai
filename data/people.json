@@ -1,0 +1,5784 @@
+[
+ {
+  "id": "nakamura-shunsuke",
+  "name": "中村俊輔",
+  "kana": "なかむらしゅんすけ",
+  "en": "Shunsuke Nakamura",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2022,
+  "now": "日本代表コーチ（2026年4月就任）",
+  "affiliations": "横浜FM、レッジーナ、セルティック、エスパニョール、磐田、横浜FC",
+  "achievements": "国際Aマッチ98試合24得点、W杯2006・2010",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.jfa.jp/news/00036247/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "endo-yasuhito",
+  "name": "遠藤保仁",
+  "kana": "えんどうやすひと",
+  "en": "Yasuhito Endo",
+  "aliases": [
+   "ヤット"
+  ],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2023,
+  "now": "ガンバ大阪 ヘッドコーチ（2026-27シーズン〜）",
+  "affiliations": "横浜フリューゲルス、京都、G大阪、磐田",
+  "achievements": "国際Aマッチ152試合（歴代最多）",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/fixed/2186496.html",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "hasebe-makoto",
+  "name": "長谷部誠",
+  "kana": "はせべまこと",
+  "en": "Makoto Hasebe",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2024,
+  "now": "日本代表コーチ、フランクフルトII アシスタントコーチ",
+  "affiliations": "浦和、ヴォルフスブルク、ニュルンベルク、フランクフルト",
+  "achievements": "W杯3大会で主将（2010・2014・2018）",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/world/ger/20261126/2231668.html",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "nakamura-kengo",
+  "name": "中村憲剛",
+  "kana": "なかむらけんご",
+  "en": "Kengo Nakamura",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2020,
+  "now": "川崎フロンターレ ヘッドコーチ（2026/27シーズン〜）",
+  "affiliations": "川崎F",
+  "achievements": "",
+  "confirmed": "2026年",
+  "sources": [
+   {
+    "url": "https://www.jleague.jp/j-tano/3131/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "uchida-atsuto",
+  "name": "内田篤人",
+  "kana": "うちだあつと",
+  "en": "Atsuto Uchida",
+  "aliases": [
+   "ウッチー"
+  ],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2020,
+  "now": "なでしこジャパン コーチ（2026年5月就任）",
+  "affiliations": "鹿島、シャルケ、ウニオン・ベルリン",
+  "achievements": "国際Aマッチ74試合2得点",
+  "confirmed": "2026年5月",
+  "sources": [
+   {
+    "url": "https://www.jfa.jp/news/00036343/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "nanami-hiroshi",
+  "name": "名波浩",
+  "kana": "ななみひろし",
+  "en": "Hiroshi Nanami",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2008,
+  "now": "日本代表コーチ（2023年〜）",
+  "affiliations": "磐田、ヴェネツィア、C大阪、東京V",
+  "achievements": "国際Aマッチ67試合9得点、W杯1998",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/Japan-international-Hiroshi-nanami-20230117/blt286240002277c95d",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "1990s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "tamada-keiji",
+  "name": "玉田圭司",
+  "kana": "たまだけいじ",
+  "en": "Keiji Tamada",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": null,
+  "now": "名古屋グランパスU-21 監督（トップチームコーチ兼任）",
+  "affiliations": "柏、名古屋",
+  "achievements": "W杯2大会",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://kumanichi.com/articles/2024906",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "ichikawa-daisuke",
+  "name": "市川大祐",
+  "kana": "いちかわだいすけ",
+  "en": "Daisuke Ichikawa",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": null,
+  "now": "清水エスパルスユース 監督（2026シーズン〜）",
+  "affiliations": "清水",
+  "achievements": "",
+  "confirmed": "2026年",
+  "sources": [
+   {
+    "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shimizu-ichikawa/blt6e6e6a69a5d0e97a",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup",
+   "prodigy"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "makino-tomoaki",
+  "name": "槙野智章",
+  "kana": "まきのともあき",
+  "en": "Tomoaki Makino",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "監督",
+  "retired": 2022,
+  "now": "藤枝MYFC 監督（J2）",
+  "affiliations": "浦和 ほか",
+  "achievements": "",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.footballchannel.jp/2026/09/03/post1001880/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "okazaki-shinji",
+  "name": "岡崎慎司",
+  "kana": "おかざきしんじ",
+  "en": "Shinji Okazaki",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "監督",
+  "retired": 2024,
+  "now": "バサラ・マインツ（ドイツ6部）監督",
+  "affiliations": "清水、シュトゥットガルト、マインツ、レスター、ウエスカ、シント=トロイデン",
+  "achievements": "国際Aマッチ119試合、W杯3大会出場",
+  "confirmed": "2025年11月",
+  "sources": [
+   {
+    "url": "https://www.tv-tokyo.co.jp/sports/smp/articles/2025/11/040880.html",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup",
+   "overseas"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "miyamoto-tsuneyasu",
+  "name": "宮本恒靖",
+  "kana": "みやもとつねやす",
+  "en": "Tsuneyasu Miyamoto",
+  "aliases": [
+   "ツネ様"
+  ],
+  "genre": "サッカー",
+  "status": "協会・団体",
+  "retired": null,
+  "now": "日本サッカー協会（JFA）会長（2期目、2028年3月まで）",
+  "affiliations": "G大阪 ほか",
+  "achievements": "",
+  "confirmed": "2026年3月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/japan_other/20260329/2142778.html",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "matsui-daisuke",
+  "name": "松井大輔",
+  "kana": "まついだいすけ",
+  "en": "Daisuke Matsui",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "協会・団体",
+  "retired": 2024,
+  "now": "Fリーグ（日本フットサルトップリーグ）理事長",
+  "affiliations": "京都、ル・マン ほか欧州各国、Y.S.C.C.横浜",
+  "achievements": "南アフリカW杯出場",
+  "confirmed": "2024年（要更新）",
+  "sources": [
+   {
+    "url": "https://www.footballchannel.jp/?p=587603",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "ono-shinji",
+  "name": "小野伸二",
+  "kana": "おのしんじ",
+  "en": "Shinji Ono",
+  "aliases": [
+   "天才"
+  ],
+  "genre": "サッカー",
+  "status": "協会・団体",
+  "retired": 2023,
+  "now": "北海道コンサドーレ札幌 アンバサダー、Jリーグ特任理事",
+  "affiliations": "浦和、フェイエノールト、清水、札幌 ほか",
+  "achievements": "W杯3大会（1998・2002・2006）",
+  "confirmed": "2026年2月",
+  "sources": [
+   {
+    "url": "https://www.walkerplus.com/article/1323390/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup",
+   "prodigy"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "inamoto-junichi",
+  "name": "稲本潤一",
+  "kana": "いなもとじゅんいち",
+  "en": "Junichi Inamoto",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "クラブ関係",
+  "retired": 2024,
+  "now": "川崎フロンターレ FRO（2026年2月〜2027年1月）",
+  "affiliations": "G大阪、アーセナル、ガラタサライ、川崎F、南葛SC ほか",
+  "achievements": "2002年W杯で2得点",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/20260110-frontale-junichi-inamoto-fro/blt66cb44a3d7eef827",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "okubo-yoshito",
+  "name": "大久保嘉人",
+  "kana": "おおくぼよしと",
+  "en": "Yoshito Okubo",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "実業・クラブ経営",
+  "retired": 2021,
+  "now": "スペインで新クラブ「SOL NACIENTE FC」を設立（2026年9月始動）",
+  "affiliations": "C大阪、マジョルカ、神戸、川崎F ほか",
+  "achievements": "W杯2大会、J1最多191得点",
+  "confirmed": "2026年3月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/world/esp/20260308/2134302.html",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup",
+   "career-change"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "nakata-hidetoshi",
+  "name": "中田英寿",
+  "kana": "なかたひでとし",
+  "en": "Hidetoshi Nakata",
+  "aliases": [
+   "ヒデ"
+  ],
+  "genre": "サッカー",
+  "status": "実業・クラブ経営",
+  "retired": 2006,
+  "now": "JAPAN CRAFT SAKE COMPANY 代表（CRAFT SAKE WEEK主催）",
+  "affiliations": "平塚、ペルージャ、ローマ、パルマ、ボルトン ほか",
+  "achievements": "W杯3大会",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://serai.jp/event/1264935",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup",
+   "career-change"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "joao-felix",
+  "name": "ジョアン・フェリックス",
+  "kana": "じょあんふぇりっくす",
+  "en": "João Félix",
+  "aliases": [
+   "フェリックス"
+  ],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "アル・ナスル（サウジアラビア）でプレー。2025年夏に加入",
+  "affiliations": "ベンフィカ、アトレティコ、チェルシー、バルセロナ、ミラン",
+  "achievements": "ポルトガル代表（2026年W杯出場）",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.transferfeed.com/s/joao-felix-could-return-to-chelsea-due-to-contract-clause/5252",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "group": "",
+  "era": "2020s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "mason-greenwood",
+  "name": "メイソン・グリーンウッド",
+  "kana": "めいそんぐりーんうっど",
+  "en": "Mason Greenwood",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "フェネルバフチェ（トルコ）でプレー。2026年夏にマルセイユから移籍",
+  "affiliations": "マンチェスター・U、ヘタフェ、マルセイユ",
+  "achievements": "イングランド代表（1試合）",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.espn.com/soccer/player/_/id/276221",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "group": "",
+  "era": "2020s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "alexis-sanchez",
+  "name": "アレクシス・サンチェス",
+  "kana": "あれくしすさんちぇす",
+  "en": "Alexis Sánchez",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "CFモントリオール（MLS）でプレー。2026年8月に加入",
+  "affiliations": "ウディネーゼ、バルセロナ、アーセナル、マンチェスター・U、インテル、マルセイユ、セビージャ",
+  "achievements": "チリ代表 歴代最多168試合・最多51得点",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://en.cfmontreal.com/news/cf-montreal-signs-alexis-sanchez-as-a-designated-player",
+    "label": "情報源"
+   }
+  ],
+  "features": [],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "ansu-fati",
+  "name": "アンス・ファティ",
+  "kana": "あんすふぁてぃ",
+  "en": "Ansu Fati",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "モナコ（フランス）でプレー。2026年6月に完全移籍",
+  "affiliations": "バルセロナ、ブライトン",
+  "achievements": "スペイン代表",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://www.fcbarcelona.com/en/news/4528731/ansu-fati-joins-as-monaco",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "group": "",
+  "era": "2020s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "jesse-lingard",
+  "name": "ジェシー・リンガード",
+  "kana": "じぇしーりんがーど",
+  "en": "Jesse Lingard",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "コリンチャンス（ブラジル）でプレー。2026年3月に加入",
+  "affiliations": "マンチェスター・U、ウェストハム、ノッティンガム・F、FCソウル",
+  "achievements": "イングランド代表（2018年W杯4位）",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://www.vavel.com/en/data/jesse-lingard/bio/",
+    "label": "情報源"
+   }
+  ],
+  "features": [],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "dele-alli",
+  "name": "デレ・アリ",
+  "kana": "でれあり",
+  "en": "Dele Alli",
+  "aliases": [
+   "デレ・アリ",
+   "アリ"
+  ],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "所属先を探している（コモとの契約解除後、トッテナムで練習）",
+  "affiliations": "MKドンズ、トッテナム、エヴァートン、ベシクタシュ、コモ",
+  "achievements": "イングランド代表37試合",
+  "confirmed": "2026年3月（要更新）",
+  "sources": [
+   {
+    "url": "https://www.fcupdate.nl/voetbalnieuws/2026/03/dele-alli-traint-bij-spurs-terwijl-hij-naar-nieuwe-club-zoekt",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "kakitani-yoichiro",
+  "name": "柿谷曜一朗",
+  "kana": "かきたによういちろう",
+  "en": "Yoichiro Kakitani",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "解説・メディア",
+  "retired": 2024,
+  "now": "ヘアワックス「ロレッタ」のブランドアンバサダー（2026年11月就任）",
+  "affiliations": "C大阪、バーゼル、名古屋、徳島",
+  "achievements": "日本代表（2014年W杯）",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/release/20261119/2229570.html",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup",
+   "prodigy"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "kagawa-shinji",
+  "name": "香川真司",
+  "kana": "かがわしんじ",
+  "en": "Shinji Kagawa",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "セレッソ大阪でプレー（2026/27シーズン）",
+  "affiliations": "C大阪、ドルトムント、マンチェスター・U ほか",
+  "achievements": "日本代表97試合",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.jleague.jp/player/600064",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "honda-keisuke",
+  "name": "本田圭佑",
+  "kana": "ほんだけいすけ",
+  "en": "Keisuke Honda",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "FCジュロン（シンガポール）に所属。4人制大会「4v4」の主催やW杯解説も",
+  "affiliations": "名古屋、VVV、CSKAモスクワ、ミラン ほか",
+  "achievements": "日本代表98試合、W杯3大会連続ゴール",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/national/20260702/2180236.html",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup",
+   "overseas"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "inaba-atsunori",
+  "name": "稲葉篤紀",
+  "kana": "いなばあつのり",
+  "en": "Atsunori Inaba",
+  "aliases": [],
+  "genre": "野球",
+  "status": "指導者",
+  "retired": 2014,
+  "now": "北海道日本ハム 二軍監督",
+  "affiliations": "ヤクルト、日本ハム",
+  "achievements": "東京五輪で日本代表監督（金メダル）",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.jprime.jp/articles/print/43750",
+    "label": "情報源"
+   }
+  ],
+  "features": [],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "saito-yuki",
+  "name": "斎藤佑樹",
+  "kana": "さいとうゆうき",
+  "en": "Yuki Saito",
+  "aliases": [
+   "ハンカチ王子",
+   "佑ちゃん"
+  ],
+  "genre": "野球",
+  "status": "実業・クラブ経営",
+  "retired": 2021,
+  "now": "株式会社斎藤佑樹 代表。起業家として少年野球場づくりなど",
+  "affiliations": "日本ハム",
+  "achievements": "",
+  "confirmed": "時点不明（要更新）",
+  "sources": [
+   {
+    "url": "https://www.hokkaido-np.co.jp/article/1315812/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "koshien",
+   "draft1",
+   "career-change"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "matsuzaka-daisuke",
+  "name": "松坂大輔",
+  "kana": "まつざかだいすけ",
+  "en": "Daisuke Matsuzaka",
+  "aliases": [
+   "平成の怪物"
+  ],
+  "genre": "野球",
+  "status": "解説・メディア",
+  "retired": 2021,
+  "now": "野球評論家",
+  "affiliations": "西武、レッドソックス、メッツ、ソフトバンク、中日",
+  "achievements": "",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://www.setn.com/klist/15592",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "koshien",
+   "draft1"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "sugiya-kenshi",
+  "name": "杉谷拳士",
+  "kana": "すぎやけんし",
+  "en": "Kenshi Sugiya",
+  "aliases": [],
+  "genre": "野球",
+  "status": "現役続行",
+  "retired": 2022,
+  "now": "米国「バナナボール」のサバンナ・バナナズで2027年から現役復帰",
+  "affiliations": "日本ハム",
+  "achievements": "",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://www.baseballchannel.jp/npb/299269/",
+    "label": "情報源"
+   }
+  ],
+  "features": [],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "watanabe-yuta",
+  "name": "渡邊雄太",
+  "kana": "わたなべゆうた",
+  "en": "Yuta Watanabe",
+  "aliases": [
+   "渡辺雄太"
+  ],
+  "genre": "バスケットボール",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "千葉ジェッツでプレー（2024年にNBAから移籍）",
+  "affiliations": "グリズリーズ、ラプターズ、ネッツ、サンズ、千葉J",
+  "achievements": "NBA日本人最長の6シーズン",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://yutura.net/channel/76801/video/uI9Yk9Z6SnU/",
+    "label": "情報源"
+   }
+  ],
+  "features": [],
+  "group": "",
+  "era": "2020s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "jeremy-lin",
+  "name": "ジェレミー・リン",
+  "kana": "じぇれみーりん",
+  "en": "Jeremy Lin",
+  "aliases": [
+   "リンサニティ"
+  ],
+  "genre": "バスケットボール",
+  "status": "解説・メディア",
+  "retired": 2025,
+  "now": "ESPNのNBAアナリスト（2026-27シーズン〜）",
+  "affiliations": "ウォリアーズ、ニックス、ロケッツ、レイカーズ、ネッツ、ラプターズ ほか",
+  "achievements": "2019年NBA優勝（ラプターズ）",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://focustaiwan.tw/sports/202610160005",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "ben-simmons",
+  "name": "ベン・シモンズ",
+  "kana": "べんしもんず",
+  "en": "Ben Simmons",
+  "aliases": [],
+  "genre": "バスケットボール",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "キングスと1年契約でNBA復帰。その後、右アキレス腱断裂で手術",
+  "affiliations": "76ers、ネッツ、クリッパーズ、キングス",
+  "achievements": "オールスター3回",
+  "confirmed": "2026年秋",
+  "sources": [
+   {
+    "url": "https://www.cbssports.com/nba/players/2202822/ben-simmons/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "dwight-howard",
+  "name": "ドワイト・ハワード",
+  "kana": "どわいとはわーど",
+  "en": "Dwight Howard",
+  "aliases": [],
+  "genre": "バスケットボール",
+  "status": "その他",
+  "retired": 2026,
+  "now": "2026年3月に引退を表明。その後ジョージアのクラブで短期間プレーし、10月に競技を終えたと報道",
+  "affiliations": "マジック、レイカーズ、ロケッツ、ホークス ほか",
+  "achievements": "バスケットボール殿堂入り（2025年）",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://www.eurohoops.net/en/others/2023075/dwight-howard-retires-after-two-games-in-georgia/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "derrick-rose",
+  "name": "デリック・ローズ",
+  "kana": "でりっくろーず",
+  "en": "Derrick Rose",
+  "aliases": [],
+  "genre": "バスケットボール",
+  "status": "その他",
+  "retired": 2024,
+  "now": "ブルズが背番号1を永久欠番に（2026年1月）。NBA 2K27の表紙に起用",
+  "affiliations": "ブルズ、ニックス、キャバリアーズ、ピストンズ、ウルブズ、グリズリーズ",
+  "achievements": "2011年MVP",
+  "confirmed": "2026年",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/chicago/news/chicago-bulls-derrick-rose-jersey-retirement-united-center",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "russell-westbrook",
+  "name": "ラッセル・ウエストブルック",
+  "kana": "らっせるうえすとぶるっく",
+  "en": "Russell Westbrook",
+  "aliases": [
+   "ウェストブルック"
+  ],
+  "genre": "バスケットボール",
+  "status": "その他",
+  "retired": 2026,
+  "now": "2026年8月にNBA引退を発表",
+  "affiliations": "サンダー、ロケッツ、ウィザーズ、レイカーズ、キングス ほか",
+  "achievements": "2017年MVP、トリプルダブル歴代最多",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://abcnews.com/Sports/wireStory/russell-westbrook-retires-nba-farewell-video-narrated-michael-135590645",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "kojima-yoshio",
+  "name": "小島よしお",
+  "kana": "こじまよしお",
+  "en": "Yoshio Kojima",
+  "aliases": [
+   "そんなの関係ねぇ"
+  ],
+  "genre": "お笑い芸人",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "子ども向けライブとYouTube「おっぱっぴー小学校」を中心に全国で営業",
+  "affiliations": "サンミュージック",
+  "achievements": "2007年「そんなの関係ねぇ」が流行語大賞ノミネート",
+  "confirmed": "2026年1月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/list/persons/%E5%B0%8F%E5%B3%B6%E3%82%88%E3%81%97%E3%81%8A",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2000s"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "dandy-sakano",
+  "name": "ダンディ坂野",
+  "kana": "だんでぃさかの",
+  "en": "Dandy Sakano",
+  "aliases": [
+   "ゲッツ"
+  ],
+  "genre": "お笑い芸人",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "「ゲッツ!」でCM出演を続け、契約本数は事務所でトップ",
+  "affiliations": "サンミュージック",
+  "achievements": "「ゲッツ!」",
+  "confirmed": "2025年11月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/list/persons/%E3%83%80%E3%83%B3%E3%83%87%E3%82%A3%E5%9D%82%E9%87%8E",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2000s"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "moody-katsuyama",
+  "name": "ムーディ勝山",
+  "kana": "むーでぃかつやま",
+  "en": "Moody Katsuyama",
+  "aliases": [
+   "右から左へ"
+  ],
+  "genre": "お笑い芸人",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "イベント出演などで活動。2026年4月は那須ハイランドパークの愛犬イベントにゲスト出演",
+  "affiliations": "—",
+  "achievements": "「右から左へ受け流す」",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://bestcalendar.jp/press/119448",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2000s"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "yasumura",
+  "name": "とにかく明るい安村",
+  "kana": "とにかくあかるいやすむら",
+  "en": "Tonikaku Akarui Yasumura",
+  "aliases": [
+   "安村"
+  ],
+  "genre": "お笑い芸人",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "海外でも活動。外務省「たびレジ」サポーターに委嘱（2026年7月）",
+  "affiliations": "—",
+  "achievements": "英国のオーディション番組に出演",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_03959.html",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2010s"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "hiroshi",
+  "name": "ヒロシ",
+  "kana": "ひろし",
+  "en": "Hiroshi",
+  "aliases": [
+   "ヒロシです"
+  ],
+  "genre": "お笑い芸人",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "ソロキャンプ番組（BS-TBS『ヒロシのぼっちキャンプ』など）に出演",
+  "affiliations": "—",
+  "achievements": "「ヒロシです。」",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.oricon.co.jp/news/2472243/full/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2000s"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "goto-maki",
+  "name": "後藤真希",
+  "kana": "ごとうまき",
+  "en": "Maki Goto",
+  "aliases": [
+   "ゴマキ"
+  ],
+  "genre": "アイドル",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "ソロで活動。2026年はTIF出演、鈴木亜美とのツアー、スキンケアブランド立ち上げなど",
+  "affiliations": "モーニング娘。（2002年卒業）",
+  "achievements": "「LOVEマシーン」など",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://natalie.mu/music/news/675487",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "morning-musume",
+   "2000s"
+  ],
+  "group": "モーニング娘。",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "takahashi-minami",
+  "name": "高橋みなみ",
+  "kana": "たかはしみなみ",
+  "en": "Minami Takahashi",
+  "aliases": [
+   "たかみな"
+  ],
+  "genre": "アイドル",
+  "status": "その他",
+  "retired": 2016,
+  "now": "大学の客員教授に就任（2026年）",
+  "affiliations": "AKB48",
+  "achievements": "AKB48の初代総監督",
+  "confirmed": "2026年3月",
+  "sources": [
+   {
+    "url": "https://www.jprime.jp/list/tag/%E9%AB%98%E6%A9%8B%E3%81%BF%E3%81%AA%E3%81%BF",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "akb48",
+   "2010s"
+  ],
+  "group": "AKB48",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "michishige-sayumi",
+  "name": "道重さゆみ",
+  "kana": "みちしげさゆみ",
+  "en": "Sayumi Michishige",
+  "aliases": [
+   "さゆ"
+  ],
+  "genre": "アイドル",
+  "status": "芸能活動終了（一般の方）",
+  "retired": 2025,
+  "now": "2025年夏のコンサートツアーをもって芸能活動を終了（本人発表）",
+  "affiliations": "モーニング娘。",
+  "achievements": "モーニング娘。8代目リーダー",
+  "confirmed": "2025年1月（発表）",
+  "sources": [
+   {
+    "url": "https://www.oricon.co.jp/news/2364721/full/",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "morning-musume",
+   "retired"
+  ],
+  "group": "モーニング娘。",
+  "era": "2010s",
+  "featured": false,
+  "private": true,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "kojima-ruriko",
+  "name": "小島瑠璃子",
+  "kana": "こじまるりこ",
+  "en": "Ruriko Kojima",
+  "aliases": [
+   "こじるり"
+  ],
+  "genre": "タレント",
+  "status": "実業・クラブ経営",
+  "retired": "現役",
+  "now": "個人事務所「株式会社USAGI」を設立して芸能活動を再開。お茶の専門店も運営",
+  "affiliations": "ホリプロ（2023年まで）",
+  "achievements": "",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/gossip/2026/09/18/0020833554.shtml",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "2010s"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "rola",
+  "name": "ローラ",
+  "kana": "ろーら",
+  "en": "Rola",
+  "aliases": [],
+  "genre": "タレント",
+  "status": "転身（俳優・農業など）",
+  "retired": "現役",
+  "now": "自身のブランド「StudioR330」を終了。拠点を日本に移し、新潟で農業に取り組む",
+  "affiliations": "—",
+  "achievements": "",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://www.crank-in.net/person/12916",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "career-change",
+   "2010s"
+  ],
+  "group": "",
+  "era": "2010s",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "suzanne",
+  "name": "スザンヌ",
+  "kana": "すざんぬ",
+  "en": "Suzanne",
+  "aliases": [],
+  "genre": "タレント",
+  "status": "実業・クラブ経営",
+  "retired": "現役",
+  "now": "熊本市の元旅館を改装した「KAWACHI BASE-龍栄荘-」のオーナー",
+  "affiliations": "—",
+  "achievements": "",
+  "confirmed": "2024年12月（要更新）",
+  "sources": [
+   {
+    "url": "https://kumanichi.com/articles/1641493",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "career-change",
+   "2000s"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "horikita-maki",
+  "name": "堀北真希",
+  "kana": "ほりきたまき",
+  "en": "Maki Horikita",
+  "aliases": [],
+  "genre": "タレント",
+  "status": "芸能活動終了（一般の方）",
+  "retired": 2017,
+  "now": "2017年2月末で芸能界を引退（本人・事務所発表）",
+  "affiliations": "スウィートパワー",
+  "achievements": "連続テレビ小説『梅ちゃん先生』主演",
+  "confirmed": "2017年3月（発表）",
+  "sources": [
+   {
+    "url": "https://mdpr.jp/news/detail/1667463",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "retired",
+   "2000s"
+  ],
+  "group": "",
+  "era": "2000s",
+  "featured": false,
+  "private": true,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "id": "yamaguchi-momoe",
+  "name": "山口百恵",
+  "kana": "やまぐちももえ",
+  "en": "Momoe Yamaguchi",
+  "aliases": [],
+  "genre": "タレント",
+  "status": "芸能活動終了（一般の方）",
+  "retired": 1980,
+  "now": "1980年10月の日本武道館公演を最後に引退",
+  "affiliations": "ホリプロ",
+  "achievements": "「いい日旅立ち」「秋桜」など",
+  "confirmed": "1980年10月",
+  "sources": [
+   {
+    "url": "https://www.sonymusic.co.jp/artist/MomoeYamaguchi/info/407184",
+    "label": "情報源"
+   }
+  ],
+  "features": [
+   "retired"
+  ],
+  "group": "",
+  "era": "showa",
+  "featured": false,
+  "private": true,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-02"
+ },
+ {
+  "aliases": [
+   "間違いない"
+  ],
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "nagai-hidekazu",
+  "name": "長井秀和",
+  "kana": "ながいひでかず",
+  "en": "Hidekazu Nagai",
+  "genre": "お笑い芸人",
+  "status": "転身（政治家）",
+  "retired": "現役",
+  "now": "東京都西東京市の市議会議員。2022年12月の市議選に無所属で立候補し、最多得票で初当選（任期は2027年1月まで）",
+  "affiliations": "西東京市議会（無所属）",
+  "achievements": "「間違いない!」のフレーズで2000年代にブレイク",
+  "confirmed": "2022年12月（市議選の結果）",
+  "sources": [
+   {
+    "url": "https://go2senkyo.com/news/detail/r-22366-43134-a",
+    "label": "選挙ドットコム（2022年12月26日）"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "career-change",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "グ〜",
+   "グー"
+  ],
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "edo-harumi",
+  "name": "エド・はるみ",
+  "kana": "えどはるみ",
+  "en": "Harumi Edo",
+  "genre": "お笑い芸人",
+  "status": "学び直し・講演",
+  "retired": "現役",
+  "now": "筑波大学大学院の博士課程に在学して研究を続けながら、講演や商品開発などで活動",
+  "affiliations": "—",
+  "achievements": "2008年「グ〜!」が流行語大賞",
+  "confirmed": "2024年11月",
+  "sources": [
+   {
+    "url": "https://www.pref.kanagawa.jp/osirase/4310/shougaku/special/interview05.html",
+    "label": "神奈川県『学びのススメ』インタビュー（2024年11月12日）"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "career-change",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "木村卓寛",
+   "天津・木村",
+   "エロ詩吟"
+  ],
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "tenshin-kimura",
+  "name": "天津木村",
+  "kana": "てんしんきむら",
+  "en": "Tenshin Kimura",
+  "genre": "お笑い芸人",
+  "status": "地方移住",
+  "retired": "現役",
+  "now": "2021年4月に岩手県へ移住して芸人活動を継続。それ以前からロケバス運転手の仕事も兼業していた",
+  "affiliations": "天津（コンビ）",
+  "achievements": "2008年「エロ詩吟」でブレイク",
+  "confirmed": "最終確認できた公開活動は2021年3月（移住の報道）",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/list/persons/%E5%A4%A9%E6%B4%A5%E6%9C%A8%E6%9D%91",
+    "label": "東スポWEB（2021年3月13日）"
+   },
+   {
+    "url": "https://www.daily.co.jp/gossip/2020/07/24/0013539726.shtml",
+    "label": "デイリースポーツ（2020年7月24日）"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "バロテッリ",
+   "スーパーマリオ"
+  ],
+  "group": "",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "id": "mario-balotelli",
+  "name": "マリオ・バロテッリ",
+  "kana": "まりおばろてっり",
+  "en": "Mario Balotelli",
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "UAE2部リーグのアル・イッティファークに加入（2026年1月）。キャリアで初めてAFC管轄のリーグでプレー",
+  "affiliations": "インテル、マンチェスター・C、ミラン、リヴァプール、ニース、マルセイユ、アダナ・デミルスポル ほか",
+  "achievements": "イタリア代表、EURO2012準決勝でドイツから2得点",
+  "confirmed": "2026年1月",
+  "sources": [
+   {
+    "url": "https://www.footballchannel.jp/2026/01/18/post837945/",
+    "label": "フットボールチャンネル（2026年1月18日）"
+   }
+  ],
+  "features": [
+   "prodigy",
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "ボージャン",
+   "ボヤン"
+  ],
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "bojan-krkic",
+  "name": "ボージャン・クルキッチ",
+  "kana": "ぼーじゃんくるきっち",
+  "en": "Bojan Krkić",
+  "genre": "サッカー",
+  "status": "クラブ関係",
+  "retired": 2023,
+  "now": "古巣バルセロナのスポーツ部門にフットボールエリア・コーディネーターとして入閣（2023年9月）。ラ・マシア出身選手のフォロー役",
+  "affiliations": "バルセロナ、ローマ、ミラン、アヤックス、ストーク、モントリオール、ヴィッセル神戸",
+  "achievements": "17歳でバルセロナのトップチームデビュー",
+  "confirmed": "2023年9月",
+  "sources": [
+   {
+    "url": "https://web.gekisaka.jp/news/world/detail/?391982-391982-fl",
+    "label": "ゲキサカ（2023年9月）"
+   }
+  ],
+  "features": [
+   "prodigy",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "パト"
+  ],
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "alexandre-pato",
+  "name": "アレシャンドレ・パト",
+  "kana": "あれしゃんどれぱと",
+  "en": "Alexandre Pato",
+  "genre": "サッカー",
+  "status": "引退",
+  "retired": 2025,
+  "now": "35歳で現役引退を表明（伊ガゼッタ・デッロ・スポルト紙のインタビュー）。今後はクラブの役員やオーナーに関心があると語った",
+  "affiliations": "インテルナシオナル、ミラン、コリンチャンス、サンパウロ、チェルシー、ビジャレアル、天津天海、オーランドシティ",
+  "achievements": "ブラジル代表、北京五輪銅メダル",
+  "confirmed": "2025年",
+  "sources": [
+   {
+    "url": "https://pt.soccerway.com/noticias/futebol-serie-a-alexandre-pato-anuncia-fim-da-carreira-quero-ver-o-meu-filho-crescer/WhbCkMM6",
+    "label": "Soccerway（ポルトガル語）"
+   }
+  ],
+  "features": [
+   "prodigy",
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "怪物"
+  ],
+  "group": "",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "id": "hirayama-sota",
+  "name": "平山相太",
+  "kana": "ひらやまそうた",
+  "en": "Sota Hirayama",
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2017,
+  "now": "仙台大学サッカー部の監督（2024年〜）。専任講師として授業も担当",
+  "affiliations": "国見高、筑波大、ヘラクレス、FC東京、仙台",
+  "achievements": "高校選手権で通算最多得点（当時）、アテネ五輪出場",
+  "confirmed": "2024年11月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/japan_other/20241114/1954793.html",
+    "label": "サッカーキング（2024年11月14日）"
+   },
+   {
+    "url": "https://sports.yahoo.co.jp/official/detail/2026072300023-spnaviow",
+    "label": "仙台大学（2026年7月23日）"
+   }
+  ],
+  "features": [
+   "prodigy",
+   "career-change",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "ももち"
+  ],
+  "group": "Berryz工房",
+  "featured": false,
+  "private": true,
+  "deceased": null,
+  "id": "tsugunaga-momoko",
+  "name": "嗣永桃子",
+  "kana": "つぐながももこ",
+  "en": "Momoko Tsugunaga",
+  "genre": "アイドル",
+  "status": "芸能活動終了（一般の方）",
+  "retired": 2017,
+  "now": "2017年6月30日のライブをもってカントリー・ガールズとハロー!プロジェクトを卒業し、芸能界を引退（本人発表）",
+  "affiliations": "Berryz工房、カントリー・ガールズ（ハロー!プロジェクト）",
+  "achievements": "",
+  "confirmed": "2017年6月（引退）",
+  "sources": [
+   {
+    "url": "https://mdpr.jp/news/1631882",
+    "label": "モデルプレス（2016年11月5日）"
+   }
+  ],
+  "features": [
+   "retired",
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "ポニョ"
+  ],
+  "group": "",
+  "featured": false,
+  "private": true,
+  "deceased": null,
+  "id": "ohashi-nozomi",
+  "name": "大橋のぞみ",
+  "kana": "おおはしのぞみ",
+  "en": "Nozomi Ohashi",
+  "genre": "元子役",
+  "status": "芸能活動終了（一般の方）",
+  "retired": 2012,
+  "now": "2012年3月末で芸能界を引退",
+  "affiliations": "藤岡藤巻と大橋のぞみ",
+  "achievements": "『崖の上のポニョ』主題歌で紅白歌合戦出場（2008年）",
+  "confirmed": "2012年3月（引退）",
+  "sources": [
+   {
+    "url": "https://ciatr.jp/topics/333057",
+    "label": "ciatr（2025年8月22日更新）"
+   }
+  ],
+  "features": [
+   "retired",
+   "child-actor",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "aliases": [
+   "ビーチの妖精"
+  ],
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "asao-miwa",
+  "name": "浅尾美和",
+  "kana": "あさおみわ",
+  "en": "Miwa Asao",
+  "genre": "バレーボール",
+  "status": "解説・メディア",
+  "retired": 2012,
+  "now": "2012年に現役引退。タレントとして活動し、ビーチバレーの解説やコメンテーターも務める",
+  "affiliations": "—",
+  "achievements": "2000年代に“ビーチの妖精”としてビーチバレー人気をけん引",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/general/2026/04/21/0020268816.shtml",
+    "label": "デイリースポーツ（2026年4月21日）"
+   },
+   {
+    "url": "https://bunshun.jp/articles/-/42197",
+    "label": "文春オンライン"
+   }
+  ],
+  "features": [
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-03",
+  "added": "2026-12-03"
+ },
+ {
+  "group": "",
+  "featured": true,
+  "private": false,
+  "deceased": null,
+  "id": "eden-hazard",
+  "name": "エデン・アザール",
+  "kana": "えでんあざーる",
+  "en": "Eden Hazard",
+  "aliases": [
+   "アザール"
+  ],
+  "genre": "サッカー",
+  "status": "引退",
+  "retired": 2023,
+  "now": "2023年10月、32歳で現役引退を自身のSNSで表明。2026年2月のインタビューでは、週末に試合をする程度のシンプルな生活を送っていると語った",
+  "affiliations": "リール、チェルシー、レアル・マドリード",
+  "achievements": "ベルギー代表126試合33得点、プレミアリーグ年間最優秀選手",
+  "confirmed": "2026年2月",
+  "sources": [
+   {
+    "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/belgium-hazard-20231011/blt2e668cc9771beadc",
+    "label": "GOAL（2023年10月）"
+   },
+   {
+    "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/20260216-eden-hazard/blt6a0dcc2ffb041ce8",
+    "label": "GOAL（2026年2月16日）"
+   }
+  ],
+  "features": [
+   "world-cup"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "paul-pogba",
+  "name": "ポール・ポグバ",
+  "kana": "ぽーるぽぐば",
+  "en": "Paul Pogba",
+  "aliases": [
+   "ポグバ"
+  ],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "モナコ（フランス）に所属。出場停止処分が明けた2025年夏に2年契約で加入したが、負傷が続き、2026年4月に途中出場で復帰した",
+  "affiliations": "マンチェスター・U、ユヴェントス、モナコ",
+  "achievements": "2018年W杯優勝（フランス代表）",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://www.foxsports.com/articles/soccer/paul-pogba-provides-update-on-monaco-future-as-ligue-1-club-prepares-to-activate-ansu-fati-buy-option",
+    "label": "FOX Sports（2026年4月11日）"
+   },
+   {
+    "url": "https://www.soccer-king.jp/news/world/fra/20260226/2130682.html",
+    "label": "サッカーキング（2026年2月26日）"
+   }
+  ],
+  "features": [
+   "world-cup"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "shimabukuro-yosuke",
+  "name": "島袋洋奨",
+  "kana": "しまぶくろようすけ",
+  "en": "Yosuke Shimabukuro",
+  "aliases": [
+   "琉球トルネード"
+  ],
+  "genre": "野球",
+  "status": "指導者",
+  "retired": 2019,
+  "now": "母校・興南高校で事務職員として勤務しながら、2021年2月から野球部のコーチとして投手を指導",
+  "affiliations": "興南高、中央大、ソフトバンク",
+  "achievements": "2010年に興南高のエースとして甲子園春夏連覇",
+  "confirmed": "2024年1月",
+  "sources": [
+   {
+    "url": "https://ryukyushimpo.jp/tag/%E5%B3%B6%E8%A2%8B%E6%B4%8B%E5%A5%A8",
+    "label": "琉球新報（2024年1月10日ほか）"
+   },
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/baseball/hs_other/2021/05/09/post_31/",
+    "label": "Sportiva（2021年5月9日）"
+   }
+  ],
+  "features": [
+   "koshien",
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "tsujiuchi-takanobu",
+  "name": "辻内崇伸",
+  "kana": "つじうちたかのぶ",
+  "en": "Takanobu Tsujiuchi",
+  "aliases": [],
+  "genre": "野球",
+  "status": "転身（会社員）",
+  "retired": 2013,
+  "now": "秋田県の警備会社「ALSOK秋田」で現金輸送などの業務に従事。引退後は女子プロ野球のコーチ・監督も務めた",
+  "affiliations": "大阪桐蔭高、巨人",
+  "achievements": "高校時代に最速156km、2005年高校生ドラフト1巡目で巨人入団",
+  "confirmed": "2024年5月",
+  "sources": [
+   {
+    "url": "https://number.bunshun.jp/articles/-/861608",
+    "label": "Number Web（2024年5月13日）"
+   }
+  ],
+  "features": [
+   "koshien",
+   "draft1",
+   "career-change"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "morimoto-takayuki",
+  "name": "森本貴幸",
+  "kana": "もりもとたかゆき",
+  "en": "Takayuki Morimoto",
+  "aliases": [
+   "怪物"
+  ],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2024,
+  "now": "2024年10月に現役引退を表明し、指導者の道へ。引退前は台湾のクラブで選手兼U-18コーチを務めていた",
+  "affiliations": "東京V、カターニア、ノヴァーラ、千葉、川崎F、福岡、台中FUTURO ほか",
+  "achievements": "15歳でJ1デビュー（当時最年少）、日本代表10試合3得点",
+  "confirmed": "2024年10月",
+  "sources": [
+   {
+    "url": "https://web.gekisaka.jp/relatedarticle/news?player_id=31893",
+    "label": "ゲキサカ（2024年10月10日）"
+   }
+  ],
+  "features": [
+   "prodigy",
+   "japan-national",
+   "world-cup",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "nezumi-senpai",
+  "name": "鼠先輩",
+  "kana": "ねずみせんぱい",
+  "en": "Nezumi Senpai",
+  "aliases": [
+   "ぽっぽぽぽぽぽぽ",
+   "六本木"
+  ],
+  "genre": "歌手・ミュージシャン",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "2009年に一度引退したのち、2022年に活動を再開。新曲を自作で発表し、イベント出演やインタビューで活動",
+  "affiliations": "—",
+  "achievements": "2008年『六本木～GIROPPON～』でブレイク",
+  "confirmed": "2025年",
+  "sources": [
+   {
+    "url": "https://www.jprime.jp/articles/print/24296",
+    "label": "週刊女性PRIME"
+   },
+   {
+    "url": "https://bunshun.jp/articles/-/82723",
+    "label": "文春オンライン（2025年）"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "sugichan",
+  "name": "スギちゃん",
+  "kana": "すぎちゃん",
+  "en": "Sugi-chan",
+  "aliases": [
+   "ワイルドだろぉ"
+  ],
+  "genre": "お笑い芸人",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "バラエティや情報番組へのゲスト出演を続けている（2026年8月、テレビ東京『よじごじDays』に出演）",
+  "affiliations": "サンミュージック",
+  "achievements": "「ワイルドだろぉ」が2012年の流行語大賞年間大賞",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202608/24481_202608061540.html",
+    "label": "テレビ東京 番組表（2026年8月6日）"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "freddy-adu",
+  "name": "フレディ・アドゥ",
+  "kana": "ふれでぃあどぅ",
+  "en": "Freddy Adu",
+  "aliases": [
+   "アドゥー",
+   "ペレ二世"
+  ],
+  "genre": "サッカー",
+  "status": "所属なし",
+  "retired": "現役",
+  "now": "2021年にスウェーデンのクラブを離れて以降、所属クラブなし。2022年には復帰を目指してトライアルに参加したい意向を語っていた",
+  "affiliations": "D.C.ユナイテッド、ベンフィカ、モナコ ほか多数",
+  "achievements": "14歳でMLSデビュー、元アメリカ代表",
+  "confirmed": "最終確認できた公開活動は2022年（本人インタビュー）",
+  "sources": [
+   {
+    "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/adu-usa/blte8ba51a92ef9f4b8",
+    "label": "GOAL"
+   }
+  ],
+  "features": [
+   "prodigy",
+   "2000s"
+  ],
+  "era": "2000s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "nakajima-shoya",
+  "name": "中島翔哉",
+  "kana": "なかじましょうや",
+  "en": "Shoya Nakajima",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "ポルトガルのポルティモネンセに加入（2026年8月）。同クラブへの在籍は3度目。2026年6月に浦和を契約満了で退団していた",
+  "affiliations": "東京V、FC東京、ポルティモネンセ、アル・ドゥハイル、ポルト、アンタルヤスポル、浦和",
+  "achievements": "日本代表19試合5得点、リオ五輪で背番号10",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/world/world_other/20260805/2189874.html",
+    "label": "サッカーキング（2026年8月5日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "overseas",
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "james-rodriguez",
+  "name": "ハメス・ロドリゲス",
+  "kana": "はめすろどりげす",
+  "en": "James Rodríguez",
+  "aliases": [
+   "ハメス"
+  ],
+  "genre": "サッカー",
+  "status": "所属なし",
+  "retired": "現役",
+  "now": "2026年2月にMLSのミネソタ・ユナイテッドに短期契約で加入したが、7月に延長オプションが行使されず退団。新天地を探している",
+  "affiliations": "ポルト、モナコ、レアル・マドリード、バイエルン、エヴァートン、サンパウロ、レオン、ミネソタ ほか",
+  "achievements": "2014年W杯得点王、コロンビア代表",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/world/world_other/20260722/2186302.html",
+    "label": "サッカーキング（2026年7月22日）"
+   }
+  ],
+  "features": [
+   "world-cup",
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "hyokkorihan",
+  "name": "ひょっこりはん",
+  "kana": "ひょっこりはん",
+  "en": "Hyokkorihan",
+  "aliases": [],
+  "genre": "お笑い芸人",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "商業施設などのイベントでネタを披露する活動を続けている",
+  "affiliations": "吉本興業",
+  "achievements": "2018年に“ひょっこり”芸でブレイク",
+  "confirmed": "最終確認できた公開活動は2024年1月",
+  "sources": [
+   {
+    "url": "https://news.allabout.co.jp/articles/o/74286/",
+    "label": "All About ニュース（2024年1月）"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "id": "philippe-coutinho",
+  "name": "フィリペ・コウチーニョ",
+  "kana": "ふぃりぺこうちーにょ",
+  "en": "Philippe Coutinho",
+  "aliases": [
+   "コウチーニョ",
+   "クティーニョ"
+  ],
+  "genre": "サッカー",
+  "status": "所属なし",
+  "retired": "現役",
+  "now": "2026年2月、古巣ヴァスコ・ダ・ガマからの退団を自ら発表。その後の所属先は確認できていない",
+  "affiliations": "インテル、リヴァプール、バルセロナ、バイエルン、アストン・ヴィラ、ヴァスコ・ダ・ガマ",
+  "achievements": "元ブラジル代表",
+  "confirmed": "2026年2月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/world/southamerica/20260219/2127660.html",
+    "label": "サッカーキング（2026年2月19日）"
+   }
+  ],
+  "features": [
+   "2010s"
+  ],
+  "era": "2010s",
+  "updated": "2026-12-04",
+  "added": "2026-12-04"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "naito-daisuke",
+  "name": "内藤大助",
+  "kana": "ないとうだいすけ",
+  "en": "Daisuke Naito",
+  "aliases": [
+   "内藤 大助"
+  ],
+  "genre": "ボクサー",
+  "status": "転身（ジム経営）",
+  "retired": "未確認",
+  "now": "東京・亀戸でフィットネスジム「EL FINITO（エル・フィニート）」を2025年6月に開設し、ほぼ毎日ジムに立つ。高齢者も歓迎する運動のためのジムだという。2026年秋も東スポWEBなどでボクシングの試合にコメントを寄せている",
+  "affiliations": "宮田ジム",
+  "achievements": "元WBC世界フライ級王者",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.nikkan-gendai.com/articles/view/geino/385956",
+    "label": "日刊ゲンダイDIGITAL（2026年4月6日）"
+   },
+   {
+    "url": "https://www.tokyo-sports.co.jp/list/persons/%E5%86%85%E8%97%A4%E5%A4%A7%E5%8A%A9",
+    "label": "東スポWEB 内藤大助の記事一覧（2026年11月3日掲載分まで）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "kawasaki-munenori",
+  "name": "川﨑宗則",
+  "kana": "かわさきむねのり",
+  "en": "Munenori Kawasaki",
+  "aliases": [
+   "川崎宗則",
+   "ムネリン"
+  ],
+  "genre": "野球",
+  "status": "解説者",
+  "retired": "未確認",
+  "now": "2026年は解説者として大谷翔平のシーズンについて語り、文春のムック『証言 大谷翔平』にも寄稿している",
+  "affiliations": "ソフトバンク、マリナーズ、ブルージェイズ、カブス、味全ドラゴンズ、栃木ゴールデンブレーブス",
+  "achievements": "元日本代表（WBC優勝2006・2009）",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://bunshun.jp/articles/-/92620",
+    "label": "文春オンライン（2026年10月12日）"
+   }
+  ],
+  "features": [
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "takahara-naohiro",
+  "name": "高原直泰",
+  "kana": "たかはらなおひろ",
+  "en": "Naohiro Takahara",
+  "aliases": [
+   "髙原直泰"
+  ],
+  "genre": "サッカー",
+  "status": "転身（クラブ経営）",
+  "retired": "未確認",
+  "now": "2015年に自ら設立した沖縄SVの代表取締役CEOとして、クラブ経営とグループの農業事業「沖縄SVアグリ」の代表を務めている",
+  "affiliations": "ジュビロ磐田、ハンブルガーSV、フランクフルト、浦和レッズ、沖縄SV",
+  "achievements": "元日本代表、2002年Jリーグ得点王・MVP",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://ryukyushimpo.jp/prtimes/entry-5555808.html",
+    "label": "琉球新報（PR TIMES配信・沖縄SV発表、2026年10月14日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "nishioka-tsuyoshi",
+  "name": "西岡剛",
+  "kana": "にしおかつよし",
+  "en": "Tsuyoshi Nishioka",
+  "aliases": [
+   "西岡 剛"
+  ],
+  "genre": "野球",
+  "status": "指導者",
+  "retired": "未確認",
+  "now": "2026年10月にロッテのコーチを退団し、同月31日に日本ハムが野手総合コーチへの就任を発表した",
+  "affiliations": "ロッテ、ツインズ、阪神",
+  "achievements": "2010年パ・リーグ首位打者、WBC優勝（2006）",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://baseballking.jp/ns/tag/%E8%A5%BF%E5%B2%A1%E5%89%9B/",
+    "label": "BASEBALL KING 西岡剛の記事一覧（2026年10月12日・10月31日掲載分）"
+   },
+   {
+    "url": "https://number.bunshun.jp/articles/-/868331",
+    "label": "Number Web（2025年11月30日）"
+   }
+  ],
+  "features": [
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "jack-wilshere",
+  "name": "ジャック・ウィルシャー",
+  "kana": "じゃっくうぃるしゃー",
+  "en": "Jack Wilshere",
+  "aliases": [
+   "ウィルシャー"
+  ],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": "未確認",
+  "now": "アーセナルU-18の監督を経て、2025年10月13日にイングランド3部ルートン・タウンの監督に就任した",
+  "affiliations": "アーセナル、ボルトン、ボーンマス、ウェストハム、オーフス",
+  "achievements": "元イングランド代表",
+  "confirmed": "2025年10月",
+  "sources": [
+   {
+    "url": "https://global.espn.com/football/story/_/id/46580014/ex-arsenal-star-jack-wilshere-appointed-luton-manager",
+    "label": "ESPN（2025年10月13日）"
+   },
+   {
+    "url": "https://www.soccer-king.jp/news/world/eng/20251121/2090319.html",
+    "label": "サッカーキング（2025年11月21日）"
+   }
+  ],
+  "features": [
+   "prodigy",
+   "world-cup"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "isaiah-thomas",
+  "name": "アイザイア・トーマス",
+  "kana": "あいざいあとーます",
+  "en": "Isaiah Thomas",
+  "aliases": [
+   "IT",
+   "アイゼイア・トーマス"
+  ],
+  "genre": "バスケットボール",
+  "status": "所属なし",
+  "retired": "現役",
+  "now": "NBAでは2024年プレーオフ（サンズ）を最後に出場がない。2026年9月にSNSで「1年間海外でプレーしたい」と表明した",
+  "affiliations": "キングス、サンズ、セルティックス、キャバリアーズ、レイカーズ ほか",
+  "achievements": "NBAオールスター2回",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://larrybrownsports.com/basketball/fans-flame-isaiah-thomas-revealed-next-goal/769243",
+    "label": "Larry Brown Sports（2026年9月8日）"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "greg-oden",
+  "name": "グレッグ・オデン",
+  "kana": "ぐれっぐおでん",
+  "en": "Greg Oden",
+  "aliases": [
+   "オデン"
+  ],
+  "genre": "バスケットボール",
+  "status": "指導者",
+  "retired": "未確認",
+  "now": "2022年4月からバトラー大学のスタッフとして指導に携わったが、2024年9月に同大学を離れた。次の行き先は明らかにしていない",
+  "affiliations": "トレイルブレイザーズ、ヒート、江蘇ドラゴンズ",
+  "achievements": "2007年NBAドラフト全体1位",
+  "confirmed": "最終確認できた公開活動は2024年9月",
+  "sources": [
+   {
+    "url": "https://larrybrownsports.com/college-basketball/greg-oden-noteworthy-career-update-leaving-butler/639074",
+    "label": "Larry Brown Sports（2024年9月13日）"
+   },
+   {
+    "url": "https://www.si.com/nba/trailblazers/news/former-blazer-talks-transition-into-coaching-ak1987",
+    "label": "Sports Illustrated（2024年9月6日）"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "oguro-masashi",
+  "name": "大黒将志",
+  "kana": "おおぐろまさし",
+  "en": "Masashi Oguro",
+  "aliases": [
+   "大黒 将志"
+  ],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": "未確認",
+  "now": "2025年は川崎フロンターレのトップチームコーチを務め、2026シーズンから奈良クラブの監督に就任。2026年2月に監督として初陣を迎えた",
+  "affiliations": "ガンバ大阪、グルノーブル、トリノ、東京ヴェルディ、横浜F・マリノス ほか",
+  "achievements": "元日本代表（2006年W杯メンバー）",
+  "confirmed": "2026年2月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20251214/2099413.html",
+    "label": "サッカーキング（2025年12月14日）"
+   },
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20260207/2123059.html",
+    "label": "サッカーキング（2026年2月7日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "maki-seiichiro",
+  "name": "巻誠一郎",
+  "kana": "まきせいいちろう",
+  "en": "Seiichiro Maki",
+  "aliases": [
+   "巻 誠一郎"
+  ],
+  "genre": "サッカー",
+  "status": "地域活動",
+  "retired": "未確認",
+  "now": "地元・熊本でサッカーの普及活動に取り組み、2024年4月には大津町で初開催された12歳以下の国際大会で実行委員長を務めた",
+  "affiliations": "ジェフ千葉、アムカル・ペルミ、深圳、東京ヴェルディ、ロアッソ熊本",
+  "achievements": "元日本代表（2006年W杯メンバー）",
+  "confirmed": "最終確認できた公開活動は2024年4月",
+  "sources": [
+   {
+    "url": "https://kumanichi.com/articles/1385117",
+    "label": "熊本日日新聞（2024年4月8日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "AKB48",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "mitsumune-kaoru",
+  "name": "光宗薫",
+  "kana": "みつむねかおる",
+  "en": "Kaoru Mitsumune",
+  "aliases": [
+   "光宗 薫"
+  ],
+  "genre": "アイドル",
+  "status": "転身（アーティスト）",
+  "retired": 2012,
+  "now": "鉛筆画を中心に制作するアーティストとして活動。2026年に初のオリジナル画集『せみにんげん』を出し、同年8月26日〜9月7日には阪急うめだ本店で個展「蝉人間，大阪」を開いた",
+  "affiliations": "AKB48（研究生、2012年に活動辞退）",
+  "achievements": "AKB48の13期研究生として注目を集め、モデル・女優としても活動",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.haveagood-holiday.com/zh-TW/articles/kaoru-mitsumune-semi-ningen-exhibition-hankyu-umeda",
+    "label": "Have a good holiday（2026年8月12日）"
+   },
+   {
+    "url": "https://www.tokyoartbeat.com/events/-/Kaoru-Mitsumune-Exhibition/B38-D5469/2025-12-20",
+    "label": "Tokyo Art Beat（ヴァニラ画廊 個展 2025年12月〜2026年1月）"
+   }
+  ],
+  "features": [
+   "akb48",
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "uemura-aiko",
+  "name": "上村愛子",
+  "kana": "うえむらあいこ",
+  "en": "Aiko Uemura",
+  "aliases": [
+   "上村 愛子"
+  ],
+  "genre": "その他のスポーツ",
+  "status": "解説者",
+  "retired": 2014,
+  "now": "2014年ソチ五輪後に現役を退き、2026年2月のミラノ・コルティナ五輪ではフリースタイルスキー・モーグルのテレビ中継で解説を務めた",
+  "affiliations": "北野建設",
+  "achievements": "モーグルで冬季五輪5大会連続出場、2008年世界選手権2冠",
+  "confirmed": "2026年2月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/olympic/milano2026/2026/02/13/0020015733.shtml",
+    "label": "デイリースポーツ（2026年2月13日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "yoshinori",
+  "name": "由規",
+  "kana": "よしのり",
+  "en": "Yoshinori Sato",
+  "aliases": [
+   "佐藤由規",
+   "佐藤 由規"
+  ],
+  "genre": "野球",
+  "status": "引退",
+  "retired": 2024,
+  "now": "BCリーグの埼玉武蔵ヒートベアーズで投手兼任コーチを務めた後、2024年10月に退団と現役引退を発表した。その後の役職は公表情報で確認できていない",
+  "affiliations": "ヤクルト、楽天、埼玉武蔵ヒートベアーズ",
+  "achievements": "仙台育英高から2007年高校生ドラフト1巡目でヤクルト入団。NPB通算32勝",
+  "confirmed": "最終確認できた公開活動は2024年10月",
+  "sources": [
+   {
+    "url": "https://www.hb-nippon.com/articles/1061",
+    "label": "高校野球ドットコム（2024年10月8日）"
+   }
+  ],
+  "features": [
+   "draft1",
+   "koshien"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "t-okada",
+  "name": "T-岡田",
+  "kana": "てぃーおかだ",
+  "en": "Takahiro Okada",
+  "aliases": [
+   "岡田貴弘",
+   "T－岡田",
+   "Ｔ―岡田"
+  ],
+  "genre": "野球",
+  "status": "野球評論家",
+  "retired": 2024,
+  "now": "2024年シーズン限りでオリックスを退団・引退し、野球評論家に転身。2025年3月にはパ・リーグの配信番組に出演して順位予想を語った",
+  "affiliations": "オリックス",
+  "achievements": "2005年高校生ドラフト1巡目。2010年パ・リーグ本塁打王",
+  "confirmed": "最終確認できた公開活動は2025年3月",
+  "sources": [
+   {
+    "url": "https://pacificleague.com/news/10038153",
+    "label": "パ・リーグ.com／スポーツ報知（2025年3月25日）"
+   }
+  ],
+  "features": [
+   "draft1"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "emmanuel-adebayor",
+  "name": "エマニュエル・アデバヨール",
+  "kana": "えまにゅえるあでばよーる",
+  "en": "Emmanuel Adebayor",
+  "aliases": [
+   "アデバヨール"
+  ],
+  "genre": "サッカー",
+  "status": "引退",
+  "retired": 2023,
+  "now": "2023年3月、トーゴのACセマシを最後に39歳で現役引退をInstagramで発表。引退後の計画は明かしておらず、その後の活動は確認できていない",
+  "affiliations": "メス、モナコ、アーセナル、マンチェスター・シティ、レアル・マドリード、トッテナム、イスタンブール・バシャクシェヒル ほか",
+  "achievements": "トーゴ代表として2006年W杯出場。アフリカ年間最優秀選手（2008年）",
+  "confirmed": "最終確認できた公開活動は2023年3月",
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/ex-arsenal-and-man-city-striker-emmanuel-adebayor-retires-aged-39/blt23ad5ef41a85f83a",
+    "label": "GOAL（2023年3月21日）"
+   }
+  ],
+  "features": [
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "tochinoshin",
+  "name": "栃ノ心",
+  "kana": "とちのしん",
+  "en": "Tochinoshin",
+  "aliases": [
+   "栃ノ心剛史",
+   "レヴァニ・ゴルガゼ",
+   "Levan Gorgadze"
+  ],
+  "genre": "相撲力士",
+  "status": "転身（実業家）",
+  "retired": 2023,
+  "now": "2023年5月に引退後、実業家に転身。ジョージア産のワインやハチミツを輸入・販売する会社を営み、2026年1月にはテレビ番組でジョージア料理を披露した",
+  "affiliations": "春日野部屋",
+  "achievements": "2018年初場所で幕内優勝、元大関",
+  "confirmed": "2026年1月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/general/2026/01/16/0019919344.shtml",
+    "label": "デイリースポーツ（2026年1月16日）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "aminishiki",
+  "name": "安美錦",
+  "kana": "あみにしき",
+  "en": "Aminishiki",
+  "aliases": [
+   "安治川親方",
+   "安美錦竜児"
+  ],
+  "genre": "相撲力士",
+  "status": "親方（部屋師匠）",
+  "retired": 2019,
+  "now": "安治川親方として安治川部屋の師匠を務める。弟子の安青錦が2026年7月の名古屋場所で優勝し、師匠としてコメントを寄せた",
+  "affiliations": "伊勢ヶ濱部屋（現役時代）",
+  "achievements": "元関脇。技能賞・殊勲賞など三賞多数",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/general/2026/07/27/0020637112.shtml",
+    "label": "デイリースポーツ（2026年7月27日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "hachim-mastour",
+  "name": "ハキム・マストゥール",
+  "kana": "はきむますとぅーる",
+  "en": "Hachim Mastour",
+  "aliases": [
+   "マストゥール",
+   "ハチム・マストゥール"
+  ],
+  "genre": "サッカー",
+  "status": "現役（所属未確認）",
+  "retired": "現役",
+  "now": "2025年6月、イタリア3部のヴィルトゥス・ヴェローナと2026年6月までの契約（1年延長オプション付き）を結び欧州に復帰。それ以降の所属は確認できていない",
+  "affiliations": "ミラン、マラガ、PECズヴォレ、レッジーナ、カルピ、RCAゼマムラ、ヴィルトゥス・ヴェローナ",
+  "achievements": "15歳でミランと契約し「神童」と呼ばれた。モロッコ代表に史上最年少で招集",
+  "confirmed": "最終確認できた公開活動は2025年6月",
+  "sources": [
+   {
+    "url": "https://africasoccer.com/?p=271555",
+    "label": "Africa Soccer（2025年6月28日）"
+   },
+   {
+    "url": "https://foot-africa.com/en/news/hachim-mastour-returns-to-europe-a-new-challenge-in-italy-776540/",
+    "label": "Foot Africa（2025年6月の契約報道）"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "terahara-hayato",
+  "name": "寺原隼人",
+  "kana": "てらはらはやと",
+  "en": "Hayato Terahara",
+  "aliases": [
+   "21世紀の怪物"
+  ],
+  "genre": "野球",
+  "status": "指導者（ソフトバンク三軍投手コーチ）",
+  "retired": null,
+  "now": "福岡ソフトバンクホークスの三軍投手コーチを務めている。2026年11月の球団発表で、来季（2027年）からアマチュアスカウトに転身する予定と報じられた",
+  "affiliations": "日南学園高、ダイエー／ソフトバンク、横浜、オリックス、ヤクルト",
+  "achievements": "日南学園時代に最速154キロを記録し「21世紀の怪物」と呼ばれた",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.hb-nippon.com/articles/19023",
+    "label": "高校野球ドットコム（2026年11月8日）"
+   }
+  ],
+  "features": [
+   "koshien",
+   "draft1"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "aragaki-nagisa",
+  "name": "新垣渚",
+  "kana": "あらかきなぎさ",
+  "en": "Nagisa Aragaki",
+  "aliases": [],
+  "genre": "野球",
+  "status": "引退",
+  "retired": 2016,
+  "now": "現役引退後、2025年11月にカンテレ「マルコポロリ！」の企画「プロ野球 残酷物語2025」にゲスト出演し、久しぶりのテレビ登場が話題になった。現在の本業は確認できていない",
+  "affiliations": "沖縄水産高、九州共立大、ダイエー／ソフトバンク、ヤクルト",
+  "achievements": "斉藤和巳・杉内俊哉・和田毅らとともにソフトバンク投手陣の一角を担った",
+  "confirmed": "最終確認できた公開活動は2025年11月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/baseball/2025/11/30/0019762973.shtml",
+    "label": "デイリースポーツ（2025年11月30日）"
+   }
+  ],
+  "features": [
+   "koshien"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "masubuchi-tatsuyoshi",
+  "name": "増渕竜義",
+  "kana": "ますぶちたつよし",
+  "en": "Tatsuyoshi Masubuchi",
+  "aliases": [],
+  "genre": "野球",
+  "status": "指導者（野球塾塾長）",
+  "retired": null,
+  "now": "プロ9年目のオフに27歳で現役を引退。現在は地元・埼玉県上尾市の「TAKARAベースボールアカデミー」で塾長を務め、小中学生を中心に100人以上を指導している",
+  "affiliations": "ヤクルト、日本ハム",
+  "achievements": "2球団競合の末ヤクルトにドラフト1位で入団",
+  "confirmed": "最終確認できた公開活動は2025年3月",
+  "sources": [
+   {
+    "url": "https://www.hb-nippon.com/articles/3059",
+    "label": "高校野球ドットコム（2025年3月7日）"
+   }
+  ],
+  "features": [
+   "draft1",
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "murata-shuichi",
+  "name": "村田修一",
+  "kana": "むらたしゅういち",
+  "en": "Shuichi Murata",
+  "aliases": [],
+  "genre": "野球",
+  "status": "指導者（DeNA二軍監督）",
+  "retired": 2018,
+  "now": "古巣・横浜DeNAベイスターズの二軍監督を務めている。2026年10月にも二軍監督として取材に応じ、若手の育成方針を語っている",
+  "affiliations": "横浜、巨人、BC栃木",
+  "achievements": "横浜時代に本塁打王を獲得した強打の三塁手",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://news.mynavi.jp/article/20261012-5115817/",
+    "label": "マイナビニュース（2026年10月12日）"
+   },
+   {
+    "url": "https://www.kanaloco.jp/sports/baseball/baystars/article-1248690.html",
+    "label": "カナロコ（神奈川新聞、二軍監督就任1年目のキャンプ取材）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "mizuno-koki",
+  "name": "水野晃樹",
+  "kana": "みずのこうき",
+  "en": "Koki Mizuno",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "クラブGM",
+  "retired": 2024,
+  "now": "2024シーズン限りで現役を引退し、2025年からいわてグルージャ盛岡のGM兼強化部長に就任。JFLに降格したクラブの立て直しに取り組んでいる",
+  "affiliations": "清水商業高、ジェフ千葉、セルティック、柏、仙台、甲府、鳥栖、いわてグルージャ盛岡ほか",
+  "achievements": "元日本代表。2007年にセルティックへ移籍",
+  "confirmed": "最終確認できた公開活動は2025年9月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20241125/1958281.html",
+    "label": "サッカーキング（2024年11月25日、GM就任発表）"
+   },
+   {
+    "url": "https://web.gekisaka.jp/news/jleague/detail/%3F437615-437615-fl",
+    "label": "ゲキサカ（2025年9月26日）"
+   }
+  ],
+  "features": [
+   "japan-national"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "kobayashi-daigo",
+  "name": "小林大悟",
+  "kana": "こばやしだいご",
+  "en": "Daigo Kobayashi",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "転身（起業）",
+  "retired": 2021,
+  "now": "2021シーズンを最後に米国USLチャンピオンシップのバーミンガム・レギオンFCで現役を終えた。現在は起業し、サプリメントの販売代理業に携わっている",
+  "affiliations": "東京ヴェルディ、大宮、スターベク（ノルウェー）、イラクリス（ギリシャ）、清水、バンクーバー・ホワイトキャップスほか",
+  "achievements": "元日本代表。欧州・北米と海外を渡り歩いた",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/football/jleague_other/2026/04/11/post_56/",
+    "label": "Sportiva（2026年4月11日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "career-change",
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "tamaki-nami",
+  "name": "玉置成実",
+  "kana": "たまきなみ",
+  "en": "Nami Tamaki",
+  "aliases": [
+   "Nami Tamaki"
+  ],
+  "genre": "歌手・ミュージシャン",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "2026年にアジアツアー『Nami Tamaki LIVE 2026 -STARBOUND TOUR-』を開催。クアラルンプール、マニラ、台北、香港（10月24日、完売）を回り、ファイナルは11月14日の東京・浅草花劇場公演と発表された",
+  "affiliations": "ソニー・ミュージック",
+  "achievements": "2003年デビュー。アニメ『機動戦士ガンダムSEED』の主題歌などで知られる",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://www.thefirsttimes.jp/?p=907544",
+    "label": "THE FIRST TIMES（2026年10月28日）"
+   }
+  ],
+  "features": [
+   "heisei-singer",
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "tanaka-rie",
+  "name": "田中理恵",
+  "kana": "たなかりえ",
+  "en": "Rie Tanaka",
+  "aliases": [],
+  "genre": "体操",
+  "status": "タレント・指導者",
+  "retired": null,
+  "now": "現役引退後はタレント、解説者、指導者として活動し、メディア出演と体操の普及活動に取り組んでいる",
+  "affiliations": "日本体育大学",
+  "achievements": "2010年世界選手権でエレガンス賞（日本女子初）。2012年ロンドン五輪代表",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.walkerplus.com/article/1435159/",
+    "label": "ウォーカープラス（2026年8月28日）"
+   }
+  ],
+  "features": [],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "id": "machida-tatsuki",
+  "name": "町田樹",
+  "kana": "まちだたつき",
+  "en": "Tatsuki Machida",
+  "aliases": [],
+  "genre": "フィギュアスケート",
+  "status": "転身（大学教員・研究者）",
+  "retired": 2014,
+  "now": "國學院大學人間開発学部の准教授（2026年度）。フィギュアスケートを中心とする芸術とスポーツの歴史・美学を研究し、2025〜2029年度の科研費研究の代表者を務めている",
+  "affiliations": "関西大学、國學院大學",
+  "achievements": "2014年ソチ五輪5位、同年世界選手権銀メダル",
+  "confirmed": "2026年度",
+  "sources": [
+   {
+    "url": "https://nrid.nii.ac.jp/ja/nrid/1000070896258",
+    "label": "KAKEN 研究者情報（2026年度の所属）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "andriy-shevchenko",
+  "name": "アンドリー・シェフチェンコ",
+  "kana": "あんどりーしぇふちぇんこ",
+  "en": "Andriy Shevchenko",
+  "aliases": [
+   "シェフチェンコ",
+   "シェバ",
+   "アンドレイ・シェフチェンコ"
+  ],
+  "genre": "サッカー",
+  "status": "転身（サッカー協会会長）",
+  "retired": 2012,
+  "now": "2024年1月にウクライナサッカー協会の会長に選出され、2026年も会長としてFIFAとの協議や国内リーグの改革対話にあたっている",
+  "affiliations": "ディナモ・キエフ、ACミラン、チェルシー、ウクライナ代表（選手・監督）",
+  "achievements": "2004年バロンドール、2002-03年UEFAチャンピオンズリーグ優勝",
+  "confirmed": "2026年2月",
+  "sources": [
+   {
+    "url": "https://www.foxsports.com/articles/soccer/andriy-shevchenko-elected-president-of-ukrainian-soccer",
+    "label": "FOX Sports（会長選出の報道）"
+   },
+   {
+    "url": "https://www.pravda.com.ua/eng/news/2026/02/09/8020102/",
+    "label": "Ukrainska Pravda（2026年2月9日）"
+   },
+   {
+    "url": "https://uaf.ua/en/news/50493",
+    "label": "ウクライナサッカー協会 公式（会長就任）"
+   }
+  ],
+  "features": [
+   "world-cup",
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "kotoshogiku",
+  "name": "琴奨菊",
+  "kana": "ことしょうぎく",
+  "en": "Kotoshogiku",
+  "aliases": [
+   "秀ノ山親方",
+   "琴奨菊和弘",
+   "菊次一弘"
+  ],
+  "genre": "相撲力士",
+  "status": "指導者（親方）",
+  "retired": 2020,
+  "now": "日本相撲協会の年寄「秀ノ山」として親方を務める。2026年7月には愛知県一宮市の病院を訪問して入院患者と交流するなど、地域活動にも参加している",
+  "affiliations": "佐渡ヶ嶽部屋（現役時代）",
+  "achievements": "元大関、2016年初場所優勝（日本出身力士として10年ぶりの幕内優勝）",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://article.auone.jp/detail/1/2/2/454_2_r_20260706_1783337581482592",
+    "label": "auニュース（2026年7月6日）"
+   },
+   {
+    "url": "https://www.tokyo-sports.co.jp/list/authors/%E7%A7%80%E3%83%8E%E5%B1%B1%E8%A6%AA%E6%96%B9",
+    "label": "東京スポーツ 秀ノ山親方 著者ページ"
+   }
+  ],
+  "features": [],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "jojima-kenji",
+  "name": "城島健司",
+  "kana": "じょうじまけんじ",
+  "en": "Kenji Johjima",
+  "aliases": [
+   "城島 健司"
+  ],
+  "genre": "野球",
+  "status": "球団幹部",
+  "retired": 2012,
+  "now": "ソフトバンクホークスで会長付特別アドバイザーを務めた後、新設されたCBO（チーフ・ベースボール・オフィサー）に就任し、編成・育成面から球団を支えている",
+  "affiliations": "福岡ダイエー／ソフトバンクホークス、シアトル・マリナーズ、阪神タイガース",
+  "achievements": "2003年パ・リーグMVP、ゴールデングラブ賞8回、2006年WBC優勝",
+  "confirmed": "2025年3月",
+  "sources": [
+   {
+    "url": "https://nishispo.nishinippon.co.jp/article/874868",
+    "label": "西スポWEB OTTO!（CBO就任会見）"
+   },
+   {
+    "url": "https://taka.full-count.jp/2025/03/17/post1274757/",
+    "label": "鷹フル（2025年3月17日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "tracy-mcgrady",
+  "name": "トレイシー・マグレディ",
+  "kana": "とれいしーまぐれでぃ",
+  "en": "Tracy McGrady",
+  "aliases": [
+   "マグレディ",
+   "T-MAC",
+   "T-Mac"
+  ],
+  "genre": "バスケットボール",
+  "status": "解説者・アドバイザー",
+  "retired": 2013,
+  "now": "2025年にNBCのスタジオアナリストに加わり、2026年5月にはワグナー大学バスケットボール部の戦略アドバイザーに就任した",
+  "affiliations": "トロント・ラプターズ、オーランド・マジック、ヒューストン・ロケッツほか",
+  "achievements": "NBA得点王2回、オールスター7回選出、バスケットボール殿堂入り",
+  "confirmed": "2026年5月",
+  "sources": [
+   {
+    "url": "https://basketballking.jp/news/world/nba/20250730/557692.html",
+    "label": "バスケットボールキング（2025年7月30日）"
+   },
+   {
+    "url": "https://basketballking.jp/news/world/20260515/612986.html",
+    "label": "バスケットボールキング（2026年5月15日）"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "tanoshingo",
+  "name": "楽しんご",
+  "kana": "たのしんご",
+  "en": "Tanoshingo",
+  "aliases": [
+   "角南匡哉",
+   "ラブ注入"
+  ],
+  "genre": "お笑い芸人",
+  "status": "タレント（改名）",
+  "retired": "現役",
+  "now": "2026年5月、同年6月から芸名を「角南匡哉」に改めると発表し、俳優・タレント・歌などジャンルを問わず活動していく考えを示した。その後もSNSでの発信がニュースになっている",
+  "affiliations": "",
+  "achievements": "「ドドスコスコスコ ラブ注入」で2011年ごろにブレイク",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://news.livedoor.com/topics/detail/31223493/",
+    "label": "ライブドアニュース（2026年5月10日）"
+   },
+   {
+    "url": "https://news.livedoor.com/topics/detail/32794389/",
+    "label": "ライブドアニュース（2026年11月11日）"
+   }
+  ],
+  "features": [
+   "ippatsu"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "iwakuma-hisashi",
+  "name": "岩隈久志",
+  "kana": "いわくまひさし",
+  "en": "Hisashi Iwakuma",
+  "aliases": [
+   "クマ",
+   "岩隈 久志"
+  ],
+  "genre": "野球",
+  "status": "指導者（中学硬式野球）",
+  "retired": 2019,
+  "now": "自ら設立した中学硬式野球チーム「青山東京ボーイズ」を率い、少年野球の指導にあたっている",
+  "affiliations": "近鉄、楽天、シアトル・マリナーズ、読売ジャイアンツ",
+  "achievements": "2008年沢村賞、2015年MLBでノーヒットノーラン、2013年MLBオールスター選出",
+  "confirmed": "最終確認できた公開活動は2024年1月",
+  "sources": [
+   {
+    "url": "https://baseballpost.jp/articles/20230123-OHT1T51078.html",
+    "label": "Baseball Post（2023年1月23日・チーム設立）"
+   },
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/baseball/npb/2024/01/29/post_19/",
+    "label": "Sportiva（2024年1月29日）"
+   },
+   {
+    "url": "https://www.iwakuma-boys.jp/information",
+    "label": "青山東京ボーイズ 公式サイト"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "blake-griffin",
+  "name": "ブレイク・グリフィン",
+  "kana": "ぶれいくぐりふぃん",
+  "en": "Blake Griffin",
+  "aliases": [
+   "グリフィン"
+  ],
+  "genre": "バスケットボール",
+  "status": "引退（メディア活動）",
+  "retired": 2024,
+  "now": "2024年4月に現役を引退。メディアでの活動を続け、2026年8月には自身の冠番組がPrime Videoで配信されることが発表された",
+  "affiliations": "ロサンゼルス・クリッパーズ、デトロイト・ピストンズ、ブルックリン・ネッツ、ボストン・セルティックス",
+  "achievements": "2011年新人王、オールスター6回選出、2011年ダンクコンテスト優勝",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://basket-count.com/article/detail/180243",
+    "label": "バスケットカウント（引退発表）"
+   },
+   {
+    "url": "https://basketballking.jp/news/world/20260828/629552.html",
+    "label": "バスケットボールキング（2026年8月28日）"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "19",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "okahira-kenji",
+  "name": "岡平健治",
+  "kana": "おかひらけんじ",
+  "en": "Kenji Okahira",
+  "aliases": [
+   "けんじ",
+   "19（ジューク）"
+  ],
+  "genre": "歌手・ミュージシャン",
+  "status": "ソロ活動",
+  "retired": "現役",
+  "now": "フォークユニット「19（ジューク）」解散後、自身のレーベル「RockFord Records」を拠点にソロでライブ活動を続けている",
+  "affiliations": "19（ジューク）、3B LAB.☆、RockFord Records",
+  "achievements": "1999年「あの紙ヒコーキ くもり空わって」がヒット、NHK紅白歌合戦出場",
+  "confirmed": "最終確認できた公開活動は2026年（文春オンラインのインタビュー）",
+  "sources": [
+   {
+    "url": "https://bunshun.jp/articles/-/92497",
+    "label": "文春オンライン（インタビュー）"
+   },
+   {
+    "url": "https://www.rockfordrecords.com/okahirakenji/",
+    "label": "岡平健治オフィシャルサイト"
+   }
+  ],
+  "features": [
+   "band",
+   "heisei-singer"
+  ],
+  "era": "1990s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "adriano",
+  "name": "アドリアーノ",
+  "kana": "あどりあーの",
+  "en": "Adriano Leite Ribeiro",
+  "aliases": [
+   "皇帝",
+   "アドリアーノ・レイテ・リベイロ"
+  ],
+  "genre": "サッカー",
+  "status": "引退",
+  "retired": 2024,
+  "now": "2024年12月に引退試合を行い、正式に現役を終えた。2026年4月にはロナウジーニョらブラジル代表OBによるレジェンドマッチに出場した",
+  "affiliations": "フラメンゴ、インテル、ローマ、ブラジル代表",
+  "achievements": "2004年コパ・アメリカ優勝・得点王、2005年コンフェデレーションズカップ優勝・MVP",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://www.afpbb.com/articles/-/3554377",
+    "label": "AFPBB News（引退試合）"
+   },
+   {
+    "url": "https://www.footballchannel.jp/2026/04/20/post882645/",
+    "label": "フットボールチャンネル（2026年4月20日）"
+   }
+  ],
+  "features": [
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "peter-aerts",
+  "name": "ピーター・アーツ",
+  "kana": "ぴーたーあーつ",
+  "en": "Peter Aerts",
+  "aliases": [
+   "アーツ",
+   "20世紀最強の暴君"
+  ],
+  "genre": "格闘家",
+  "status": "引退（俳優・社会貢献活動）",
+  "retired": 2014,
+  "now": "2026年11月公開の映画『ハナのサンタ 奇跡の贈り物』に出演。公開に合わせて神奈川県内の児童養護施設や乳児院を訪問するなど、日本で子ども支援の活動にも参加している",
+  "affiliations": "K-1",
+  "achievements": "K-1 WORLD GP優勝3回（1994年・1995年・1998年）",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://hananosanta.com/",
+    "label": "映画『ハナのサンタ』公式サイト（2026年11月13日公開）"
+   },
+   {
+    "url": "https://straightpress.jp/20261106/1757401",
+    "label": "STRAIGHT PRESS（2026年11月6日）"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000043.000192413.html",
+    "label": "PR TIMES（施設訪問の発表）"
+   }
+  ],
+  "features": [
+   "k1"
+  ],
+  "era": "1990s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "katsura-sando",
+  "name": "桂三度",
+  "kana": "かつらさんど",
+  "en": "Katsura Sando",
+  "aliases": [
+   "世界のナベアツ",
+   "渡辺鐘",
+   "ナベアツ"
+  ],
+  "genre": "お笑い芸人",
+  "status": "転身（落語家）",
+  "retired": "現役",
+  "now": "2011年に「世界のナベアツ」から落語家に転身し、古典と創作落語の二刀流で高座に上がる。落語家デビュー15周年の2026年春には、町あかりとのデュエット曲『愚痴が果てたら』を配信し作詞も担当した",
+  "affiliations": "吉本興業（桂文枝一門）",
+  "achievements": "「3の倍数と3のつく数字でアホになる」ネタで2008年前後に大ブレイク",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/society/life/2026/07/12/0020582634.shtml",
+    "label": "デイリースポーツ（2026年7月12日）"
+   }
+  ],
+  "features": [
+   "ippatsu",
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "suzuki-takayuki",
+  "name": "鈴木隆行",
+  "kana": "すずきたかゆき",
+  "en": "Takayuki Suzuki",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者（スクール運営）",
+  "retired": 2015,
+  "now": "2021年開校の「UNBRANDED WOLVES SOCCER SCHOOL」など首都圏で自らのサッカースクールを運営し、子どもたちを直接指導している。2026年12月1日には自身が監修する総合育成サービス「TOPFootballer」を立ち上げた",
+  "affiliations": "鹿島アントラーズ、ヘンク、レッドスター・ベオグラード、横浜F・マリノスなど",
+  "achievements": "2002年日韓W杯ベルギー戦でゴール、日本代表55試合出場",
+  "confirmed": "2026年12月",
+  "sources": [
+   {
+    "url": "https://www.football-zone.net/archives/688067",
+    "label": "FOOTBALL ZONE（2026年12月2日）"
+   },
+   {
+    "url": "https://www.football-zone.net/archives/688392",
+    "label": "FOOTBALL ZONE（2026年12月3日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "seamo",
+  "name": "SEAMO",
+  "kana": "しーも",
+  "en": "SEAMO",
+  "aliases": [
+   "シーモ",
+   "シーモネーター"
+  ],
+  "genre": "歌手・ミュージシャン",
+  "status": "現役続行（名古屋拠点）",
+  "retired": "現役",
+  "now": "地元・名古屋を拠点に活動を続け、2025年11月に始まった20周年ツアーの初日に3度目のメジャーデビューを発表。2027年2〜3月には広島・東京・鹿児島・名古屋での公演が予定されている",
+  "affiliations": "",
+  "achievements": "「マタアイマショウ」「ルパン・ザ・ファイヤー」などのヒットで2006年紅白歌合戦出場",
+  "confirmed": "2026年12月（公演の発売を確認）",
+  "sources": [
+   {
+    "url": "https://www.thefirsttimes.jp/?p=717446",
+    "label": "THE FIRST TIMES（2025年11月10日）"
+   },
+   {
+    "url": "https://l-tike.com/seamo0904/",
+    "label": "ローソンチケット（2027年公演の販売ページ）"
+   }
+  ],
+  "features": [
+   "heisei-singer"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "tokoro-hideo",
+  "name": "所英男",
+  "kana": "ところひでお",
+  "en": "Hideo Tokoro",
+  "aliases": [],
+  "genre": "格闘家",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "40代後半になった今もRIZINに参戦を続けており、2026年3月には鹿志村仁之介と対戦した（一本負け）。同月のインタビューでは「ラスト2試合」と語っており、正式な引退発表はまだない",
+  "affiliations": "RIZIN（元HERO'S、DREAM）",
+  "achievements": "『ガチンコ・ファイトクラブ』出身。HERO'Sなどで活躍し「ドリームボーイ」と呼ばれた",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/list/persons/%E6%89%80%E8%8B%B1%E7%94%B7",
+    "label": "東スポWEB 所英男 記事一覧（最新2026年8月13日）"
+   }
+  ],
+  "features": [
+   "pride"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "stephon-marbury",
+  "name": "ステフォン・マーブリー",
+  "kana": "すてふぉんまーぶりー",
+  "en": "Stephon Marbury",
+  "aliases": [
+   "マーブリー",
+   "スターブリー"
+  ],
+  "genre": "バスケットボール",
+  "status": "中国を拠点に活動",
+  "retired": 2018,
+  "now": "NBAを離れた後は中国でプレーし、北京で優勝を重ねて英雄的な存在に。引退後は北京のチームで監督も務めた。2026年5月の米メディアのインタビューでは、NBA復帰の誘いを断って中国に残った理由を語った",
+  "affiliations": "ニックス、ネッツ、サンズ、北京ダックス（CBA）",
+  "achievements": "NBAオールスター2回、CBA優勝3回",
+  "confirmed": "2026年5月",
+  "sources": [
+   {
+    "url": "https://sports.yahoo.com/articles/building-statue-stephon-marbury-reveals-213656562.html",
+    "label": "Yahoo Sports / Basketball Network（2026年5月2日）"
+   }
+  ],
+  "features": [
+   "nba-star",
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "paulo-henrique-ganso",
+  "name": "パウロ・エンヒキ・ガンソ",
+  "kana": "ぱうろえんひきがんそ",
+  "en": "Paulo Henrique Ganso",
+  "aliases": [
+   "ガンソ",
+   "パウロ・ガンソ"
+  ],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "2019年からブラジルのフルミネンセでプレーし、契約を2026年末まで延長。2023年にはコパ・リベルタドーレス優勝も経験した。2026年6月時点で同クラブに在籍している",
+  "affiliations": "サントス、サンパウロ、セビージャ、アミアン、フルミネンセ",
+  "achievements": "サントスでネイマールとともに台頭し、2011年コパ・リベルタドーレス優勝。ブラジル代表",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://diariodorio.com/sai-ou-fica-entenda-situacao-de-ganso-no-fluminense/",
+    "label": "Diário do Rio（2026年6月23日）"
+   },
+   {
+    "url": "https://www.flashscore.com.br/noticias/futebol-brasileirao-betano-fluminense-renova-contrato-de-paulo-henrique-ganso-ate-o-fim-de-2026/2Ln8dY4C/",
+    "label": "Flashscore Brasil（契約延長の報道）"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "okajima-hideki",
+  "name": "岡島秀樹",
+  "kana": "おかじまひでき",
+  "en": "Hideki Okajima",
+  "aliases": [],
+  "genre": "野球",
+  "status": "指導者",
+  "retired": 2016,
+  "now": "2024年12月、BCリーグ（独立リーグ）の群馬ダイヤモンドペガサスの投手コーチに就任すると発表された。プロ野球・メジャーでの経験を若手投手の指導に生かしている",
+  "affiliations": "巨人、日本ハム、レッドソックス、ソフトバンク、DeNAなど",
+  "achievements": "2007年レッドソックスでワールドシリーズ優勝、MLBオールスター出場",
+  "confirmed": "2024年12月（コーチ就任の発表）",
+  "sources": [
+   {
+    "url": "https://baseballking.jp/ns/tag/%e5%b2%a1%e5%b3%b6%e7%a7%80%e6%a8%b9/",
+    "label": "BASEBALL KING（2024年12月3日の就任記事ほか）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "maeda-yuki-whiteberry",
+  "name": "前田有嬉",
+  "kana": "まえだゆき",
+  "en": "Yuki Maeda",
+  "aliases": [
+   "前田由紀",
+   "Whiteberry"
+  ],
+  "genre": "歌手・ミュージシャン",
+  "status": "ソロで活動",
+  "retired": "現役",
+  "now": "Whiteberry解散後もソロで歌い続けており、2026年8月にはTBS系『ニンゲン観察 モニタリング』に出演。TikTokライブなどでも活動している",
+  "affiliations": "Whiteberry（2004年解散）",
+  "achievements": "Whiteberryのボーカルとして2000年に「夏祭り」がヒット",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.jprime.jp/articles/photo/43148",
+    "label": "週刊女性PRIME（2026年8月21日）"
+   }
+  ],
+  "features": [
+   "band",
+   "heisei-singer"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "hosogai-hajime",
+  "name": "細貝萌",
+  "kana": "ほそがいはじめ",
+  "en": "Hajime Hosogai",
+  "aliases": [
+   "細貝 萌"
+  ],
+  "genre": "サッカー",
+  "status": "転身（クラブ社長）",
+  "retired": 2024,
+  "now": "2024年シーズン限りで現役を引退し、2025年から地元クラブ・ザスパ群馬を運営する株式会社ザスパの代表取締役社長を務めている。2026年2月にGM職を後任に譲り、クラブ経営に専念している",
+  "affiliations": "浦和レッズ、レバークーゼン、ヘルタ・ベルリン、柏レイソル、ザスパクサツ群馬など",
+  "achievements": "元日本代表MF。ドイツ・ブンデスリーガで長くプレー",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20260911/2203513.html",
+    "label": "サッカーキング（2026年9月11日）"
+   },
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20260115/2115355.html",
+    "label": "サッカーキング（2026年1月15日）"
+   },
+   {
+    "url": "https://web.gekisaka.jp/news/jleague/detail/%3F418781-418781-fl",
+    "label": "ゲキサカ（2024年11月11日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "ijichi-pistachio",
+  "name": "伊地知大樹",
+  "kana": "いじちひろき",
+  "en": "Hiroki Ijichi",
+  "aliases": [
+   "ピスタチオ伊地知",
+   "ピスタチオ"
+  ],
+  "genre": "お笑い芸人",
+  "status": "ピン芸人",
+  "retired": "現役",
+  "now": "コンビ「ピスタチオ」は2022年に解散し、現在はピン芸人として活動。2026年7月には11年ぶりに『踊る!さんま御殿!!』に出演した",
+  "affiliations": "ピスタチオ（2022年解散）",
+  "achievements": "白目をむくショートコントで2014年ごろにブレイク",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.j-cast.com/2026/08/01516667.html",
+    "label": "J-CASTニュース（2026年8月1日）"
+   }
+  ],
+  "features": [
+   "ippatsu"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "choi-hong-man",
+  "name": "チェ・ホンマン",
+  "kana": "ちぇほんまん",
+  "en": "Choi Hong-man",
+  "aliases": [
+   "崔洪万",
+   "テクノゴリアテ"
+  ],
+  "genre": "格闘家",
+  "status": "タレント（韓国）",
+  "retired": "未確認",
+  "now": "韓国でテレビ出演などを続けており、2026年8月には韓国MBCのバラエティ番組『全知的おせっかい視点』に出演した",
+  "affiliations": "K-1、韓国シルム",
+  "achievements": "身長218cmの巨体で2000年代のK-1で人気を集めた",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://sports.khan.co.kr/en/article/202608221438007",
+    "label": "Sports Kyunghyang（2026年8月22日）"
+   }
+  ],
+  "features": [
+   "k1",
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "yaegashi-akira",
+  "name": "八重樫東",
+  "kana": "やえがしあきら",
+  "en": "Akira Yaegashi",
+  "aliases": [
+   "八重樫 東"
+  ],
+  "genre": "ボクサー",
+  "status": "指導者（トレーナー）",
+  "retired": 2020,
+  "now": "現役引退後は大橋ボクシングジムのトレーナーとして若手選手の指導にあたっている",
+  "affiliations": "大橋ボクシングジム",
+  "achievements": "ミニマム級・フライ級・ライトフライ級の3階級で世界王者",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/othersports/fight/2026/04/29/post_40/",
+    "label": "Sportiva（2026年4月29日）"
+   }
+  ],
+  "features": [],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "amemiya",
+  "name": "AMEMIYA",
+  "kana": "あめみや",
+  "en": "AMEMIYA",
+  "aliases": [
+   "冷やし中華はじめました",
+   "雨宮"
+  ],
+  "genre": "お笑い芸人",
+  "status": "歌ネタ芸人",
+  "retired": "現役",
+  "now": "弾き語りの歌ネタ芸人として活動を続けており、2026年4月には日東紅茶の水出しアイスティーのPR動画で新曲を歌った",
+  "affiliations": "",
+  "achievements": "2011年ごろ「冷やし中華はじめました」の歌ネタでブレイク",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://koubo.jp/article/74437",
+    "label": "公募ガイド（2026年4月23日）"
+   }
+  ],
+  "features": [
+   "ippatsu"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "ota-taishi",
+  "name": "大田泰示",
+  "kana": "おおたたいし",
+  "en": "Taishi Ota",
+  "aliases": [
+   "大田 泰示"
+  ],
+  "genre": "野球",
+  "status": "指導者（少年野球）",
+  "retired": 2024,
+  "now": "2024年シーズン限りでDeNAを退団して現役を引退。引退後は巨人のジャイアンツアカデミーでコーチとして第二の人生を始めると報じられた",
+  "affiliations": "読売ジャイアンツ、北海道日本ハムファイターズ、横浜DeNAベイスターズ",
+  "achievements": "2008年ドラフト1位で巨人入団。日本ハム移籍後に主力として開花",
+  "confirmed": "最終確認できた公開活動は2024年12月",
+  "sources": [
+   {
+    "url": "https://number.bunshun.jp/articles/-/864228",
+    "label": "Number Web（2024年12月26日）"
+   }
+  ],
+  "features": [
+   "draft1"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "samir-nasri",
+  "name": "サミル・ナスリ",
+  "kana": "さみるなすり",
+  "en": "Samir Nasri",
+  "aliases": [
+   "ナスリ"
+  ],
+  "genre": "サッカー",
+  "status": "転身（テレビ解説者）",
+  "retired": 2021,
+  "now": "現役引退後はフランスの放送局Canal+でサッカー解説者として活動しており、2026年5月のチャンピオンズリーグ決勝でも解説を務める予定だった（本人の意向で辞退）",
+  "affiliations": "マルセイユ、アーセナル、マンチェスター・シティなど",
+  "achievements": "マンチェスター・シティでプレミアリーグ優勝2回。元フランス代表",
+  "confirmed": "2026年5月",
+  "sources": [
+   {
+    "url": "https://sportbible.com/football/football-news/arsenal/arsenal-psg-samir-nasri-pulls-out-of-working-champions-league-final-256709-20260528",
+    "label": "SPORTbible（2026年5月28日）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "anthony-bennett",
+  "name": "アンソニー・ベネット",
+  "kana": "あんそにーべねっと",
+  "en": "Anthony Bennett",
+  "aliases": [
+   "ベネット"
+  ],
+  "genre": "バスケットボール",
+  "status": "海外でプレー",
+  "retired": "現役",
+  "now": "2013年NBAドラフト全体1位ながらNBAでは定着できず、その後は海外リーグを渡り歩いている。2025年には中東のアル・ナジマSCと契約したと報じられた",
+  "affiliations": "クリーブランド・キャバリアーズ、ミネソタ・ティンバーウルブズ、トロント・ラプターズ、ブルックリン・ネッツ",
+  "achievements": "2013年NBAドラフト全体1位",
+  "confirmed": "最終確認できた公開活動は2025年5月",
+  "sources": [
+   {
+    "url": "https://www.yardbarker.com/nba/articles/what_happened_to_former_nba_1st_overall_pick_anthony_bennett/s1_16925_42147142",
+    "label": "Yardbarker / Fastbreak on SI（2025年5月4日）"
+   }
+  ],
+  "features": [
+   "nba-star",
+   "overseas"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "kaio",
+  "name": "魁皇",
+  "kana": "かいおう",
+  "en": "Kaio",
+  "aliases": [
+   "浅香山親方",
+   "魁皇博之",
+   "古賀博之",
+   "浅香山博之"
+  ],
+  "genre": "相撲力士",
+  "status": "指導者（親方）",
+  "retired": 2011,
+  "now": "年寄「浅香山」として親方を務めながら、Number Webで連載「魁皇の大相撲ボヤキ解説」を執筆。2026年10月にも秋場所を振り返るコラムが掲載された",
+  "affiliations": "友綱部屋（現役時代）",
+  "achievements": "元大関、幕内優勝5回",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://number.bunshun.jp/articles/-/872166",
+    "label": "Number Web（2026年10月3日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "setsu-tadashi",
+  "name": "攝津正",
+  "kana": "せっつただし",
+  "en": "Tadashi Settsu",
+  "aliases": [
+   "摂津正",
+   "攝津 正"
+  ],
+  "genre": "野球",
+  "status": "野球評論家",
+  "retired": 2018,
+  "now": "ソフトバンクの元エースとして、webスポルティーバなどのメディアでホークスやパ・リーグの戦いを分析する評論活動を続けている",
+  "affiliations": "福岡ソフトバンクホークス",
+  "achievements": "2012年沢村賞、2009年新人王",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/baseball/npb/2025/09/19/post_210/",
+    "label": "webスポルティーバ（2025年9月19日）"
+   },
+   {
+    "url": "https://plus-msg.auone.jp/detail/1/6/10/21_10_r_20260703_1783040236880880",
+    "label": "プラメポータル／webスポルティーバ配信（2026年7月）"
+   }
+  ],
+  "features": [],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "uno-caol",
+  "name": "宇野薫",
+  "kana": "うのかおる",
+  "en": "Caol Uno",
+  "aliases": [
+   "宇野 薫"
+  ],
+  "genre": "格闘家",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "自身のジム「UNO DOJO」所属で、50代になっても修斗のリングに立ち続けている。2026年7月13日の『Lemino修斗』後楽園大会ではメインイベントに出場した",
+  "affiliations": "UNO DOJO、和術慧舟會（以前）",
+  "achievements": "修斗世界王者、UFC参戦",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://gonkaku.jp/articles/24256/outline",
+    "label": "ゴング格闘技（2026年7月8日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "sakuraba-kazushi",
+  "name": "桜庭和志",
+  "kana": "さくらばかずし",
+  "en": "Kazushi Sakuraba",
+  "aliases": [
+   "サク",
+   "IQレスラー",
+   "桜庭 和志"
+  ],
+  "genre": "格闘家",
+  "status": "大会運営（グラップリング）",
+  "retired": "未確認",
+  "now": "自ら立ち上げたグラップリング団体戦『QUINTET』のファウンダー。2026年7月に京都・旧武徳殿で開かれた『QUINTET.6』では大会実行委員会会長を務めた",
+  "affiliations": "高田道場（以前）",
+  "achievements": "PRIDEでグレイシー一族に連勝し「グレイシーハンター」と呼ばれる",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://gonkaku.jp/articles/24338",
+    "label": "ゴング格闘技（2026年7月15日）"
+   },
+   {
+    "url": "https://www.appbank.net/2026/07/23/iphone-news/3061333.php",
+    "label": "AppBank（2026年7月23日）"
+   }
+  ],
+  "features": [
+   "pride"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "hatakeyama-takanori",
+  "name": "畑山隆則",
+  "kana": "はたけやまたかのり",
+  "en": "Takanori Hatakeyama",
+  "aliases": [
+   "畑山 隆則"
+  ],
+  "genre": "ボクサー",
+  "status": "解説・評論",
+  "retired": 2001,
+  "now": "元2階級制覇王者として、井上尚弥や中谷潤人の試合などについて東スポWEBなどでコメントや分析を寄せている",
+  "affiliations": "横浜光ジム",
+  "achievements": "WBA世界スーパーフェザー級・ライト級王者（2階級制覇）",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/articles/-/386882",
+    "label": "東スポWEB（2026年5月2日）"
+   },
+   {
+    "url": "https://www.tokyo-sports.co.jp/list/persons/%E7%95%91%E5%B1%B1%E9%9A%86%E5%89%87",
+    "label": "東スポWEB 畑山隆則の記事一覧（2026年6月28日掲載分まで）"
+   }
+  ],
+  "features": [],
+  "era": "1990s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "jabari-parker",
+  "name": "ジャバリ・パーカー",
+  "kana": "じゃばりぱーかー",
+  "en": "Jabari Parker",
+  "aliases": [
+   "パーカー"
+  ],
+  "genre": "バスケットボール",
+  "status": "海外でプレー",
+  "retired": "現役",
+  "now": "2014年NBAドラフト全体2位。NBAを離れた後は欧州などでプレーし、2026年11月には中国CBAの深圳レパーズと合意したと報じられた（クラブの正式発表前の報道）",
+  "affiliations": "ミルウォーキー・バックス、シカゴ・ブルズ、ほか",
+  "achievements": "2014年NBAドラフト全体2位",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.eurohoops.net/en/others/2041242/jabari-parker-to-shenzhen-leopards-china/",
+    "label": "Eurohoops（2026年11月26日）"
+   },
+   {
+    "url": "https://basketnews.com/news-260274-former-no-2-nba-draft-pick-jabari-parker-finds-new-team.html",
+    "label": "BasketNews（2026年11月26日）"
+   }
+  ],
+  "features": [
+   "nba-star",
+   "overseas"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "federico-macheda",
+  "name": "フェデリコ・マケダ",
+  "kana": "ふぇでりこまけだ",
+  "en": "Federico Macheda",
+  "aliases": [
+   "マケダ",
+   "キコ・マケダ"
+  ],
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "マンチェスター・ユナイテッドで10代でデビューし脚光を浴びたイタリア人FW。現在はギリシャ・スーパーリーグのアステラス・トリポリスでプレーし、2026/27シーズンもチームの得点源になっている",
+  "affiliations": "マンチェスター・ユナイテッド、パナシナイコス、アンカラギュジュ、アステラス・トリポリス",
+  "achievements": "2009年に17歳でプレミアリーグデビュー戦決勝ゴール",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.top-scorers.com/en/equipo/asteras-tripolis",
+    "label": "TopScorers アステラス・トリポリス得点者（2026/27シーズン）"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "AKB48",
+  "id": "kuramochi-asuka",
+  "name": "倉持明日香",
+  "kana": "くらもちあすか",
+  "en": "Asuka Kuramochi",
+  "aliases": [
+   "もっちぃ",
+   "倉持 明日香"
+  ],
+  "genre": "アイドル",
+  "status": "タレント（事務所移籍）",
+  "retired": "現役",
+  "now": "AKB48卒業後、15年所属したワタナベエンターテインメントとの契約を2025年9月に終え、同年10月から株式会社ゼストに所属。公式サイトとファンクラブを開設した",
+  "affiliations": "AKB48、フレンチ・キス",
+  "achievements": "AKB48・フレンチ・キスのメンバーとして活動",
+  "confirmed": "最終確認できた公開活動は2025年10月",
+  "sources": [
+   {
+    "url": "https://www.oricon.co.jp/news/2410643/full/",
+    "label": "ORICON NEWS（2025年10月6日）"
+   }
+  ],
+  "features": [
+   "akb48"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "sowelu",
+  "name": "Sowelu",
+  "kana": "そうえる",
+  "en": "Sowelu",
+  "aliases": [
+   "ソエル"
+  ],
+  "genre": "歌手・ミュージシャン",
+  "status": "ライブ中心に活動",
+  "retired": "現役",
+  "now": "テレビで見る機会は減ったが、都内のライブハウスでワンマンライブを開いている。2025年5月にBLUES ALLEY JAPAN、11月に渋谷でバースデーライブを行った",
+  "affiliations": "",
+  "achievements": "2000年代に「Get Over」「No Limit」などでヒット",
+  "confirmed": "最終確認できた公開活動は2025年11月",
+  "sources": [
+   {
+    "url": "https://www.livefans.jp/artists/395",
+    "label": "LiveFans Sowelu 公演履歴（2025年11月6日公演まで）"
+   }
+  ],
+  "features": [
+   "heisei-singer"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "takeshita-yoshie",
+  "name": "竹下佳江",
+  "kana": "たけしたよしえ",
+  "en": "Yoshie Takeshita",
+  "aliases": [
+   "テン",
+   "竹下 佳江"
+  ],
+  "genre": "バレーボール",
+  "status": "クラブ役員（エグゼクティブアドバイザー）",
+  "retired": 2013,
+  "now": "SVリーグ女子・ヴィクトリーナ姫路のエグゼクティブアドバイザーを務める。2026年11月にはSVリーグ2026-27の見どころを語るインタビューにも登場した",
+  "affiliations": "NECレッドロケッツ、JTマーヴェラス",
+  "achievements": "2012年ロンドン五輪銅メダル（全日本女子セッター）",
+  "confirmed": "2026年11月",
+  "sources": [
+   {
+    "url": "https://www.victorina-vc.jp/player/takeshita/",
+    "label": "ヴィクトリーナ姫路 公式サイト"
+   },
+   {
+    "url": "https://jmagazine.myjcom.jp/category/sports/post001920/",
+    "label": "J:magazine!（2026年11月18日）"
+   }
+  ],
+  "features": [
+   "olympic-medal"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "mirko-cro-cop",
+  "name": "ミルコ・クロコップ",
+  "kana": "みるこくろこっぷ",
+  "en": "Mirko Cro Cop",
+  "aliases": [
+   "クロコップ",
+   "ミルコ・フィリポビッチ",
+   "Mirko Filipović"
+  ],
+  "genre": "格闘家",
+  "status": "現役復帰",
+  "retired": "現役",
+  "now": "2019年を最後に試合から離れていたが、52歳で現役復帰を表明。2027年2月6日にドイツ・ミュンヘンで開かれるFNC 37のメインイベントでハテフ・モエイルと対戦する予定と報じられている",
+  "affiliations": "K-1、PRIDE、UFC、RIZIN、Bellator",
+  "achievements": "PRIDE無差別級グランプリ2006優勝、K-1で活躍",
+  "confirmed": "2026年12月",
+  "sources": [
+   {
+    "url": "https://cagesidepress.com/2026/12/01/legendary-cro-cop-returns-faces-hatie-moeil-fnc-37/",
+    "label": "Cageside Press（2026年12月1日）"
+   }
+  ],
+  "features": [
+   "pride",
+   "k1"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "david-villa",
+  "name": "ダビド・ビジャ",
+  "kana": "だびどびじゃ",
+  "en": "David Villa",
+  "aliases": [
+   "ビジャ",
+   "ダビド・ビリャ"
+  ],
+  "genre": "サッカー",
+  "status": "クラブ役員（アドバイザー）",
+  "retired": 2020,
+  "now": "2026年3月、アポロ・スポーツ・キャピタルによる買収完了に伴い、アトレティコ・マドリードの新取締役会のアドバイザーに就任した",
+  "affiliations": "バレンシア、バルセロナ、アトレティコ・マドリード、ニューヨーク・シティ、ヴィッセル神戸",
+  "achievements": "2010年W杯優勝（スペイン代表）、スペイン代表歴代最多得点（当時）",
+  "confirmed": "2026年3月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/world/esp/20260313/2136111.html",
+    "label": "サッカーキング（2026年3月13日）"
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/david-villa-makes-stunning-return-to-atletico-madrid-as-apollo-sports-capital-complete-takeover",
+    "label": "FOX Sports（2026年3月13日）"
+   }
+  ],
+  "features": [
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "brandon-roy",
+  "name": "ブランドン・ロイ",
+  "kana": "ぶらんどんろい",
+  "en": "Brandon Roy",
+  "aliases": [
+   "ロイ",
+   "B-Roy"
+  ],
+  "genre": "バスケットボール",
+  "status": "指導者（高校）",
+  "retired": 2013,
+  "now": "地元シアトルのガーフィールド高校で男子バスケットボール部のヘッドコーチに復帰。2025-26シーズンは指揮を離れていたが、2026年に4度目の就任が伝えられた",
+  "affiliations": "ポートランド・トレイルブレイザーズ、ミネソタ・ティンバーウルブズ",
+  "achievements": "2007年NBA新人王、オールスター3回",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.si.com/high-school/washington/brandon-roy-preparing-for-a-return-to-the-helm-of-garfield-basketball-01kyb8xz7d88",
+    "label": "High School On SI（2026年7月25日）"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "fernando-torres",
+  "name": "フェルナンド・トーレス",
+  "kana": "ふぇるなんどとーれす",
+  "en": "Fernando Torres",
+  "aliases": [
+   "トーレス",
+   "エル・ニーニョ"
+  ],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2019,
+  "now": "古巣アトレティコ・マドリードのB（リザーブ）チームの監督を2024年から務め、2027年までの契約延長も報じられた",
+  "affiliations": "アトレティコ・マドリード、リバプール、チェルシー、ACミラン、サガン鳥栖",
+  "achievements": "2010年W杯優勝、EURO2008・2012優勝（スペイン代表）",
+  "confirmed": "最終確認できた公開活動は2025年9月",
+  "sources": [
+   {
+    "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/fernando-torres-atletico-madrid-manager-ex-liverpool-striker-touted-replace-diego-simeone-jp/blta33ca8886a40f3eb",
+    "label": "GOAL（2025年9月17日）"
+   },
+   {
+    "url": "https://uk.sports.yahoo.com/news/fernando-torres-gets-ambitious-job-160016695.html",
+    "label": "Yahoo Sports UK（Bチーム監督就任の記事）"
+   }
+  ],
+  "features": [
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "harumafuji",
+  "name": "日馬富士",
+  "kana": "はるまふじ",
+  "en": "Harumafuji",
+  "aliases": [
+   "安馬",
+   "ダワーニャム・ビャンバドルジ",
+   "日馬富士公平"
+  ],
+  "genre": "相撲力士",
+  "status": "転身（学校経営）",
+  "retired": 2017,
+  "now": "母国モンゴルのウランバートル郊外で、小中高一貫の私立校「新モンゴル日馬富士学園」の理事長を務めている",
+  "affiliations": "伊勢ヶ濱部屋",
+  "achievements": "第70代横綱、幕内優勝9回",
+  "confirmed": "最終確認できた公開活動は2024年9月",
+  "sources": [
+   {
+    "url": "https://gendai.media/articles/-/138253",
+    "label": "現代ビジネス（2024年9月28日）"
+   }
+  ],
+  "features": [
+   "career-change",
+   "overseas"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "ishikawa-naohiro",
+  "name": "石川直宏",
+  "kana": "いしかわなおひろ",
+  "en": "Naohiro Ishikawa",
+  "aliases": [
+   "ナオ",
+   "石川 直宏"
+  ],
+  "genre": "サッカー",
+  "status": "クラブスタッフ",
+  "retired": 2017,
+  "now": "FC東京で2018年からクラブコミュニケーターを務め、2024年からは地域連携の取り組みを担う「コミュニティジェネレーター」として、イベントなどに登場している",
+  "affiliations": "横浜F・マリノス、FC東京",
+  "achievements": "2009年Jリーグベストイレブン",
+  "confirmed": "2026年3月",
+  "sources": [
+   {
+    "url": "https://www.fctokyo.co.jp/?p=315494",
+    "label": "FC東京 公式サイト（2024年1月13日）"
+   },
+   {
+    "url": "https://www.fctokyo.co.jp/?p=332293",
+    "label": "FC東京 公式サイト（2026年3月11日）"
+   }
+  ],
+  "features": [
+   "japan-national"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "asashoryu",
+  "name": "朝青龍",
+  "kana": "あさしょうりゅう",
+  "en": "Asashoryu",
+  "aliases": [
+   "ドルゴルスレン・ダグワドルジ",
+   "朝青龍明徳"
+  ],
+  "genre": "相撲力士",
+  "status": "海外拠点",
+  "retired": 2010,
+  "now": "モンゴルを拠点に、X（旧Twitter）で大相撲への意見や母国の話題を発信しており、その投稿がたびたびニュースになっている",
+  "affiliations": "高砂部屋",
+  "achievements": "第68代横綱、幕内優勝25回",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://www.j-cast.com/2026/01/20511157.html",
+    "label": "J-CAST（2026年1月）"
+   },
+   {
+    "url": "https://www.j-cast.com/2026/10/28518756.html?p=all",
+    "label": "J-CAST（2026年10月28日）"
+   }
+  ],
+  "features": [
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "hirata-ryosuke",
+  "name": "平田良介",
+  "kana": "ひらたりょうすけ",
+  "en": "Ryosuke Hirata",
+  "aliases": [
+   "平田 良介"
+  ],
+  "genre": "野球",
+  "status": "所属なし",
+  "retired": 2022,
+  "now": "2025・2026年は中日ドラゴンズの外野守備走塁コーチを務めたが、2026年シーズン限りで退団した。次の所属は発表されていない",
+  "affiliations": "中日ドラゴンズ",
+  "achievements": "2005年高校生ドラフト1巡目で中日入団、2018年ゴールデングラブ賞",
+  "confirmed": "2026年10月",
+  "sources": [
+   {
+    "url": "https://www.baseballchannel.jp/npb/296210/",
+    "label": "ベースボールチャンネル（2026年10月20日）"
+   }
+  ],
+  "features": [
+   "draft1",
+   "koshien"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "otsu-yuki",
+  "name": "大津祐樹",
+  "kana": "おおつゆうき",
+  "en": "Yuki Otsu",
+  "aliases": [
+   "大津 祐樹"
+  ],
+  "genre": "サッカー",
+  "status": "転身（会社経営）",
+  "retired": 2023,
+  "now": "2023年シーズンで現役を引退後、2024年に株式会社コミットに取締役として参画し、2025年11月から代表取締役社長を務めている",
+  "affiliations": "柏レイソル、ボルシアMG、VVVフェンロ、横浜F・マリノス、ジュビロ磐田",
+  "achievements": "2012年ロンドン五輪4位（U-23日本代表）",
+  "confirmed": "2026年1月",
+  "sources": [
+   {
+    "url": "https://www.footballchannel.jp/2026/01/03/post829749/2/",
+    "label": "フットボールチャンネル（2026年1月3日）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-03",
+  "added": "2026-12-03",
+  "group": "",
+  "id": "sugihara-anri",
+  "name": "杉原杏璃",
+  "kana": "すぎはらあんり",
+  "en": "Anri Sugihara",
+  "aliases": [
+   "杉原 杏璃"
+  ],
+  "genre": "グラビアアイドル",
+  "status": "転身（株式投資家・著述家）",
+  "retired": "現役",
+  "now": "株式投資家・著述家として活動し、2026年5月には不動産クラウドファンディング「CAMEL」のラーニングアンバサダーに就任した",
+  "affiliations": "",
+  "achievements": "2000年代にグラビアで活躍、投資に関する著書を出版",
+  "confirmed": "2026年5月",
+  "sources": [
+   {
+    "url": "https://www.zaikei.co.jp/releases/3450277/",
+    "label": "財経新聞 プレスリリース（2026年5月27日）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "yamada-naoki",
+  "name": "山田直輝",
+  "kana": "やまだなおき",
+  "en": "Naoki Yamada",
+  "aliases": [
+   "山田 直輝"
+  ],
+  "genre": "サッカー",
+  "status": "引退",
+  "retired": 2026,
+  "now": "浦和、湘南を経て2025年からFC岐阜でプレー。2026年5月、明治安田J2・J3百年構想リーグをもって現役を引退すると岐阜が発表した",
+  "affiliations": "浦和レッズ、湘南ベルマーレ、FC岐阜",
+  "achievements": "浦和ユース出身で2009年に日本代表デビュー",
+  "confirmed": "2026年5月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20260521/2162101.html",
+    "label": "サッカーキング（2026年5月21日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "prodigy",
+   "retired"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "koshikawa-yu",
+  "name": "越川優",
+  "kana": "こしかわゆう",
+  "en": "Yu Koshikawa",
+  "aliases": [
+   "越川 優"
+  ],
+  "genre": "バレーボール",
+  "status": "現役続行（海外・選手兼コーチ）",
+  "retired": "現役",
+  "now": "2022年に一度現役を退いたが、2025年にモンゴル・プレミアリーグのアルタイ・バルスで選手兼コーチとして復帰し、チームづくりに携わっている",
+  "affiliations": "サントリーサンバーズほか、アルタイ・バルス（モンゴル）",
+  "achievements": "2000年代から男子日本代表の主力として活躍、2008年北京五輪出場",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/otherballgame/volleyball/2026/06/28/post_46/?page=3",
+    "label": "web Sportiva（2026年6月28日）"
+   }
+  ],
+  "features": [
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "kanazaki-mu",
+  "name": "金崎夢生",
+  "kana": "かなざきむう",
+  "en": "Mu Kanazaki",
+  "aliases": [
+   "金崎 夢生"
+  ],
+  "genre": "サッカー",
+  "status": "所属なし（最終確認はJFLでプレー）",
+  "retired": "現役",
+  "now": "鹿島、名古屋などで活躍した後、2024年夏からJFLのヴェルスパ大分でプレーしていた。最終確認できた公開活動は2024年12月",
+  "affiliations": "大分トリニータ、名古屋グランパス、鹿島アントラーズ、サガン鳥栖、ヴェルスパ大分ほか",
+  "achievements": "日本代表、鹿島でリーグ優勝",
+  "confirmed": "最終確認できた公開活動は2024年12月",
+  "sources": [
+   {
+    "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/mu-kanazaki-f-camp-oita-beppu-interview-20241230/blt2bf183b078233d55",
+    "label": "GOAL（2024年12月30日）"
+   }
+  ],
+  "features": [
+   "japan-national"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "emmanuel-mudiay",
+  "name": "エマニュエル・ムディエイ",
+  "kana": "えまにゅえるむでぃえい",
+  "en": "Emmanuel Mudiay",
+  "aliases": [
+   "ムディエイ",
+   "ムディアイ"
+  ],
+  "genre": "バスケットボール",
+  "status": "現役続行（海外リーグ）",
+  "retired": "現役",
+  "now": "NBAを離れた後はリトアニア、プエルトリコなどでプレー。2026年1月にはリビアの強豪アル・アハリ・トリポリと2026年シーズンの契約で合意したと報じられた",
+  "affiliations": "デンバー・ナゲッツ、ニューヨーク・ニックス、ジャルギリス、アル・アハリ・トリポリほか",
+  "achievements": "2015年NBAドラフト全体7位",
+  "confirmed": "2026年1月",
+  "sources": [
+   {
+    "url": "https://www.africabasket.net/articles/ex-nba-dr-congo-native-emmanuel-mudiay-signs-with-tripoli-boosting-libyan-champions-ambitions-for-2026-season",
+    "label": "AfricaBasket（2026年1月16日）"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "youssoufa-moukoko",
+  "name": "ユスファ・ムココ",
+  "kana": "ゆすふぁむここ",
+  "en": "Youssoufa Moukoko",
+  "aliases": [
+   "ムココ"
+  ],
+  "genre": "サッカー",
+  "status": "現役続行（トルコ）",
+  "retired": "現役",
+  "now": "ドルトムントを離れてFCコペンハーゲンに移籍。2026年9月、トルコのチョルムFKへ2026-27シーズン終了までの期限付き移籍（買い取りオプション付き）が発表された",
+  "affiliations": "ボルシア・ドルトムント、ニース（期限付き）、FCコペンハーゲン、チョルムFK（期限付き）",
+  "achievements": "16歳でブンデスリーガ最年少得点記録、ドイツ代表",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.ysscores.com/en/news/14034298/officially-youssoufa-moukoko-joins-Çorum-fk",
+    "label": "YSscores（2026年9月1日）"
+   },
+   {
+    "url": "https://www.goal.com/en/lists/from-hell-to-playoff-hero-youssoufa-moukoko-s-turbulent-year-after-finally-leaving-bvb/blt87912f7838a7ec01",
+    "label": "GOAL（2026年6月10日）"
+   }
+  ],
+  "features": [
+   "prodigy",
+   "overseas"
+  ],
+  "era": "2020s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "andrey-arshavin",
+  "name": "アンドレイ・アルシャビン",
+  "kana": "あんどれいあるしゃびん",
+  "en": "Andrey Arshavin",
+  "aliases": [
+   "アルシャヴィン",
+   "アルシャビン"
+  ],
+  "genre": "サッカー",
+  "status": "転身（クラブ幹部）",
+  "retired": 2018,
+  "now": "古巣ゼニト・サンクトペテルブルクの副ゼネラルディレクターを務めている。2026年W杯の時期にもロシアメディアの取材に応じている",
+  "affiliations": "ゼニト、アーセナル、カイラト",
+  "achievements": "EURO2008ベスト4、2008年UEFAカップ優勝",
+  "confirmed": "2026年夏",
+  "sources": [
+   {
+    "url": "https://www.sport-express.ru/football/world/chempionat-mira-2026/news/andrey-arshavin-priznalsya-chto-vsegda-hochet-vernutsya-v-rossiyu-kogda-priezzhaet-v-ssha-2441879/",
+    "label": "スポルト・エクスプレス（2026年W杯期間の記事・日付表記なし）"
+   }
+  ],
+  "features": [
+   "career-change",
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "nakata-koji",
+  "name": "中田浩二",
+  "kana": "なかたこうじ",
+  "en": "Koji Nakata",
+  "aliases": [
+   "中田 浩二"
+  ],
+  "genre": "サッカー",
+  "status": "クラブ幹部",
+  "retired": 2014,
+  "now": "古巣・鹿島アントラーズでフットボールダイレクター（FD）を務め、チーム編成を担っている。2026年1月には新シーズンの補強方針について取材に応じた",
+  "affiliations": "鹿島アントラーズ、マルセイユ、バーゼル",
+  "achievements": "2002年日韓W杯日本代表",
+  "confirmed": "2026年1月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20260112/2114425.html",
+    "label": "サッカーキング（2026年1月12日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "world-cup",
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "モーニング娘。",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "konno-asami",
+  "name": "紺野あさ美",
+  "kana": "こんのあさみ",
+  "en": "Asami Konno",
+  "aliases": [
+   "こんこん",
+   "紺野 あさ美"
+  ],
+  "genre": "アイドル",
+  "status": "タレント（不定期出演）",
+  "retired": null,
+  "now": "モーニング娘。卒業後はテレビ東京アナウンサーを経てフリーに。2026年4月にはABEMAのバラエティ番組に出演した",
+  "affiliations": "モーニング娘。、テレビ東京",
+  "achievements": "モーニング娘。5期メンバー",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://times.abema.tv/articles/-/10239727",
+    "label": "ABEMA TIMES（2026年4月22日）"
+   }
+  ],
+  "features": [
+   "morning-musume"
+  ],
+  "era": "2000s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "rajon-rondo",
+  "name": "ラジョン・ロンド",
+  "kana": "らじょんろんど",
+  "en": "Rajon Rondo",
+  "aliases": [
+   "ロンド"
+  ],
+  "genre": "バスケットボール",
+  "status": "指導者",
+  "retired": 2024,
+  "now": "2025-26シーズンはミルウォーキー・バックスでドック・リバースHCの下、コーチングスタッフ（コーチング・アソシエイト）を務めた。2026年5月にはペリカンズのHC最終候補と報じられたが、同職にはジャマール・モーズリーが就いた",
+  "affiliations": "ボストン・セルティックス、ロサンゼルス・レイカーズほか",
+  "achievements": "NBA優勝2回（2008年・2020年）、オールスター4回選出",
+  "confirmed": "2026年5月",
+  "sources": [
+   {
+    "url": "https://larrybrownsports.com/basketball/rajon-rondo-emerges-candidate-head-coaching-job/751959",
+    "label": "Larry Brown Sports（2026年4月27日）"
+   },
+   {
+    "url": "https://www.boston.com/sports/boston-celtics/2026/05/06/report-rajon-rondo-is-a-finalist-for-pelicans-head-coaching-job/",
+    "label": "Boston.com（2026年5月6日）"
+   },
+   {
+    "url": "https://www.ajc.com/news/2026/05/pelicans-hire-ex-orlando-coach-jamahl-mosley-as-new-orleans-next-coach-ap-source-says/",
+    "label": "AJC／AP（2026年5月）"
+   }
+  ],
+  "features": [
+   "nba-star"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "andre-schurrle",
+  "name": "アンドレ・シュールレ",
+  "kana": "あんどれしゅーるれ",
+  "en": "André Schürrle",
+  "aliases": [
+   "シュールレ",
+   "シュアレ"
+  ],
+  "genre": "サッカー",
+  "status": "転身（起業家）",
+  "retired": 2020,
+  "now": "29歳で現役を退いた後、自身の飲料ブランド「Dryll」を立ち上げて事業に取り組んでいる。マラソンなどの持久系スポーツへの挑戦やスタートアップ投資も行っている",
+  "affiliations": "マインツ、レバークーゼン、チェルシー、ヴォルフスブルク、ドルトムント",
+  "achievements": "2014年W杯優勝（決勝でゲッツェの決勝点をアシスト）",
+  "confirmed": "2025年10月",
+  "sources": [
+   {
+    "url": "https://omr.com/de/daily/andre-schuerrle-omr-podcast",
+    "label": "OMR（2025年10月15日）"
+   }
+  ],
+  "features": [
+   "world-cup",
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "hatem-ben-arfa",
+  "name": "ハテム・ベン・アルファ",
+  "kana": "はてむべんあるふぁ",
+  "en": "Hatem Ben Arfa",
+  "aliases": [
+   "ベン・アルファ",
+   "ベンアルファ"
+  ],
+  "genre": "サッカー",
+  "status": "所属なし",
+  "retired": null,
+  "now": "2022年にリールを離れて以降、プロクラブに所属していない。2026年1月に古巣ニースへの復帰が検討されたが実現しなかったと報じられた。正式な引退表明はしていない",
+  "affiliations": "リヨン、マルセイユ、ニューカッスル、ニース、パリ・サンジェルマン、ボルドー、リール",
+  "achievements": "フランス代表",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://www.ysscores.com/en/news/14055082/nice-tried-to-re-sign-hatem-ben-arfa-in-january-2026",
+    "label": "ysscores（2026年9月25日、Nice-Matin報道の紹介）"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "era": "2010s"
+ },
+ {
+  "group": "",
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "id": "ernesto-hoost",
+  "name": "アーネスト・ホースト",
+  "kana": "あーねすとほーすと",
+  "en": "Ernesto Hoost",
+  "aliases": [
+   "ホースト",
+   "ミスター・パーフェクト",
+   "Mr.パーフェクト"
+  ],
+  "genre": "格闘家",
+  "status": "指導者",
+  "retired": 2006,
+  "now": "格闘技団体「SENSHI」でインストラクターとして後進の指導にあたっている。2025年2月のSENSHI大会前にもメディアのインタビューに応じた",
+  "affiliations": "K-1",
+  "achievements": "K-1 WORLD GP優勝4回",
+  "confirmed": "最終確認できた公開活動は2025年2月",
+  "sources": [
+   {
+    "url": "https://senshi.com/en/news/a-legend-beyond-the-ring",
+    "label": "SENSHI公式サイト（2025年3月5日）"
+   },
+   {
+    "url": "https://www.kwunion.com/video/senshi-instructor-ernesto-mr-perfect-hoost",
+    "label": "KWU（2024年12月4日）"
+   }
+  ],
+  "features": [
+   "k1"
+  ],
+  "era": "1990s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "takahagi-yojiro",
+  "name": "高萩洋次郎",
+  "kana": "たかはぎようじろう",
+  "en": "Yojiro Takahagi",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "転身（会社員）",
+  "retired": 2025,
+  "now": "2025年1月に現役引退を発表。その後は就職活動を経て会社員としてセカンドキャリアをスタートさせた。",
+  "affiliations": "サンフレッチェ広島、FC東京、FCソウルなど（最後はアルビレックス新潟シンガポール）",
+  "achievements": "元日本代表",
+  "confirmed": "2025年11月",
+  "sources": [
+   {
+    "url": "https://www.hokkaido-np.co.jp/article/1242919/",
+    "label": "北海道新聞（2025年11月24日）"
+   },
+   {
+    "url": "https://web.gekisaka.jp/news/soccer/detail/%3F422093-422093-fl",
+    "label": "ゲキサカ（2025年1月3日）"
+   }
+  ],
+  "features": [
+   "japan-national",
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "sakaguchi-kaho",
+  "name": "坂口佳穂",
+  "kana": "さかぐちかほ",
+  "en": "Kaho Sakaguchi",
+  "aliases": [],
+  "genre": "バレーボール",
+  "status": "転身（ピラティスインストラクター）",
+  "retired": 2021,
+  "now": "2021年シーズン限りでビーチバレーを引退し、キャスターやゴルフ番組の進行役を経て、ピラティスのインストラクターとして活動している。",
+  "affiliations": "セント・フォース（2022年4月所属発表）",
+  "achievements": "「ビーチの妖精」として注目を集めたビーチバレー選手",
+  "confirmed": "2024年12月",
+  "sources": [
+   {
+    "url": "https://number.bunshun.jp/articles/-/863891",
+    "label": "Number Web（2024年12月6日）"
+   },
+   {
+    "url": "https://www.oricon.co.jp/news/2229822/full/",
+    "label": "ORICON NEWS（2022年4月1日）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "matsuo-yosuke",
+  "name": "松尾陽介",
+  "kana": "まつおようすけ",
+  "en": "Yosuke Matsuo",
+  "aliases": [
+   "ザブングル松尾"
+  ],
+  "genre": "お笑い芸人",
+  "status": "転身（実業家）",
+  "retired": 2022,
+  "now": "ザブングル解散後は芸能界を離れ、友人と立ち上げたマーケティング支援・キャスティングの会社を経営。那覇でバーも営み、2025年には沖縄への完全移住を番組で報告した。",
+  "affiliations": "元ザブングル（ワタナベエンターテインメント）",
+  "achievements": "「悔しいです！」のネタで人気",
+  "confirmed": "2025年1月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/gossip/2025/01/10/0018528778.shtml",
+    "label": "デイリースポーツ（2025年1月10日）"
+   },
+   {
+    "url": "https://www.daily.co.jp/gossip/2024/09/05/0018086790.shtml",
+    "label": "デイリースポーツ（2024年9月5日）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "fujita-emi",
+  "name": "藤田恵美",
+  "kana": "ふじたえみ",
+  "en": "Emi Fujita",
+  "aliases": [
+   "ル・クプル",
+   "Le Couple"
+  ],
+  "genre": "歌手・ミュージシャン",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "ル・クプルは2005年に活動を休止。藤田恵美はソロ歌手として活動を続け、2026年7月の日本テレビ「THE MUSIC DAY」に生出演して「ひだまりの詩」を歌唱した。",
+  "affiliations": "元ル・クプル",
+  "achievements": "1997年「ひだまりの詩」が大ヒット",
+  "confirmed": "2026年7月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/gossip/2026/07/04/0020552179.shtml",
+    "label": "デイリースポーツ（2026年7月4日）"
+   }
+  ],
+  "features": [
+   "heisei-singer",
+   "band"
+  ],
+  "era": "1990s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "yagami-kumi",
+  "name": "矢神久美",
+  "kana": "やがみくみ",
+  "en": "Kumi Yagami",
+  "aliases": [
+   "くーみん"
+  ],
+  "genre": "アイドル",
+  "status": "転身（プロダーツプレイヤー）",
+  "retired": 2013,
+  "now": "2013年4月にSKE48を卒業。現在はプロダーツプレイヤーとして活動しており、2024年1月にはSKE48研究生公演のゲネプロにも姿を見せた。",
+  "affiliations": "元SKE48",
+  "achievements": "SKE48の1期生として初期の人気を支えた",
+  "confirmed": "2024年1月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/articles/-/290397",
+    "label": "東スポWEB（2024年1月28日）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "wladimir-balentien",
+  "name": "ウラディミール・バレンティン",
+  "kana": "うらでぃみーるばれんてぃん",
+  "en": "Wladimir Balentien",
+  "aliases": [
+   "バレンティン"
+  ],
+  "genre": "野球",
+  "status": "所属なし",
+  "retired": "現役",
+  "now": "2021年限りでソフトバンクを退団後はメキシコでプレーし、2023年3月のWBCではオランダ代表に名を連ねた。2025年1月にはSNSで近況を投稿している。現役引退の正式発表は確認できない。",
+  "affiliations": "東京ヤクルトスワローズ、福岡ソフトバンクホークス",
+  "achievements": "2013年にシーズン60本塁打のNPB記録",
+  "confirmed": "最終確認できた公開活動は2025年1月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/baseball/2025/01/11/0018532648.shtml",
+    "label": "デイリースポーツ（2025年1月11日）"
+   }
+  ],
+  "features": [
+   "foreign-npb"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "diego-ribas",
+  "name": "ジエゴ",
+  "kana": "じえご",
+  "en": "Diego Ribas",
+  "aliases": [
+   "ディエゴ",
+   "ジエゴ・リバス"
+  ],
+  "genre": "サッカー",
+  "status": "引退",
+  "retired": 2022,
+  "now": "2022年11月、フラメンゴでの試合を最後に現役を引退した。引退後の役職などは公式には確認できない。",
+  "affiliations": "ヴェルダー・ブレーメン、ユヴェントス、ヴォルフスブルク、フラメンゴなど",
+  "achievements": "元ブラジル代表",
+  "confirmed": "最終確認できた公開活動は2022年11月",
+  "sources": [
+   {
+    "url": "https://werder.de/en/latest/news/first-team/20222023/diego-retires-14112022",
+    "label": "ヴェルダー・ブレーメン公式サイト（2022年11月14日）"
+   }
+  ],
+  "features": [
+   "prodigy"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "hyodo-shingo",
+  "name": "兵藤慎剛",
+  "kana": "ひょうどうしんご",
+  "en": "Shingo Hyodo",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "引退",
+  "retired": 2022,
+  "now": "2022年2月、SC相模原が現役引退を発表。「日本サッカーに貢献したい」とコメントしたが、その後の役職は公式には確認できない。",
+  "affiliations": "横浜F・マリノス、北海道コンサドーレ札幌、ベガルタ仙台、SC相模原",
+  "achievements": "早稲田大学から横浜FMに加入し主力として活躍",
+  "confirmed": "最終確認できた公開活動は2022年2月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20220205/1616318.html",
+    "label": "サッカーキング（2022年2月5日）"
+   }
+  ],
+  "features": [],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "kane-kosugi",
+  "name": "ケイン・コスギ",
+  "kana": "けいんこすぎ",
+  "en": "Kane Kosugi",
+  "aliases": [],
+  "genre": "タレント",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "2022年末の『SASUKE』40周年大会に21年ぶりに出場して話題に。2023年11月にはTBSラジオ番組にゲスト出演した。",
+  "affiliations": "",
+  "achievements": "『筋肉番付』『SASUKE』などで活躍",
+  "confirmed": "最終確認できた公開活動は2023年11月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/articles/photo/284162",
+    "label": "東スポWEB（2023年11月28日）"
+   },
+   {
+    "url": "https://www.crank-in.net/gallery/news/117791/",
+    "label": "クランクイン！（2022年）"
+   }
+  ],
+  "features": [
+   "tv-nostalgia"
+  ],
+  "era": "1990s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "masushima-tatsuya",
+  "name": "増嶋竜也",
+  "kana": "ますしまたつや",
+  "en": "Tatsuya Masushima",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2020,
+  "now": "2020年シーズン限りで現役を退き、市立船橋高校のコーチを経て2023年からSHIBUYA CITY FC（関東サッカーリーグ1部）の監督を務めた。2026年6月、ジュビロ磐田のトップチームコーチへの就任が発表された。",
+  "affiliations": "ジュビロ磐田（トップチームコーチ）",
+  "achievements": "FC東京、柏レイソルなどでプレー。元日本代表DF",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/japan/jl/20260618/2173889.html",
+    "label": "サッカーキング（2026年6月18日）"
+   }
+  ],
+  "features": [
+   "japan-national"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "matsui-kazuo",
+  "name": "松井稼頭央",
+  "kana": "まついかずお",
+  "en": "Kazuo Matsui",
+  "aliases": [
+   
+  ],
+  "genre": "野球",
+  "status": "指導者",
+  "retired": 2018,
+  "now": "西武の監督を退いた後、2026年2月には千葉ロッテマリーンズの春季キャンプに臨時コーチとして参加し、選手を指導した。",
+  "affiliations": "",
+  "achievements": "西武の主力遊撃手として活躍し、メッツなどでメジャーリーグでもプレー。のちに西武監督",
+  "confirmed": "2026年2月",
+  "sources": [
+   {
+    "url": "https://www.baseballchannel.jp/npb/248898/",
+    "label": "ベースボールチャンネル（2026年2月6日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "satoya-tae",
+  "name": "里谷多英",
+  "kana": "さとやたえ",
+  "en": "Tae Satoya",
+  "aliases": [],
+  "genre": "その他のスポーツ",
+  "status": "転身（会社員）",
+  "retired": 2013,
+  "now": "現役引退後もフジテレビに残り、イベント制作の部署へ。クラシック音楽や舞台などのイベント制作に携わっている。",
+  "affiliations": "フジテレビ",
+  "achievements": "1998年長野五輪フリースタイルスキー・モーグル金メダル",
+  "confirmed": "2026年3月",
+  "sources": [
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/othersports/other/2026/03/18/post_38/",
+    "label": "Sportiva（2026年3月18日・前編）"
+   },
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/othersports/other/2026/03/18/36excel/",
+    "label": "Sportiva（2026年3月18日・後編）"
+   }
+  ],
+  "features": [
+   "olympic-medal",
+   "career-change"
+  ],
+  "era": "1990s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "yulia-lipnitskaya",
+  "name": "ユリア・リプニツカヤ",
+  "kana": "ゆりありぷにつかや",
+  "en": "Yulia Lipnitskaya",
+  "aliases": [
+   "リプニツカヤ"
+  ],
+  "genre": "フィギュアスケート",
+  "status": "指導者",
+  "retired": 2017,
+  "now": "2020年12月からプルシェンコ氏のスケート学校「エンジェルズ・オブ・プルシェンコ」でコーチを務め、主にジュニア選手を指導している。教え子をジュニアの大会に送り出している。",
+  "affiliations": "エンジェルズ・オブ・プルシェンコ（コーチ）",
+  "achievements": "2014年ソチ五輪団体金メダル（ロシア）",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://number.bunshun.jp/articles/-/872148",
+    "label": "Number Web（2026年9月28日）"
+   },
+   {
+    "url": "https://www.championat.com/figureskating/article-5669954-yuliya-lipnickaya-poyavilas-na-kontrolnyh-prokatah-yuniorov-po-figurnomu-kataniyu-ona-vyvela-svoyu-uchenicu-annu-lyashenko.html",
+    "label": "Championat（2024年8月16日）"
+   }
+  ],
+  "features": [
+   "olympic-medal",
+   "overseas"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "nasu-daisuke",
+  "name": "那須大亮",
+  "kana": "なすだいすけ",
+  "en": "Daisuke Nasu",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "転身（YouTuber・経営者）",
+  "retired": 2019,
+  "now": "2019年末に現役を引退。現役中の2018年に始めたYouTubeチャンネルを続け、登録者は約49万人（2025年8月時点）。会社を経営し、サッカーイベントや講演も行っている。",
+  "affiliations": "株式会社DYNAS",
+  "achievements": "横浜F・マリノス、浦和レッズ、ヴィッセル神戸などでプレー",
+  "confirmed": "2025年8月",
+  "sources": [
+   {
+    "url": "https://dime.jp/genre/2015716/",
+    "label": "DIME（2025年8月31日）"
+   }
+  ],
+  "features": [
+   "career-change"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "ohashi-miho",
+  "name": "大橋未歩",
+  "kana": "おおはしみほ",
+  "en": "Miho Ohashi",
+  "aliases": [],
+  "genre": "アナウンサー",
+  "status": "フリーアナウンサー（海外在住）",
+  "retired": "現役",
+  "now": "元テレビ東京アナウンサー。ニューヨークに移住し、2026年8月にはニューヨーク生活をつづったエッセイ『ニューヨークの林檎をむいて…』の関連イベントに都内で登場した。",
+  "affiliations": "",
+  "achievements": "テレビ東京のアナウンサーとしてスポーツ・バラエティ番組を担当",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/articles/photo/397903",
+    "label": "東スポWEB（2026年8月1日）"
+   }
+  ],
+  "features": [
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "umesaki-tsukasa",
+  "name": "梅崎司",
+  "kana": "うめさきつかさ",
+  "en": "Tsukasa Umesaki",
+  "aliases": [],
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2024,
+  "now": "2024年シーズン限りで現役を引退。指導者の道に進み、京都サンガF.C.のコーチとして将来の監督を目指している。",
+  "affiliations": "京都サンガF.C.（コーチ）",
+  "achievements": "浦和レッズ、湘南ベルマーレ、大分トリニータでプレー。元日本代表MF",
+  "confirmed": "2025年1月",
+  "sources": [
+   {
+    "url": "https://www.jleague.jp/news/article/29338/",
+    "label": "Jリーグ公式（2024年11月12日）"
+   },
+   {
+    "url": "https://sportiva.shueisha.co.jp/clm/football/jleague_other/2025/01/12/post_5/",
+    "label": "Sportiva（2025年1月12日）"
+   }
+  ],
+  "features": [
+   "japan-national"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "ueda-momoko",
+  "name": "上田桃子",
+  "kana": "うえだももこ",
+  "en": "Momoko Ueda",
+  "aliases": [],
+  "genre": "ゴルフ",
+  "status": "ツアー活動休止",
+  "retired": 2024,
+  "now": "2024年シーズン限りでツアーでの競技活動をいったん休止すると発表した。本人は「引退」ではないとしており、指導にも関心を示していた。",
+  "affiliations": "",
+  "achievements": "2007年に史上最年少（当時）でJLPGA賞金女王。米ツアーでもプレー",
+  "confirmed": "最終確認できた公開活動は2024年11月",
+  "sources": [
+   {
+    "url": "https://www.golfdigest-minna.jp/_ct/17731722",
+    "label": "みんなのゴルフダイジェスト（2024年11月）"
+   },
+   {
+    "url": "https://number.bunshun.jp/articles/-/863807?page=4",
+    "label": "Number Web（2024年11月25日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "yoshida-hidehiko",
+  "name": "吉田秀彦",
+  "kana": "よしだひでひこ",
+  "en": "Hidehiko Yoshida",
+  "aliases": [],
+  "genre": "柔道",
+  "status": "指導者",
+  "retired": 2010,
+  "now": "パーク24柔道部の総監督を務める。2025年10月には小学生柔道大会「ViVa JUDO!杯」の大会副会長を務めた。",
+  "affiliations": "パーク24（柔道部総監督）",
+  "achievements": "1992年バルセロナ五輪柔道男子78kg級金メダル。PRIDEなど総合格闘技でも活躍",
+  "confirmed": "2025年10月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/articles/photo/363757",
+    "label": "東スポWEB（2025年10月19日）"
+   }
+  ],
+  "features": [
+   "olympic-medal",
+   "pride"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "id": "irie-ryosuke",
+  "name": "入江陵介",
+  "kana": "いりえりょうすけ",
+  "en": "Ryosuke Irie",
+  "aliases": [],
+  "genre": "水泳",
+  "status": "引退",
+  "retired": 2024,
+  "now": "2024年4月に現役引退を表明。日本オリンピック委員会（JOC）のアスリート委員を務め、水泳中継の解説などで活動。2026年のアジア大会ではTBSのアスリートアンバサダーを務めた。",
+  "affiliations": "JOCアスリート委員",
+  "achievements": "2012年ロンドン五輪で銀1・銅2（背泳ぎ・メドレーリレー）",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://number.bunshun.jp/articles/-/871685",
+    "label": "Number Web（2026年9月4日）"
+   },
+   {
+    "url": "https://www.j-cast.com/2025/08/29507052.html",
+    "label": "J-CAST（2025年8月29日）"
+   }
+  ],
+  "features": [
+   "olympic-medal"
+  ],
+  "era": "2010s"
+ }
+]

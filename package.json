@@ -1,0 +1,12 @@
+{
+ "name": "anohito",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "build": "node build.mjs",
+  "ranking": "node tools/fetch-ranking.mjs"
+ },
+ "optionalDependencies": {
+  "@google-analytics/data": "^4.0.0"
+ }
+}
