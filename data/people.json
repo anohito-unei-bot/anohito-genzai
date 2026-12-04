@@ -8277,5 +8277,225 @@
       "prodigy"
     ],
     "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "miyama-aya",
+    "name": "宮間あや",
+    "kana": "みやまあや",
+    "en": "Aya Miyama",
+    "genre": "サッカー",
+    "status": "JFA役職",
+    "retired": 2016,
+    "now": "現役引退後、2025年に日本サッカー協会（JFA）の女子委員会委員長補佐に就任し、女子サッカーの普及・強化に携わっている",
+    "affiliations": "岡山湯郷Belle、日テレ・ベレーザ",
+    "achievements": "なでしこジャパンの主将として2011年女子W杯優勝、2012年ロンドン五輪銀メダル",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://gendai.media/articles/-/167182",
+        "label": "現代ビジネス（プロフィール）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "world-cup",
+      "olympic-medal",
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "bando-ryuji",
+    "name": "播戸竜二",
+    "kana": "ばんどりゅうじ",
+    "en": "Ryuji Bando",
+    "genre": "サッカー",
+    "status": "サッカー解説者",
+    "retired": 2019,
+    "now": "現役引退後はサッカー解説者として活動し、SNSでも近況を発信している",
+    "affiliations": "ガンバ大阪、ヴィッセル神戸、セレッソ大阪ほか",
+    "achievements": "元日本代表FW、ガンバ大阪でJ1優勝",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://www.crank-in.net/news/181696",
+        "label": "クランクイン!（2026年2月）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "tomita-hiroyuki",
+    "name": "冨田洋之",
+    "kana": "とみたひろゆき",
+    "en": "Hiroyuki Tomita",
+    "genre": "体操",
+    "status": "大学監督",
+    "retired": 2008,
+    "now": "順天堂大学体操競技部の監督として、橋本大輝ら日本代表選手を指導している",
+    "affiliations": "セントラルスポーツ",
+    "achievements": "2004年アテネ五輪の男子団体金メダル（「栄光の架橋」の実況で知られる最終演技者）",
+    "confirmed": "2024年8月",
+    "sources": [
+      {
+        "url": "https://bunshun.jp/articles/-/72366",
+        "label": "文春オンライン（2024年）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "kashima-takehiro",
+    "name": "鹿島丈博",
+    "kana": "かしまたけひろ",
+    "en": "Takehiro Kashima",
+    "genre": "体操",
+    "status": "日本体操協会副会長",
+    "retired": 2009,
+    "now": "日本体操協会の副会長として、競技団体の運営に携わっている",
+    "affiliations": "セントラルスポーツ",
+    "achievements": "2004年アテネ五輪の男子団体金メダル、あん馬の世界王者",
+    "confirmed": "2024年8月",
+    "sources": [
+      {
+        "url": "https://bunshun.jp/articles/-/72366?page=3",
+        "label": "文春オンライン（2024年・冨田洋之インタビュー）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "mizutori-hisashi",
+    "name": "水鳥寿思",
+    "kana": "みずとりひさし",
+    "en": "Hisashi Mizutori",
+    "genre": "体操",
+    "status": "体操男子代表監督",
+    "retired": 2011,
+    "now": "体操男子日本代表の監督を務め、2024年パリ五輪の団体金メダルを率いた",
+    "affiliations": "徳洲会体操クラブ",
+    "achievements": "2004年アテネ五輪の男子団体金メダル",
+    "confirmed": "2024年8月",
+    "sources": [
+      {
+        "url": "https://bunshun.jp/articles/-/72366?page=3",
+        "label": "文春オンライン（2024年・冨田洋之インタビュー）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "tsukada-maki",
+    "name": "塚田真希",
+    "kana": "つかだまき",
+    "en": "Maki Tsukada",
+    "genre": "柔道",
+    "status": "指導者",
+    "retired": 2010,
+    "now": "柔道の指導者として監督を務め、選手の育成にあたっている",
+    "affiliations": "綜合警備保障",
+    "achievements": "2004年アテネ五輪女子78kg超級金メダル、2008年北京五輪銀メダル",
+    "confirmed": "確認できた記事の日付は不明（東スポWEB）",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/articles/photo/341730",
+        "label": "東スポWEB（皇后杯・監督コメント）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "kimura-saori",
+    "name": "木村沙織",
+    "kana": "きむらさおり",
+    "en": "Saori Kimura",
+    "genre": "バレーボール",
+    "status": "普及活動",
+    "retired": 2017,
+    "now": "現役引退後もバレーボール教室などの普及活動を続け、2026年8月には北京の日本人学校でクリニックを開いた",
+    "affiliations": "東レ・アローズ",
+    "achievements": "2012年ロンドン五輪で銅メダル、全日本女子の主将",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://imagelinkglobal.com/tags/KIMURA/",
+        "label": "ImageLink（2026年8月・北京でのクリニック）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "japan-national",
+      "retired"
+    ],
+    "era": "2010s"
   }
 ]
