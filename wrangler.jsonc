@@ -1,6 +1,6 @@
 {
   // Cloudflare Workers（静的サイト）設定：node build.mjs で dist/ を作り、それを公開する
-  "name": "anohito",
+  "name": "anohito-genzai",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./dist" }
 }
