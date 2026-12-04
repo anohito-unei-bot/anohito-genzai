@@ -7815,5 +7815,299 @@
       "retired"
     ],
     "era": "2000s"
+  },
+  {
+    "group": "カントリー娘。",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "satoda-mai",
+    "name": "里田まい",
+    "kana": "さとだまい",
+    "en": "Mai Satoda",
+    "genre": "アイドル",
+    "status": "タレント",
+    "retired": "現役",
+    "now": "タレントとしてSNSなどで発信を続け、2026年4月には13年ぶりにハロー!プロジェクト関連のイベントに参加した",
+    "affiliations": "カントリー娘。",
+    "achievements": "『クイズ!ヘキサゴンII』の「おバカキャラ」でブレイク、ユニット「Pabo」",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://www.jprime.jp/articles/photo/41170",
+        "label": "週刊女性PRIME（2026年4月）"
+      },
+      {
+        "url": "https://www.sakigake.jp/news/article/20260824OR0143/",
+        "label": "さきがけ（2026年8月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "nishioka-sumiko",
+    "name": "にしおかすみこ",
+    "kana": "にしおかすみこ",
+    "en": "Sumiko Nishioka",
+    "genre": "お笑い芸人",
+    "status": "芸人・エッセイスト",
+    "retired": "現役",
+    "now": "エッセイ連載『ポンコツ一家』を続け、2026年9月にシリーズ3冊目『ポンコツ一家 最後の2年』を刊行。ラジオ出演などもしている",
+    "affiliations": "—",
+    "achievements": "SM女王キャラのネタで2000年代後半にブレイク",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://gendai.media/articles/-/169898",
+        "label": "FRaU（2026年・新刊）"
+      },
+      {
+        "url": "https://thetv.jp/person/0000008567/",
+        "label": "ザテレビジョン（人物ページ）"
+      }
+    ],
+    "features": [
+      "ippatsu"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "suguri-fumie",
+    "name": "村主章枝",
+    "kana": "すぐりふみえ",
+    "en": "Fumie Suguri",
+    "genre": "フィギュアスケート",
+    "status": "コーチ・映画プロデューサー",
+    "retired": 2014,
+    "now": "2014年に現役を引退。2019年からアメリカで映画プロデューサーとして活動し、フィギュアスケートのコーチも務めている",
+    "affiliations": "—",
+    "achievements": "2006年トリノ五輪4位、四大陸選手権優勝",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://times.abema.tv/articles/-/10225894",
+        "label": "ABEMA TIMES（2026年）"
+      }
+    ],
+    "features": [
+      "overseas",
+      "career-change"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "ノーバディノウズ"
+    ],
+    "id": "nobodyknows",
+    "name": "nobodyknows+",
+    "kana": "のーばでぃのうず",
+    "en": "nobodyknows+",
+    "genre": "歌手・ミュージシャン",
+    "status": "音楽活動",
+    "retired": "現役",
+    "now": "名古屋を拠点に活動を続け、2025年も国内フェスやフィリピンのアニメ音楽イベントに出演した",
+    "affiliations": "—",
+    "achievements": "「ココロオドル」がヒット、「Hero's Come Back!!」が『NARUTO-ナルト- 疾風伝』初代OP",
+    "confirmed": "2025年7月",
+    "sources": [
+      {
+        "url": "https://www.concertarchives.org/bands/nobodyknows",
+        "label": "Concert Archives（ライブ履歴）"
+      },
+      {
+        "url": "https://www.setlist.fm/setlists/nobodyknows-63d5e2fb.html",
+        "label": "setlist.fm（ライブ履歴）"
+      }
+    ],
+    "features": [
+      "heisei-singer"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "shaku-yumiko",
+    "name": "釈由美子",
+    "kana": "しゃくゆみこ",
+    "en": "Yumiko Shaku",
+    "genre": "俳優・女優",
+    "status": "女優",
+    "retired": "現役",
+    "now": "女優として映画を中心に出演を続け、2026年3月公開の映画『ハローマイフレンド』に出演",
+    "affiliations": "—",
+    "achievements": "グラビアから女優へ。映画『ゴジラ×メカゴジラ』主演、ドラマ『スカイハイ』",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://natalie.mu/eiga/film/list/artist_id/32646",
+        "label": "映画ナタリー（出演作一覧）"
+      },
+      {
+        "url": "https://www.allcinema.net/person/pdf/294306",
+        "label": "allcinema（フィルモグラフィ）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "isoyama-sayaka",
+    "name": "磯山さやか",
+    "kana": "いそやまさやか",
+    "en": "Sayaka Isoyama",
+    "genre": "グラビアアイドル",
+    "status": "タレント・女優",
+    "retired": "現役",
+    "now": "バラエティ番組や女優業を続け、2025年10月にデビュー25周年写真集『余韻』を発売。2026年1月に重版が決まった",
+    "affiliations": "—",
+    "achievements": "2000年代を代表するグラビアアイドル",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://times.abema.tv/articles/-/10218308",
+        "label": "ABEMA TIMES（2026年1月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "テツトモ"
+    ],
+    "id": "tetsu-and-tomo",
+    "name": "テツandトモ",
+    "kana": "てつあんどとも",
+    "en": "Tetsu and Tomo",
+    "genre": "お笑い芸人",
+    "status": "営業・イベント中心に活動",
+    "retired": "現役",
+    "now": "全国のイベント出演を中心に活動。2026年7月には山形で冠イベント「テツトモフェスティバル Vol.3」を開いた",
+    "affiliations": "—",
+    "achievements": "「なんでだろう〜」で2003年流行語大賞、NHK紅白歌合戦出場",
+    "confirmed": "2026年7月",
+    "sources": [
+      {
+        "url": "https://events.jasumo.com/event/tetsutomo-festival-vol-3-japan-2026-ticket/",
+        "label": "JASUMO Events（2026年7月）"
+      }
+    ],
+    "features": [
+      "ippatsu"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "hamaguchi-kyoko",
+    "name": "浜口京子",
+    "kana": "はまぐちきょうこ",
+    "en": "Kyoko Hamaguchi",
+    "genre": "レスリング",
+    "status": "タレント・指導",
+    "retired": 2018,
+    "now": "現役引退後は浜口ジムでの指導やタレント活動を続け、2026年もプロレス関連のイベントや番組に登場している",
+    "affiliations": "アニマル浜口レスリング道場",
+    "achievements": "アテネ・北京五輪で銅メダル、世界選手権優勝5回",
+    "confirmed": "2026年5月",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/list/persons/%E6%B5%9C%E5%8F%A3%E4%BA%AC%E5%AD%90",
+        "label": "東スポWEB（2026年の記事一覧）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "narazaki-seigo",
+    "name": "楢崎正剛",
+    "kana": "ならざきせいごう",
+    "en": "Seigo Narazaki",
+    "genre": "サッカー",
+    "status": "指導者",
+    "retired": 2018,
+    "now": "2018年に現役を引退。名古屋グランパスのクラブスペシャルフェローやアカデミーGKコーチを務め、2021年からはJFAコーチも兼任",
+    "affiliations": "横浜フリューゲルス、名古屋グランパス",
+    "achievements": "J1歴代最多631試合出場、2010年JリーグMVP、W杯メンバー4回",
+    "confirmed": "最終確認できた公開活動は2021年2月（JFAコーチ就任）",
+    "sources": [
+      {
+        "url": "https://www.soccer-king.jp/news/japan/jl/20210219/1193730.html",
+        "label": "サッカーキング（2021年2月）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "world-cup",
+      "retired"
+    ],
+    "era": "2000s"
   }
 ]
