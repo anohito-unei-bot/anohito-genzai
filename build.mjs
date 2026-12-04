@@ -34,8 +34,11 @@ function write(rel, html, { index = true, lastmod = TODAY } = {}) {
 const up = (rel) => "../".repeat(rel.split("/").length - 1);
 
 function adSlot(name, r) {
-  if (C.adsenseClient)
-    return `<div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(C.adsenseClient)}" data-ad-format="auto" data-full-width-responsive="true" data-slot-name="${name}"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>`;
+  // 広告ユニットID（config.adSlots[name]）があればその位置に表示。なければ自動広告に任せて枠は出さない
+  const slot = C.adSlots && C.adSlots[name];
+  if (C.adsenseClient && slot)
+    return `<div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(C.adsenseClient)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>`;
+  if (C.adsenseClient) return "";
   return C.showAdPlaceholders ? `<div class="ad ad-ph" aria-hidden="true">広告スペース</div>` : "";
 }
 
