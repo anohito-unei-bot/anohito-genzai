@@ -10145,5 +10145,341 @@
       "ippatsu"
     ],
     "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "japan-national",
+      "world-cup",
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "myojin-tomokazu",
+    "name": "明神智和",
+    "kana": "みょうじんともかず",
+    "en": "Tomokazu Myojin",
+    "now": "ガンバ大阪のジュニアユース・ユース・トップチームのコーチを経て、2026年7月にガンバ大阪の監督に就任した",
+    "achievements": "2002年日韓W杯日本代表、柏・G大阪の中盤を支えた",
+    "confirmed": "2026年7月",
+    "sources": [
+      {
+        "url": "https://web.gekisaka.jp/news/jleague/detail/%3F455579-455579-fl",
+        "label": "ゲキサカ（2026年7月・監督就任）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "hirakawa-tadaaki",
+    "name": "平川忠亮",
+    "kana": "ひらかわただあき",
+    "en": "Tadaaki Hirakawa",
+    "now": "2026年シーズンはJ3・FC琉球の監督を務めている（その後の交代の可能性あり）",
+    "achievements": "浦和レッズ一筋でプレー、2007年ACL優勝",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "japan-national",
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "terada-shuhei",
+    "name": "寺田周平",
+    "kana": "てらだしゅうへい",
+    "en": "Shuhei Terada",
+    "now": "2026年シーズンはJ3・福島ユナイテッドFCの監督を務めている（その後の交代の可能性あり）",
+    "achievements": "川崎フロンターレのDF、元日本代表",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "japan-national",
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "takagi-takuya",
+    "name": "高木琢也",
+    "kana": "たかぎたくや",
+    "en": "Takuya Takagi",
+    "now": "2026年シーズンはJ1・V・ファーレン長崎の監督を務めている（その後の交代の可能性あり）",
+    "achievements": "1992年アジアカップ優勝、「アジアの大砲」",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "japan-national",
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "fujimoto-chikara",
+    "name": "藤本主税",
+    "kana": "ふじもとちから",
+    "en": "Chikara Fujimoto",
+    "now": "2026年シーズンはJ3・AC長野パルセイロの監督を務めている（その後の交代の可能性あり）",
+    "achievements": "広島・名古屋などでプレー、元日本代表",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "japan-national",
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "tsunoda-makoto",
+    "name": "角田誠",
+    "kana": "つのだまこと",
+    "en": "Makoto Tsunoda",
+    "now": "2026年シーズンはJ3・レイラック滋賀の監督を務めている（その後の交代の可能性あり）",
+    "achievements": "京都・川崎などのDF、元日本代表",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "yoshida-takayuki",
+    "name": "吉田孝行",
+    "kana": "よしだたかゆき",
+    "en": "Takayuki Yoshida",
+    "now": "2026年シーズンはJ1・清水エスパルスの監督を務めている（その後の交代の可能性あり）",
+    "achievements": "ヴィッセル神戸を2023年J1優勝に導いた（監督として）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "oshima-hideo",
+    "name": "大島秀夫",
+    "kana": "おおしまひでお",
+    "en": "Hideo Oshima",
+    "now": "2026年シーズンはJ1・横浜F・マリノスの監督を務めている（その後の交代の可能性あり）",
+    "achievements": "横浜FM・新潟などでFWとしてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "funakoshi-yuzo",
+    "name": "船越優蔵",
+    "kana": "ふなこしゆうぞう",
+    "en": "Yuzo Funakoshi",
+    "now": "2026年シーズンはJ2・アルビレックス新潟の監督を務めている（その後の交代の可能性あり）",
+    "achievements": "1990年代に日本代表候補のFWとして活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "katanosaka-tomohiro",
+    "name": "片野坂知宏",
+    "kana": "かたのさかともひろ",
+    "en": "Tomohiro Katanosaka",
+    "now": "2026年シーズンはJ3・ロアッソ熊本の監督を務めている（その後の交代の可能性あり）",
+    "achievements": "大分トリニータを監督としてJ3からJ1へ導いた",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "監督",
+    "genre": "サッカー",
+    "affiliations": "—",
+    "retired": "引退済み",
+    "id": "hasebe-shigetoshi",
+    "name": "長谷部茂利",
+    "kana": "はせべしげとし",
+    "en": "Shigetoshi Hasebe",
+    "now": "2026年シーズンはJ1・川崎フロンターレの監督を務めている（その後の交代の可能性あり）",
+    "achievements": "アビスパ福岡を2023年ルヴァン杯優勝に導いた（監督として）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
+        "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
+      }
+    ]
   }
 ]
