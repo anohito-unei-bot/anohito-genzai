@@ -8497,5 +8497,168 @@
       "retired"
     ],
     "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "sugiuchi-toshiya",
+    "name": "杉内俊哉",
+    "kana": "すぎうちとしや",
+    "en": "Toshiya Sugiuchi",
+    "genre": "野球",
+    "status": "コーチ",
+    "retired": 2018,
+    "now": "巨人の投手チーフコーチを務め、2027年シーズンも続投することが発表された",
+    "affiliations": "ダイエー・ソフトバンク、巨人",
+    "achievements": "2005年沢村賞、ノーヒットノーラン達成、WBC日本代表",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      },
+      {
+        "url": "https://www.tokyo-sports.co.jp/list/persons/%E6%9D%89%E5%86%85%E4%BF%8A%E5%93%89",
+        "label": "東スポWEB（2026年の記事一覧）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "ishii-takuro",
+    "name": "石井琢朗",
+    "kana": "いしいたくろう",
+    "en": "Takuro Ishii",
+    "genre": "野球",
+    "status": "コーチ",
+    "retired": 2012,
+    "now": "DeNAのコーチを経て2026年は巨人の二軍監督を務め、2027年からは巡回野手総合コーチとなる",
+    "affiliations": "大洋・横浜、広島",
+    "achievements": "1998年横浜の日本一メンバー、通算2000本安打",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      },
+      {
+        "url": "https://number.bunshun.jp/articles/-/868584",
+        "label": "Number Web（2025年12月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "nioka-tomohiro",
+    "name": "二岡智宏",
+    "kana": "におかともひろ",
+    "en": "Tomohiro Nioka",
+    "genre": "野球",
+    "status": "コーチ",
+    "retired": 2013,
+    "now": "巨人の一軍打撃コーチとして、2027年シーズンも指導にあたることが発表された",
+    "affiliations": "巨人、日本ハム",
+    "achievements": "巨人の遊撃手として活躍、2002年日本一",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "野人"
+    ],
+    "id": "okano-masayuki",
+    "name": "岡野雅行",
+    "kana": "おかのまさゆき",
+    "en": "Masayuki Okano",
+    "genre": "サッカー",
+    "status": "クラブ役員",
+    "retired": 2009,
+    "now": "ガイナーレ鳥取の代表取締役GMを2024年末に退任し、2025年から南葛SCの事業本部長を務めている",
+    "affiliations": "浦和レッズ、ヴィッセル神戸、ガイナーレ鳥取",
+    "achievements": "1997年「ジョホールバルの歓喜」で日本を初のW杯出場に導くゴール",
+    "confirmed": "2024年12月",
+    "sources": [
+      {
+        "url": "https://www.soccer-king.jp/news/japan/japan_other/20241223/1968941.html",
+        "label": "サッカーキング（2024年12月）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "world-cup",
+      "retired"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "hagiwara-tomoko",
+    "name": "萩原智子",
+    "kana": "はぎわらともこ",
+    "en": "Tomoko Hagiwara",
+    "genre": "水泳",
+    "status": "普及活動",
+    "retired": 2009,
+    "now": "自身の名前を冠した小学生向け大会「萩原智子杯」を開くなど、水泳の普及活動を続けている。2026年1月の春日井大会には約870人が出場した",
+    "affiliations": "—",
+    "achievements": "2000年シドニー五輪代表、「ハギトモ」の愛称で人気",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://www.spofure-kasugai.or.jp/sports/pool/wp-content/uploads/sites/4/2026/02/9b10521d0291a7d279f6325eb1c24f61.pdf",
+        "label": "春日井市スポーツ・ふれあい財団（2026年1月大会報告）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
   }
 ]
