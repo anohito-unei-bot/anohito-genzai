@@ -8109,5 +8109,173 @@
       "retired"
     ],
     "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "funaki-kazuyoshi",
+    "name": "船木和喜",
+    "kana": "ふなきかずよし",
+    "en": "Kazuyoshi Funaki",
+    "genre": "その他のスポーツ",
+    "status": "現役ジャンパー・解説",
+    "retired": "現役",
+    "now": "50代になってもスキージャンプの現役選手として活動を続けている。2026年のミラノ・コルティナ五輪ではジャンプ競技の解説も務めた",
+    "affiliations": "—",
+    "achievements": "1998年長野五輪でラージヒルと団体の金メダル、ノーマルヒルの銀メダル",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/articles/-/869411",
+        "label": "Number Web（2026年2月）"
+      }
+    ],
+    "features": [
+      "olympic-medal"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "iwamura-akinori",
+    "name": "岩村明憲",
+    "kana": "いわむらあきのり",
+    "en": "Akinori Iwamura",
+    "genre": "野球",
+    "status": "独立リーグ球団経営",
+    "retired": 2017,
+    "now": "BCリーグ・福島レッドホープスで選手兼任監督を務めた後、経営に専念。2026年は運営会社の会長兼GMとして球団を率いている",
+    "affiliations": "ヤクルト、レイズ、パイレーツ、アスレチックス、楽天",
+    "achievements": "2006・2009年WBC連覇メンバー、2008年レイズのワールドシリーズ進出に貢献",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000006.000175711.html",
+        "label": "PR TIMES（2026年4月）"
+      },
+      {
+        "url": "https://www.pref.fukushima.lg.jp/site/fuku-5stars/red-hopes.html",
+        "label": "福島県（球団紹介・2026年10月更新）"
+      }
+    ],
+    "features": [
+      "overseas",
+      "japan-national",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "ogasawara-michihiro",
+    "name": "小笠原道大",
+    "kana": "おがさわらみちひろ",
+    "en": "Michihiro Ogasawara",
+    "genre": "野球",
+    "status": "コーチ",
+    "retired": 2015,
+    "now": "中日の二軍監督や巨人のコーチを経て、2027年シーズンから楽天の打撃コーチに就任することが発表された",
+    "affiliations": "日本ハム、巨人、中日",
+    "achievements": "「ガッツ」の愛称で知られる強打者。2006・2007年に2年連続MVP",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.hb-nippon.com/articles/18837?page=1",
+        "label": "高校野球ドットコム（楽天2027年コーチ陣）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "玉ノ井親方"
+    ],
+    "id": "tochiazuma",
+    "name": "栃東",
+    "kana": "とちあずま",
+    "en": "Tochiazuma",
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2007,
+    "now": "引退後は年寄・玉ノ井を襲名し、玉ノ井部屋の師匠として弟子を育てている",
+    "affiliations": "玉ノ井部屋",
+    "achievements": "元大関、幕内優勝3回",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/premier/articles/18410",
+        "label": "Number（2025年3月）"
+      },
+      {
+        "url": "https://blogtag.ameba.jp/news/%E6%A0%83%E6%9D%B1",
+        "label": "アメーバニュース（玉ノ井部屋の夏合宿）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "id": "ito-midori",
+    "name": "伊藤みどり",
+    "kana": "いとうみどり",
+    "en": "Midori Ito",
+    "genre": "フィギュアスケート",
+    "status": "スケート普及活動",
+    "retired": 1996,
+    "now": "大会の表彰プレゼンターやスケート教室の講師などを務め、2025年12月には全日本選手権の会場で開かれた教室で特別講師を担当した",
+    "affiliations": "—",
+    "achievements": "女子で世界初のトリプルアクセル成功、1992年アルベールビル五輪銀メダル",
+    "confirmed": "2025年12月",
+    "sources": [
+      {
+        "url": "https://www.hokkaido-np.co.jp/article/1252077/",
+        "label": "北海道新聞（2025年12月）"
+      },
+      {
+        "url": "https://number.bunshun.jp/articles/-/868187",
+        "label": "Number Web（2025年11月・NHK杯）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "prodigy"
+    ],
+    "era": "1990s"
   }
 ]
