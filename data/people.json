@@ -8660,5 +8660,455 @@
       "retired"
     ],
     "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "shimizu-takayuki",
+    "name": "清水隆行",
+    "kana": "しみずたかゆき",
+    "en": "Takayuki Shimizu",
+    "genre": "野球",
+    "retired": 2009,
+    "now": "巨人の一軍打撃チーフコーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "巨人の主力外野手として活躍、2002年最多安打",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "kawai-masahiro",
+    "name": "川相昌弘",
+    "kana": "かわいまさひろ",
+    "en": "Masahiro Kawai",
+    "genre": "野球",
+    "retired": 2006,
+    "now": "巨人の一軍ディフェンスコーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "犠打の世界記録を持つ名脇役",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "kamei-yoshiyuki",
+    "name": "亀井善行",
+    "kana": "かめいよしゆき",
+    "en": "Yoshiyuki Kamei",
+    "genre": "野球",
+    "retired": 2021,
+    "now": "巨人の一軍外野守備走塁コーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "巨人一筋でプレーした外野手",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "utsumi-tetsuya",
+    "name": "内海哲也",
+    "kana": "うつみてつや",
+    "en": "Tetsuya Utsumi",
+    "genre": "野球",
+    "retired": 2022,
+    "now": "巨人の一軍投手コーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "巨人のエース左腕として2年連続最多勝",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "kinjo-tatsuhiko",
+    "name": "金城龍彦",
+    "kana": "きんじょうたつひこ",
+    "en": "Tatsuhiko Kinjo",
+    "genre": "野球",
+    "retired": 2016,
+    "now": "巨人の二軍打撃チーフコーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "2000年に首位打者と新人王を同時受賞",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "suzuki-takahiro",
+    "name": "鈴木尚広",
+    "kana": "すずきたかひろ",
+    "en": "Takahiro Suzuki",
+    "genre": "野球",
+    "retired": 2016,
+    "now": "巨人の二軍外野守備走塁コーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "「代走の切り札」として知られた俊足外野手",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "otake-kan",
+    "name": "大竹寛",
+    "kana": "おおたけかん",
+    "en": "Kan Otake",
+    "genre": "野球",
+    "retired": 2022,
+    "now": "巨人の三軍投手チーフコーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "広島・巨人で先発投手として活躍",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "wakiya-ryota",
+    "name": "脇谷亮太",
+    "kana": "わきやりょうた",
+    "en": "Ryota Wakiya",
+    "genre": "野球",
+    "retired": "引退済み",
+    "now": "巨人の二軍内野守備走塁コーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "巨人・西武で内野手として活躍",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/713514/",
+        "label": "BASEBALL KING（巨人2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "akahori-motoyuki",
+    "name": "赤堀元之",
+    "kana": "あかほりもとゆき",
+    "en": "Motoyuki Akahori",
+    "genre": "野球",
+    "retired": "引退済み",
+    "now": "楽天の投手コーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "近鉄の抑え投手として活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.hb-nippon.com/articles/18837?page=2",
+        "label": "高校野球ドットコム（楽天2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "masui-hirotoshi",
+    "name": "増井浩俊",
+    "kana": "ますいひろとし",
+    "en": "Hirotoshi Masui",
+    "genre": "野球",
+    "retired": 2022,
+    "now": "楽天の投手コーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "日本ハム・オリックスで守護神として活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.hb-nippon.com/articles/18837?page=2",
+        "label": "高校野球ドットコム（楽天2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "tsuruoka-shinya",
+    "name": "鶴岡慎也",
+    "kana": "つるおかしんや",
+    "en": "Shinya Tsuruoka",
+    "genre": "野球",
+    "retired": "引退済み",
+    "now": "楽天のバッテリーコーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "日本ハム・ソフトバンクで捕手として活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.hb-nippon.com/articles/18837?page=2",
+        "label": "高校野球ドットコム（楽天2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "haru-toshio",
+    "name": "波留敏夫",
+    "kana": "はるとしお",
+    "en": "Toshio Haru",
+    "genre": "野球",
+    "retired": "引退済み",
+    "now": "楽天の外野守備走塁コーチ（2027年）を務めている",
+    "affiliations": "—",
+    "achievements": "1998年横浜の日本一メンバー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.hb-nippon.com/articles/18837?page=2",
+        "label": "高校野球ドットコム（楽天2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "saito-kazumi",
+    "name": "斉藤和巳",
+    "kana": "さいとうかずみ",
+    "en": "Kazumi Saito",
+    "genre": "野球",
+    "retired": 2013,
+    "now": "ソフトバンクの二軍監督（2026年）を務めている",
+    "affiliations": "—",
+    "achievements": "2003年・2006年に沢村賞",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/680446/",
+        "label": "BASEBALL KING（ソフトバンク2026年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "honda-yuichi",
+    "name": "本多雄一",
+    "kana": "ほんだゆういち",
+    "en": "Yuichi Honda",
+    "genre": "野球",
+    "retired": 2018,
+    "now": "ソフトバンクの内野守備走塁兼作戦コーチ（2026年）を務めている",
+    "affiliations": "—",
+    "achievements": "2年連続盗塁王",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/680446/",
+        "label": "BASEBALL KING（ソフトバンク2026年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "hosokawa-toru",
+    "name": "細川亨",
+    "kana": "ほそかわとおる",
+    "en": "Toru Hosokawa",
+    "genre": "野球",
+    "retired": "引退済み",
+    "now": "ソフトバンクのバッテリーコーチ（2026年）を務めている",
+    "affiliations": "—",
+    "achievements": "西武・ソフトバンクなどで捕手として活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/680446/",
+        "label": "BASEBALL KING（ソフトバンク2026年コーチ陣）"
+      }
+    ]
   }
 ]
