@@ -7220,5 +7220,306 @@
       "overseas"
     ],
     "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "masu-taichi",
+    "name": "桝太一",
+    "kana": "ますたいち",
+    "en": "Taichi Masu",
+    "genre": "アナウンサー",
+    "status": "転身（研究者）",
+    "retired": "現役",
+    "now": "2022年に日本テレビを退社し、同志社大学ハリス理化学研究所の助教として科学コミュニケーションを研究。副業として一部のテレビ番組にも出演している",
+    "affiliations": "日本テレビ",
+    "achievements": "『ZIP!』『真相報道バンキシャ！』のメインMC",
+    "confirmed": "2025年1月",
+    "sources": [
+      {
+        "url": "https://www.businessinsider.jp/article/2511-science-communication-masu/",
+        "label": "Business Insider Japan（2025年1月）"
+      },
+      {
+        "url": "https://nrid.nii.ac.jp/ja/nrid/1000040961975",
+        "label": "KAKEN（研究者情報）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "aoki-yuko",
+    "name": "青木裕子",
+    "kana": "あおきゆうこ",
+    "en": "Yuko Aoki",
+    "genre": "アナウンサー",
+    "status": "フリーアナウンサー",
+    "retired": "現役",
+    "now": "2012年末にTBSを退社してフリーに転向。雑誌モデルやイベント出演などで活動している",
+    "affiliations": "TBS",
+    "achievements": "『サンデージャポン』『はなまるマーケット』などに出演",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://thetv.jp/person/1000046821/",
+        "label": "WEBザテレビジョン（プロフィール・2026年8月イベント）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "メロ"
+    ],
+    "id": "carmelo-anthony",
+    "name": "カーメロ・アンソニー",
+    "kana": "かーめろあんそにー",
+    "en": "Carmelo Anthony",
+    "genre": "バスケットボール",
+    "status": "解説者",
+    "retired": 2023,
+    "now": "2023年に現役を引退し、ポッドキャスト『7PM in Brooklyn』を配信。2025-26シーズンからNBCのNBA中継でアナリストを務めている",
+    "affiliations": "ナゲッツ、ニックス、サンダー、ロケッツ、ブレイザーズ、レイカーズ",
+    "achievements": "NBA歴代9位の通算28,289得点、五輪金メダル3回",
+    "confirmed": "2025年",
+    "sources": [
+      {
+        "url": "https://www.si.com/nba/carmelo-anthony-hired-nbc-nba-studio-analyst-next-season",
+        "label": "Sports Illustrated（NBCアナリスト就任）"
+      }
+    ],
+    "features": [
+      "nba-star",
+      "olympic-medal"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "kiyotake-hiroshi",
+    "name": "清武弘嗣",
+    "kana": "きよたけひろし",
+    "en": "Hiroshi Kiyotake",
+    "genre": "サッカー",
+    "status": "現役続行",
+    "retired": "現役",
+    "now": "セレッソ大阪・鳥栖を経て、2025年に16年ぶりに地元の大分トリニータへ復帰。J2でプレーを続けている",
+    "affiliations": "大分、C大阪、ニュルンベルク、ハノーファー、セビージャ、鳥栖",
+    "achievements": "2014年W杯・2012年ロンドン五輪日本代表、国際Aマッチ43試合",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.jleague.jp/player/800110/",
+        "label": "Jリーグ公式（2026年6月更新）"
+      },
+      {
+        "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/2024-1221-oita-kiyotake/blt7bbaeaf5b0380eda",
+        "label": "GOAL（大分復帰）"
+      }
+    ],
+    "features": [
+      "overseas",
+      "japan-national",
+      "world-cup"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "koroki-shinzo",
+    "name": "興梠慎三",
+    "kana": "こうろきしんぞう",
+    "en": "Shinzo Koroki",
+    "genre": "サッカー",
+    "status": "クラブスタッフ",
+    "retired": 2024,
+    "now": "2024年限りで現役を引退。浦和レッズでパートナー営業担当とアカデミーのロールモデルコーチを務め、2025年12月に引退試合を開催した",
+    "affiliations": "鹿島、浦和、札幌",
+    "achievements": "J1通算526試合168得点（歴代2位）",
+    "confirmed": "2025年12月",
+    "sources": [
+      {
+        "url": "https://www.soccer-king.jp/news/japan/jl/20250203/1984925.html",
+        "label": "サッカーキング（2025年2月）"
+      },
+      {
+        "url": "https://times.abema.tv/articles/-/10214442",
+        "label": "ABEMA TIMES（2025年12月・引退試合）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "sato-hisato",
+    "name": "佐藤寿人",
+    "kana": "さとうひさと",
+    "en": "Hisato Sato",
+    "genre": "サッカー",
+    "status": "解説者",
+    "retired": 2020,
+    "now": "現役引退後はサッカー解説者として活動。2026年もイベント出演やメディアでの日本代表・Jリーグの解説を続けている",
+    "affiliations": "市原、C大阪、仙台、広島、名古屋、千葉",
+    "achievements": "2012年J1得点王・MVP、J1通算161得点",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/articles/-/870903",
+        "label": "Number Web（2026年6月）"
+      },
+      {
+        "url": "https://www.footballchannel.jp/?p=900075",
+        "label": "フットボールチャンネル（2026年）"
+      }
+    ],
+    "features": [
+      "japan-national"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "yamanaka-shinsuke",
+    "name": "山中慎介",
+    "kana": "やまなかしんすけ",
+    "en": "Shinsuke Yamanaka",
+    "genre": "ボクサー",
+    "status": "解説者",
+    "retired": 2018,
+    "now": "現役引退後はボクシング中継の解説者として活動し、2026年も世界戦などで解説を務めている",
+    "affiliations": "帝拳ジム",
+    "achievements": "WBC世界バンタム級王座を12度防衛",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://sportiva.shueisha.co.jp/clm/othersports/fight/2026/04/30/post_41/",
+        "label": "Sportiva（2026年4月）"
+      },
+      {
+        "url": "https://sportiva.shueisha.co.jp/clm/othersports/fight/2026/09/26/post_68/",
+        "label": "Sportiva（2026年9月）"
+      }
+    ],
+    "features": [],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "ohashi-yui",
+    "name": "大橋悠依",
+    "kana": "おおはしゆい",
+    "en": "Yui Ohashi",
+    "genre": "水泳",
+    "status": "引退",
+    "retired": 2024,
+    "now": "2024年10月に引退会見を開き、現役生活を終えた。その後は水泳教室などのイベントで子どもたちに指導している",
+    "affiliations": "イトマン東進",
+    "achievements": "東京五輪 女子200m・400m個人メドレー金メダル",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/list/persons/%E5%A4%A7%E6%A9%8B%E6%82%A0%E4%BE%9D",
+        "label": "東スポWEB（2024年引退会見・2026年3月）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "フィリォ"
+    ],
+    "id": "francisco-filho",
+    "name": "フランシスコ・フィリォ",
+    "kana": "ふらんしすこふぃりょ",
+    "en": "Francisco Filho",
+    "genre": "格闘家",
+    "status": "指導者",
+    "retired": 2004,
+    "now": "空手7段の師範として指導を続け、KWU SENSHIの南米代表を務めている",
+    "affiliations": "極真会館",
+    "achievements": "外国人初の極真世界王者、K-1でアンディ・フグらに勝利",
+    "confirmed": "最終確認できた公開活動は所属団体の公式紹介",
+    "sources": [
+      {
+        "url": "https://senshi.com/bg/leaders/shihan-francisco-filho",
+        "label": "SENSHI 公式（プロフィール）"
+      },
+      {
+        "url": "https://senshi.com/?p=33704",
+        "label": "SENSHI（インタビュー）"
+      }
+    ],
+    "features": [
+      "k1",
+      "overseas"
+    ],
+    "era": "1990s"
   }
 ]
