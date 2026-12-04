@@ -10020,5 +10020,130 @@
         "label": "高校野球ドットコム（広島2027年コーチ陣）"
       }
     ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "kuniyama-hasen",
+    "name": "国山ハセン",
+    "kana": "くにやまはせん",
+    "en": "Hasen Kuniyama",
+    "genre": "アナウンサー",
+    "status": "起業家",
+    "retired": "—",
+    "now": "TBSアナウンサーからPIVOTを経てアメリカで起業。2026年11月には最初の事業がうまくいかなかったことを公表し、新しい事業に挑戦していると明かした",
+    "achievements": "TBSで報道・情報番組を担当",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://agora-web.jp/?p=548153",
+        "label": "アゴラ（2026年11月・本人投稿の紹介）"
+      }
+    ],
+    "features": [
+      "career-change",
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "住谷正樹"
+    ],
+    "affiliations": "吉本興業",
+    "id": "razor-ramon-hg",
+    "name": "レイザーラモンHG",
+    "kana": "れいざーらもんえいちじー",
+    "en": "Razor Ramon HG",
+    "genre": "お笑い芸人",
+    "status": "芸人・画家",
+    "retired": "現役",
+    "now": "芸人活動を続けるかたわら、絵の仕事が増えている。2024年には現代美術の即売会に作品を出展した",
+    "achievements": "2005年ごろ「ハードゲイ」キャラで大ブレイク",
+    "confirmed": "2025年8月",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/list/persons/%E3%83%AC%E3%82%A4%E3%82%B6%E3%83%BC%E3%83%A9%E3%83%A2%E3%83%B3%EF%BC%A8%EF%BC%A7",
+        "label": "東スポWEB（記事一覧）"
+      }
+    ],
+    "features": [
+      "ippatsu"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "AKB48",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "uchida-mayumi",
+    "name": "内田眞由美",
+    "kana": "うちだまゆみ",
+    "en": "Mayumi Uchida",
+    "genre": "アイドル",
+    "status": "焼肉店経営",
+    "retired": "—",
+    "now": "AKB48を卒業後、焼肉店を経営する実業家に転身した",
+    "achievements": "AKB48のじゃんけん選抜でセンターを獲得",
+    "confirmed": "2024年5月",
+    "sources": [
+      {
+        "url": "https://oceans.tokyo.jp/series/list/second-career",
+        "label": "OCEANS 連載「セカンドキャリアのリアル」"
+      }
+    ],
+    "features": [
+      "akb48",
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "parkmansur",
+    "name": "パークマンサー",
+    "kana": "ぱーくまんさー",
+    "en": "Park Mansur",
+    "genre": "お笑い芸人",
+    "status": "農業",
+    "retired": "—",
+    "now": "富山で農家を始め、芸人活動と並行して農業に取り組んでいる",
+    "achievements": "「軟式globe。」として2000年代前半に人気",
+    "confirmed": "2023年11月",
+    "sources": [
+      {
+        "url": "https://oceans.tokyo.jp/series/list/second-career",
+        "label": "OCEANS 連載「セカンドキャリアのリアル」"
+      }
+    ],
+    "features": [
+      "career-change",
+      "ippatsu"
+    ],
+    "era": "2000s"
   }
 ]
