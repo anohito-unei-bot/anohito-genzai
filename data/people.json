@@ -1116,8 +1116,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2000s"
+      "ippatsu"
     ],
     "group": "",
     "era": "2000s",
@@ -1149,8 +1148,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2000s"
+      "ippatsu"
     ],
     "group": "",
     "era": "2000s",
@@ -1182,8 +1180,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2000s"
+      "ippatsu"
     ],
     "group": "",
     "era": "2000s",
@@ -1215,8 +1212,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2010s"
+      "ippatsu"
     ],
     "group": "",
     "era": "2010s",
@@ -1248,8 +1244,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2000s"
+      "ippatsu"
     ],
     "group": "",
     "era": "2000s",
@@ -1281,8 +1276,7 @@
       }
     ],
     "features": [
-      "morning-musume",
-      "2000s"
+      "morning-musume"
     ],
     "group": "モーニング娘。",
     "era": "2000s",
@@ -1314,8 +1308,7 @@
       }
     ],
     "features": [
-      "akb48",
-      "2010s"
+      "akb48"
     ],
     "group": "AKB48",
     "era": "2010s",
@@ -1379,9 +1372,7 @@
         "label": "情報源"
       }
     ],
-    "features": [
-      "2010s"
-    ],
+    "features": [],
     "group": "",
     "era": "2010s",
     "featured": false,
@@ -1410,8 +1401,7 @@
       }
     ],
     "features": [
-      "career-change",
-      "2010s"
+      "career-change"
     ],
     "group": "",
     "era": "2010s",
@@ -1441,8 +1431,7 @@
       }
     ],
     "features": [
-      "career-change",
-      "2000s"
+      "career-change"
     ],
     "group": "",
     "era": "2000s",
@@ -1472,8 +1461,7 @@
       }
     ],
     "features": [
-      "retired",
-      "2000s"
+      "retired"
     ],
     "group": "",
     "era": "2000s",
@@ -1540,8 +1528,7 @@
     ],
     "features": [
       "ippatsu",
-      "career-change",
-      "2000s"
+      "career-change"
     ],
     "era": "2000s",
     "updated": "2026-12-03",
@@ -1575,8 +1562,7 @@
     ],
     "features": [
       "ippatsu",
-      "career-change",
-      "2000s"
+      "career-change"
     ],
     "era": "2000s",
     "updated": "2026-12-03",
@@ -1614,8 +1600,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2000s"
+      "ippatsu"
     ],
     "era": "2000s",
     "updated": "2026-12-03",
@@ -1648,8 +1633,7 @@
       }
     ],
     "features": [
-      "prodigy",
-      "2010s"
+      "prodigy"
     ],
     "era": "2010s",
     "updated": "2026-12-03",
@@ -1682,8 +1666,7 @@
       }
     ],
     "features": [
-      "prodigy",
-      "2000s"
+      "prodigy"
     ],
     "era": "2000s",
     "updated": "2026-12-03",
@@ -1715,8 +1698,7 @@
       }
     ],
     "features": [
-      "prodigy",
-      "2010s"
+      "prodigy"
     ],
     "era": "2010s",
     "updated": "2026-12-03",
@@ -1753,8 +1735,7 @@
     ],
     "features": [
       "prodigy",
-      "career-change",
-      "2000s"
+      "career-change"
     ],
     "era": "2000s",
     "updated": "2026-12-03",
@@ -1786,8 +1767,7 @@
       }
     ],
     "features": [
-      "retired",
-      "2010s"
+      "retired"
     ],
     "era": "2010s",
     "updated": "2026-12-03",
@@ -1820,8 +1800,7 @@
     ],
     "features": [
       "retired",
-      "child-actor",
-      "2000s"
+      "child-actor"
     ],
     "era": "2000s",
     "updated": "2026-12-03",
@@ -1856,9 +1835,7 @@
         "label": "文春オンライン"
       }
     ],
-    "features": [
-      "2000s"
-    ],
+    "features": [],
     "era": "2000s",
     "updated": "2026-12-03",
     "added": "2026-12-03"
@@ -1965,8 +1942,7 @@
       }
     ],
     "features": [
-      "koshien",
-      "2010s"
+      "koshien"
     ],
     "era": "2010s",
     "updated": "2026-12-04",
@@ -2032,8 +2008,7 @@
     "features": [
       "prodigy",
       "japan-national",
-      "world-cup",
-      "2000s"
+      "world-cup"
     ],
     "era": "2000s",
     "updated": "2026-12-04",
@@ -2070,8 +2045,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2000s"
+      "ippatsu"
     ],
     "era": "2000s",
     "updated": "2026-12-04",
@@ -2103,8 +2077,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2010s"
+      "ippatsu"
     ],
     "era": "2010s",
     "updated": "2026-12-04",
@@ -2137,8 +2110,7 @@
       }
     ],
     "features": [
-      "prodigy",
-      "2000s"
+      "prodigy"
     ],
     "era": "2000s",
     "updated": "2026-12-04",
@@ -2169,8 +2141,7 @@
     ],
     "features": [
       "japan-national",
-      "overseas",
-      "2010s"
+      "overseas"
     ],
     "era": "2010s",
     "updated": "2026-12-04",
@@ -2202,8 +2173,7 @@
       }
     ],
     "features": [
-      "world-cup",
-      "2010s"
+      "world-cup"
     ],
     "era": "2010s",
     "updated": "2026-12-04",
@@ -2233,8 +2203,7 @@
       }
     ],
     "features": [
-      "ippatsu",
-      "2010s"
+      "ippatsu"
     ],
     "era": "2010s",
     "updated": "2026-12-04",
@@ -2266,9 +2235,7 @@
         "label": "サッカーキング（2026年2月19日）"
       }
     ],
-    "features": [
-      "2010s"
-    ],
+    "features": [],
     "era": "2010s",
     "updated": "2026-12-04",
     "added": "2026-12-04"
@@ -6458,5 +6425,468 @@
       "band"
     ],
     "era": "1990s"
+  },
+  {
+    "group": "2700",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "2700 ツネ",
+      "常道裕史"
+    ],
+    "id": "tsune-2700",
+    "name": "ツネ",
+    "kana": "つね",
+    "en": "Tsune",
+    "genre": "お笑い芸人",
+    "status": "海外挑戦",
+    "retired": "現役",
+    "now": "2023年8月にコンビ「2700」を脱退し、アメリカでのコメディアン挑戦に力を注ぐ。2026年8月には応急手当普及員の資格取得を報告",
+    "affiliations": "2700",
+    "achievements": "「右ひじ左ひじ交互に見て」のリズムネタでブレイク",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://www.excite.co.jp/news/article/SportsHochi_20260806_OHT1T51246/",
+        "label": "スポーツ報知（2026年8月6日）"
+      },
+      {
+        "url": "https://news.allabout.co.jp/articles/o/65258/",
+        "label": "All About ニュース（2023年8月・脱退発表）"
+      }
+    ],
+    "features": [
+      "ippatsu",
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "パンチ浜崎",
+      "ノーパンチ松尾"
+    ],
+    "id": "the-punch",
+    "name": "ザ・パンチ",
+    "kana": "ざぱんち",
+    "en": "The Punch",
+    "genre": "お笑い芸人",
+    "status": "現役続行",
+    "retired": "現役",
+    "now": "「THE SECOND」準優勝で再注目され、マシンガンズとのYouTubeチャンネルやネットラジオ、テレビのロケ企画などに出演",
+    "affiliations": "吉本興業",
+    "achievements": "M-1グランプリ2008ファイナリスト、THE SECOND準優勝",
+    "confirmed": "2025年8月",
+    "sources": [
+      {
+        "url": "https://natalie.mu/owarai/news/614292",
+        "label": "お笑いナタリー（YouTubeチャンネル開設）"
+      },
+      {
+        "url": "https://natalie.mu/owarai/news/635306",
+        "label": "お笑いナタリー（2025年8月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "toda-kazuyuki",
+    "name": "戸田和幸",
+    "kana": "とだかずゆき",
+    "en": "Kazuyuki Toda",
+    "genre": "サッカー",
+    "status": "解説者",
+    "retired": 2013,
+    "now": "2023〜2024年にSC相模原の監督を務めたのち、サッカー解説者として活動。2026年のW杯でも解説を担当",
+    "affiliations": "清水、トッテナム、ADOデン・ハーグ、東京V、広島、千葉ほか",
+    "achievements": "2002年日韓W杯で全4試合に出場、国際Aマッチ20試合1得点",
+    "confirmed": "2026年7月",
+    "sources": [
+      {
+        "url": "https://news.livedoor.com/article/detail/31841369/",
+        "label": "ライブドアニュース（2026年7月・W杯解説）"
+      },
+      {
+        "url": "https://www.footballchannel.jp/2025/08/24/post764031/3/",
+        "label": "フットボールチャンネル（相模原監督時代）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "world-cup",
+      "overseas"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "ノリ"
+    ],
+    "id": "nakamura-norihiro",
+    "name": "中村紀洋",
+    "kana": "なかむらのりひろ",
+    "en": "Norihiro Nakamura",
+    "genre": "野球",
+    "status": "野球評論・イベント出演",
+    "retired": 2014,
+    "now": "中日の二軍打撃コーチを退団後は、野球イベントへの出演やSNSでの発信を続けている",
+    "affiliations": "近鉄、ドジャース、オリックス、中日、楽天、DeNA",
+    "achievements": "近鉄「いてまえ打線」の4番、2001年打点王",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://www.baseballchannel.jp/npb/289139/",
+        "label": "ベースボールチャンネル（2026年9月）"
+      },
+      {
+        "url": "https://www.tokyo-sports.co.jp/articles/photo/278665",
+        "label": "東スポWEB（中日コーチ退団）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "今岡誠"
+    ],
+    "id": "imaoka-makoto",
+    "name": "今岡真訪",
+    "kana": "いまおかまこと",
+    "en": "Makoto Imaoka",
+    "genre": "野球",
+    "status": "評論・執筆",
+    "retired": 2012,
+    "now": "2023年から阪神の一軍打撃コーチを務め、2025年限りで退団。2026年は日刊ゲンダイでコラムを連載している",
+    "affiliations": "阪神、ロッテ",
+    "achievements": "2003年首位打者、2005年に球団記録の147打点で打点王",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.nikkan-gendai.com/articles/view/sports/369648",
+        "label": "日刊ゲンダイ（本人コラム）"
+      }
+    ],
+    "features": [
+      "draft1"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "funaki-masakatsu",
+    "name": "船木誠勝",
+    "kana": "ふなきまさかつ",
+    "en": "Masakatsu Funaki",
+    "genre": "プロレスラー",
+    "status": "現役続行",
+    "retired": "現役",
+    "now": "50代でも現役のプロレスラーとして試合を続け、ノアのGHCナショナル王座を防衛するなど各団体に出場",
+    "affiliations": "新日本、UWF、藤原組、パンクラス",
+    "achievements": "パンクラス創設メンバー、総合格闘技の先駆者",
+    "confirmed": "2026年12月（試合予定）",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/articles/-/165562",
+        "label": "東スポWEB（GHCナショナル王座V2）"
+      },
+      {
+        "url": "https://eplus.jp/sf/word/103288",
+        "label": "イープラス（2026年12月20日大会）"
+      }
+    ],
+    "features": [
+      "pride"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "ドログバ"
+    ],
+    "id": "didier-drogba",
+    "name": "ディディエ・ドログバ",
+    "kana": "でぃでぃえどろぐば",
+    "en": "Didier Drogba",
+    "genre": "サッカー",
+    "status": "引退",
+    "retired": 2018,
+    "now": "2018年に現役を引退。その後もマルセイユのレジェンドマッチ（2025年5月）などに出場している",
+    "affiliations": "マルセイユ、チェルシー、上海申花、ガラタサライ、モントリオール・インパクト、フェニックス・ライジング",
+    "achievements": "2012年チェルシーでCL優勝、コートジボワール代表で歴代最多得点",
+    "confirmed": "2025年5月",
+    "sources": [
+      {
+        "url": "https://ligue1.com/en/articles/l1_article_4552-",
+        "label": "Ligue 1 公式（2026年3月）"
+      }
+    ],
+    "features": [
+      "overseas",
+      "world-cup"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "KG",
+      "ガーネット"
+    ],
+    "id": "kevin-garnett",
+    "name": "ケビン・ガーネット",
+    "kana": "けびんがーねっと",
+    "en": "Kevin Garnett",
+    "genre": "バスケットボール",
+    "status": "球団アンバサダー",
+    "retired": 2016,
+    "now": "2025年12月、古巣ティンバーウルブズとWNBAリンクスに事業・地域活動・コンテンツ制作などを担う役職で復帰。背番号21の永久欠番化も予定されている",
+    "affiliations": "ティンバーウルブズ、セルティックス、ネッツ",
+    "achievements": "2003-04シーズンMVP、2008年NBA優勝、オールスター15回",
+    "confirmed": "2025年12月",
+    "sources": [
+      {
+        "url": "https://bleacherreport.com/articles/25332654-kevin-garnett-reportedly-will-have-t-wolves-jersey-retired-after-reunion-team",
+        "label": "Bleacher Report（2025年12月18日）"
+      }
+    ],
+    "features": [
+      "nba-star"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "oscar-brazil",
+    "name": "オスカル",
+    "kana": "おすかる",
+    "en": "Oscar",
+    "genre": "サッカー",
+    "status": "引退",
+    "retired": 2026,
+    "now": "上海海港で8年プレーしたのち古巣サンパウロに復帰。2026年4月に契約を解除し、現役引退を発表した",
+    "affiliations": "サンパウロ、インテルナシオナル、チェルシー、上海海港",
+    "achievements": "チェルシーでプレミアリーグ2度優勝、ブラジル代表",
+    "confirmed": "2026年4月（引退）",
+    "sources": [
+      {
+        "url": "https://www.soccer-king.jp/news/world/eng/20260405/2144948.html",
+        "label": "サッカーキング（2026年4月5日）"
+      }
+    ],
+    "features": [
+      "retired",
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "kojima-natsuko",
+    "name": "小島奈津子",
+    "kana": "こじまなつこ",
+    "en": "Natsuko Kojima",
+    "genre": "アナウンサー",
+    "status": "フリーアナウンサー",
+    "retired": "現役",
+    "now": "フジテレビを退社後、フリーアナウンサーとして活動。SNSで近況を発信している",
+    "affiliations": "フジテレビ",
+    "achievements": "『ボキャブラ天国』『めざましテレビ』など",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://mdpr.jp/news/amp/4734452",
+        "label": "モデルプレス（2026年2月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "torii-miyuki",
+    "name": "鳥居みゆき",
+    "kana": "とりいみゆき",
+    "en": "Miyuki Torii",
+    "genre": "お笑い芸人",
+    "status": "現役続行",
+    "retired": "現役",
+    "now": "テレビ出演は減ったが、お笑いライブを中心に活動。2026年11月には大阪城ホールの「千原ジュニアの座王」ライブツアーに出演",
+    "affiliations": "サンミュージック",
+    "achievements": "2008年ごろ狂気キャラのネタでブレイク",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://eplus.jp/sf/word/0000015874",
+        "label": "イープラス（2026年11月1日公演）"
+      }
+    ],
+    "features": [
+      "ippatsu"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "kobashi-kenta",
+    "name": "小橋建太",
+    "kana": "こばしけんた",
+    "en": "Kenta Kobashi",
+    "genre": "プロレスラー",
+    "status": "引退（興行プロデュース）",
+    "retired": 2013,
+    "now": "引退後は自らプロデュースするプロレス興行を毎年開催。2026年4月の興行でも試合を組んだほか、チャリティー活動も続けている",
+    "affiliations": "全日本プロレス、プロレスリング・ノア",
+    "achievements": "三冠ヘビー級王者、GHCヘビー級王者",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://news.livedoor.com/article/detail/31018267/",
+        "label": "ライブドアニュース（2026年4月・プロデュース興行）"
+      },
+      {
+        "url": "https://news.livedoor.com/article/detail/31511286/",
+        "label": "ライブドアニュース（2026年6月・寄付）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": "2017年1月",
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [
+      "間垣親方",
+      "時天空慶晃"
+    ],
+    "id": "tokitenku",
+    "name": "時天空",
+    "kana": "ときてんくう",
+    "en": "Tokitenku",
+    "genre": "相撲力士",
+    "status": "引退",
+    "retired": 2016,
+    "now": "2016年8月に現役を引退し、年寄「間垣」を襲名して後進の指導にあたっていた",
+    "affiliations": "時津風部屋",
+    "achievements": "最高位は小結、足技を得意とした",
+    "confirmed": "2017年1月",
+    "sources": [
+      {
+        "url": "https://www.j-cast.com/2017/01/31289433.html",
+        "label": "J-CAST（2017年1月31日）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-04",
+    "added": "2026-12-04",
+    "aliases": [],
+    "id": "yasuda-misako",
+    "name": "安田美沙子",
+    "kana": "やすだみさこ",
+    "en": "Misako Yasuda",
+    "genre": "タレント",
+    "status": "タレント",
+    "retired": "現役",
+    "now": "タレントとして収録や雑誌の仕事を続けながら、マラソンにも挑戦。2026年3月の東京マラソンに出場した",
+    "affiliations": "—",
+    "achievements": "2000年代にグラビア・バラエティで活躍",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://mdpr.jp/news/detail/4740829",
+        "label": "モデルプレス（2026年3月4日）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
   }
 ]
