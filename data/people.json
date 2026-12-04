@@ -5499,9 +5499,7 @@
   "name": "松井稼頭央",
   "kana": "まついかずお",
   "en": "Kazuo Matsui",
-  "aliases": [
-   
-  ],
+  "aliases": [],
   "genre": "野球",
   "status": "指導者",
   "retired": 2018,
@@ -5780,5 +5778,338 @@
    "olympic-medal"
   ],
   "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [
+   "ロナウジーニョ・ガウチョ",
+   "ロナウド・デ・アシス・モレイラ"
+  ],
+  "id": "ronaldinho",
+  "name": "ロナウジーニョ",
+  "kana": "ろなうじーにょ",
+  "en": "Ronaldinho",
+  "genre": "サッカー",
+  "status": "現役復帰",
+  "retired": "現役",
+  "now": "2018年に現役を退いた後はイベントや親善試合で活動していたが、2026年6月、46歳でイタリア3部（セリエC）のラベンナに選手として加入し現役復帰を表明した。",
+  "affiliations": "ラベンナ（イタリア3部）",
+  "achievements": "2002年W杯優勝、2005年バロンドール、バルセロナでCL優勝（2005-06）",
+  "confirmed": "2026年6月",
+  "sources": [
+   {
+    "url": "https://www.kumanichi.com/articles/2006287",
+    "label": "熊本日日新聞（共同通信、2026年6月24日）"
+   }
+  ],
+  "features": [
+   "world-cup",
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [
+   "ルイス・ナニ",
+   "ルイス・カルロス・アルメイダ・ダ・クーニャ"
+  ],
+  "id": "nani",
+  "name": "ナニ",
+  "kana": "なに",
+  "en": "Nani",
+  "genre": "サッカー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "2024年末にいったん引退を表明したが、2026年1月にカザフスタン1部のアクトベと2026年シーズン終了までの契約を結び、39歳で現役復帰した。契約には育成への関与も含まれると報じられている。",
+  "affiliations": "アクトベ（カザフスタン）",
+  "achievements": "マンチェスター・ユナイテッドでプレミアリーグ4度優勝、EURO2016優勝、ポルトガル代表110試合超出場",
+  "confirmed": "2026年1月",
+  "sources": [
+   {
+    "url": "https://www.soccer-king.jp/news/world/world_other/20260127/2118901.html",
+    "label": "サッカーキング（2026年1月27日）"
+   },
+   {
+    "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/aktobe-nani-20260126/bltf3f23d764ebc4549",
+    "label": "GOAL（2026年1月27日）"
+   }
+  ],
+  "features": [
+   "world-cup",
+   "overseas"
+  ],
+  "era": "2010s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [
+   "テベス",
+   "テヴェス"
+  ],
+  "id": "carlos-tevez",
+  "name": "カルロス・テベス",
+  "kana": "かるろすてべす",
+  "en": "Carlos Tevez",
+  "genre": "サッカー",
+  "status": "指導者",
+  "retired": 2022,
+  "now": "現役引退後は監督に転身。2025年7月にアルゼンチンのタジェレスの監督に就任したが、2026年5月に契約満了で退任した。その後の新たな就任は確認できていない。",
+  "affiliations": "所属なし（2026年5月タジェレス退任）",
+  "achievements": "マンチェスター・ユナイテッドでCL優勝（2007-08）、マンチェスター・シティ、ユベントスでもリーグ優勝",
+  "confirmed": "2026年5月",
+  "sources": [
+   {
+    "url": "https://www.yardbarker.com/soccer/articles/carlos_tevez_officially_exits_managerial_role/s1_17737_43839361",
+    "label": "Yardbarker（2026年5月13日）"
+   },
+   {
+    "url": "https://www.goal.com/en-us/lists/carlos-tevez-huge-challenge-ex-man-utd-man-city-star-returns-management-over-a-year-unemployed/blt1ec3c9714d69a336",
+    "label": "GOAL（2025年7月9日）"
+   }
+  ],
+  "features": [
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [
+   "エトー",
+   "エトオ"
+  ],
+  "id": "samuel-etoo",
+  "name": "サミュエル・エトー",
+  "kana": "さみゅえるえとー",
+  "en": "Samuel Eto'o",
+  "genre": "サッカー",
+  "status": "転身（サッカー協会会長）",
+  "retired": 2019,
+  "now": "2019年に現役を引退。カメルーンサッカー連盟の会長を務めており、2026年8月にも連盟会長として国際サッカー界の動向について発言が報じられた。",
+  "affiliations": "カメルーンサッカー連盟 会長",
+  "achievements": "バルセロナとインテルでCL優勝計3回、アフリカ年間最優秀選手4回、2000年シドニー五輪金メダル",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.thestar.com.my/sport/football/2026/08/25/soccer-cameroon-federation-chief-eto039o-backs-fifa039s-infantino",
+    "label": "The Star（ロイター、2026年8月25日）"
+   }
+  ],
+  "features": [
+   "career-change",
+   "world-cup"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [],
+  "id": "taguchi-so",
+  "name": "田口壮",
+  "kana": "たぐちそう",
+  "en": "So Taguchi",
+  "genre": "野球",
+  "status": "指導者",
+  "retired": 2012,
+  "now": "2012年に現役を引退し、オリックスの2軍監督などを歴任。2026年9月、野球日本代表（侍ジャパン）のヘッドコーチに就任し、井口資仁監督を支える立場となった。",
+  "affiliations": "野球日本代表 ヘッドコーチ",
+  "achievements": "オリックスで1996年日本一、フィリーズで2008年ワールドシリーズ制覇",
+  "confirmed": "2026年9月",
+  "sources": [
+   {
+    "url": "https://kumanichi.com/articles/2038473",
+    "label": "熊本日日新聞（共同通信、2026年9月22日）"
+   }
+  ],
+  "features": [
+   "draft1"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [
+   "亀田三兄弟"
+  ],
+  "id": "kameda-daiki",
+  "name": "亀田大毅",
+  "kana": "かめだだいき",
+  "en": "Daiki Kameda",
+  "genre": "ボクサー",
+  "status": "引退",
+  "retired": 2015,
+  "now": "2015年に現役を引退。現在はYouTubeチャンネルで試合予想や解説を発信しており、2026年4月には井上尚弥と中谷潤人の一戦の予想を公開して話題になった。",
+  "affiliations": "",
+  "achievements": "元2階級制覇世界王者（WBAフライ級・IBFスーパーフライ級）",
+  "confirmed": "2026年4月",
+  "sources": [
+   {
+    "url": "https://www.j-cast.com/2026/04/22514048.html",
+    "label": "J-CAST（2026年4月22日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [
+   "ヒョードル",
+   "皇帝",
+   "60億分の1の男",
+   "フョードル・エメリヤーエンコ"
+  ],
+  "id": "fedor-emelianenko",
+  "name": "エメリヤーエンコ・ヒョードル",
+  "kana": "えめりやーえんこひょーどる",
+  "en": "Fedor Emelianenko",
+  "genre": "格闘家",
+  "status": "引退",
+  "retired": 2023,
+  "now": "2023年2月のベラトール大会を最後に総合格闘技から引退。2026年3月のロシアメディアのインタビューでは、50歳を過ぎてからのコンバットサンボ選手権出場や、ミルコ・クロコップとのボクシングマッチの交渉を進めていると語った。",
+  "affiliations": "",
+  "achievements": "PRIDEヘビー級王者、総合格闘技で長く無敗を誇った",
+  "confirmed": "2026年3月",
+  "sources": [
+   {
+    "url": "https://tass.com/sports/2109075/amp",
+    "label": "TASS（2026年3月30日）"
+   },
+   {
+    "url": "https://number.bunshun.jp/articles/-/856438",
+    "label": "Number Web（2023年2月12日）"
+   }
+  ],
+  "features": [
+   "pride",
+   "overseas"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [],
+  "id": "fujita-kazuyuki",
+  "name": "藤田和之",
+  "kana": "ふじたかずゆき",
+  "en": "Kazuyuki Fujita",
+  "genre": "プロレスラー",
+  "status": "現役続行",
+  "retired": "現役",
+  "now": "50代になった現在もプロレスのリングに上がっており、2026年8月にはGLEATの新宿大会に出場して井土徹也と抗争を繰り広げた。",
+  "affiliations": "",
+  "achievements": "PRIDE、新日本プロレスで活躍。IWGPヘビー級王者",
+  "confirmed": "2026年8月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/articles/photo/398173",
+    "label": "東スポWEB（2026年8月3日）"
+   }
+  ],
+  "features": [
+   "pride"
+  ],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": false,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [],
+  "id": "miyazato-ai",
+  "name": "宮里藍",
+  "kana": "みやざとあい",
+  "en": "Ai Miyazato",
+  "genre": "ゴルフ",
+  "status": "引退",
+  "retired": 2017,
+  "now": "2017年に現役を引退。最終確認できた公開活動は2025年3月で、兄の宮里聖志らとトークショーに出演した（所属はサントリー）。",
+  "affiliations": "サントリー",
+  "achievements": "元女子ゴルフ世界ランキング1位、米LPGAツアー通算9勝",
+  "confirmed": "最終確認できた公開活動は2025年3月",
+  "sources": [
+   {
+    "url": "https://www.tokyo-sports.co.jp/articles/photo/336625",
+    "label": "東スポWEB（2025年3月9日）"
+   }
+  ],
+  "features": [],
+  "era": "2000s"
+ },
+ {
+  "featured": false,
+  "private": true,
+  "deceased": null,
+  "updated": "2026-12-04",
+  "added": "2026-12-04",
+  "group": "",
+  "aliases": [
+   "D-BOYS"
+  ],
+  "id": "igarashi-hayato",
+  "name": "五十嵐隼士",
+  "kana": "いがらしはやと",
+  "en": "Hayato Igarashi",
+  "genre": "俳優・女優",
+  "status": "芸能活動終了（一般の方）",
+  "retired": 2013,
+  "now": "2013年11月に芸能界引退を発表し、同月末の事務所との契約満了をもって芸能活動を終えた。",
+  "affiliations": "",
+  "achievements": "『ウルトラマンメビウス』主演、俳優集団D-BOYSのメンバー",
+  "confirmed": "2013年11月",
+  "sources": [
+   {
+    "url": "https://www.daily.co.jp/newsflash/gossip/2013/11/04/0006472274.shtml",
+    "label": "デイリースポーツ（2013年11月4日）"
+   }
+  ],
+  "features": [
+   "retired"
+  ],
+  "era": "2000s"
  }
 ]
