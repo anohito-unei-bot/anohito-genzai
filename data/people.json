@@ -21684,5 +21684,480 @@
       "career-change"
     ],
     "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "gagamaru",
+    "name": "臥牙丸",
+    "kana": "ががまる",
+    "en": "Gagamaru",
+    "genre": "相撲力士",
+    "status": "タレント",
+    "retired": "引退済み",
+    "now": "大相撲の元小結。タレントとして活動し、YouTubeチャンネル「ガガちゃんねる」で相撲の話題を発信している。2025年11月場所ではABEMAの大相撲中継で解説を務めた",
+    "achievements": "大相撲の元小結",
+    "confirmed": "2025年12月",
+    "sources": [
+      {
+        "url": "https://www.sponichi.co.jp/sakusaku/sports/news/2025/12/12/articles/20251212s00005000195000c.html",
+        "label": "スポニチアネックス（2025年12月）"
+      },
+      {
+        "url": "https://times.abema.tv/articles/-/10209816",
+        "label": "ABEMA TIMES（2025年11月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "錦島親方"
+    ],
+    "affiliations": "—",
+    "id": "chiyootori",
+    "name": "千代鳳",
+    "kana": "ちよおおとり",
+    "en": "Chiyootori",
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": "引退済み",
+    "now": "年寄・錦島として九重部屋の部屋付き親方を務め、弟子の指導にあたっている。2026年9月場所中には国技館でトークショーに出演した",
+    "achievements": "大相撲の元小結",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/general/2026/09/16/0020825608.shtml",
+        "label": "デイリースポーツ（2026年9月）"
+      }
+    ],
+    "features": [],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "ドラゴン"
+    ],
+    "affiliations": "—",
+    "id": "kubo-tatsuhiko",
+    "name": "久保竜彦",
+    "kana": "くぼたつひこ",
+    "en": "Tatsuhiko Kubo",
+    "genre": "サッカー",
+    "status": "サッカー指導・解説",
+    "retired": "引退済み",
+    "now": "サッカー教室を中心に活動。2026年のW杯ではTHE ANSWERで日本代表戦の解説を務め、11月には熊本県八代市でJFAとキリンの復興応援イベントに参加した",
+    "achievements": "元日本代表FW。日本代表として32試合に出場し11得点",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.nikkan-gendai.com/articles/view/sports/389145",
+        "label": "日刊ゲンダイDIGITAL（2026年6月）"
+      },
+      {
+        "url": "https://news.jp/i/1494631530185424976",
+        "label": "NEWSjp（2026年11月）"
+      },
+      {
+        "url": "https://the-ans.jp/?s=%E4%B9%85%E4%BF%9D%E7%AB%9C%E5%BD%A6",
+        "label": "THE ANSWER 久保竜彦の記事一覧（2026年W杯解説）"
+      }
+    ],
+    "features": [
+      "japan-national"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "森崎浩司"
+    ],
+    "affiliations": "サンフレッチェ広島",
+    "id": "morisaki-koji",
+    "name": "森﨑浩司",
+    "kana": "もりさきこうじ",
+    "en": "Koji Morisaki",
+    "genre": "サッカー",
+    "status": "タレント",
+    "retired": 2016,
+    "now": "2016年に現役を引退し、2017年からサンフレッチェ広島の初代アンバサダーを約10年務めた。2026年6月末で退任し、今後もメディア活動や地域・クラブのイベントを通じて活動するとしている",
+    "achievements": "サンフレッチェ広島一筋でプレー（J1通算258試合41得点）。2004年アテネ五輪日本代表",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.sanfrecce.co.jp/news/other/12486",
+        "label": "サンフレッチェ広島 公式サイト（2026年6月）"
+      },
+      {
+        "url": "https://www.soccer-king.jp/news/japan/jl/20260619/2174338.html",
+        "label": "サッカーキング（2026年6月）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "曽ケ端準"
+    ],
+    "affiliations": "鹿島アントラーズ",
+    "id": "sogahata-hitoshi",
+    "name": "曽ヶ端準",
+    "kana": "そがはたひとし",
+    "en": "Hitoshi Sogahata",
+    "genre": "サッカー",
+    "status": "指導者",
+    "retired": "引退済み",
+    "now": "鹿島アントラーズのトップチームGKコーチを務めている（2026/27シーズンのスタッフ名簿に掲載）",
+    "achievements": "鹿島アントラーズ一筋で23年間プレーしたGK",
+    "confirmed": "2026年12月（Jリーグ公式データサイト）",
+    "sources": [
+      {
+        "url": "https://data.j-league.or.jp/SFIX05/search?exDivisionId=1&exTeamId=1&divisionValue=1&teamId=1",
+        "label": "J.League Data Site 鹿島アントラーズのスタッフ（2026年12月4日更新）"
+      },
+      {
+        "url": "https://soccermagazine.jp/j1/17421177",
+        "label": "サッカーマガジンWEB（引退会見）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "髙平慎士"
+    ],
+    "affiliations": "富士通",
+    "id": "takahira-shinji",
+    "name": "高平慎士",
+    "kana": "たかひらしんじ",
+    "en": "Shinji Takahira",
+    "genre": "陸上",
+    "status": "指導者・解説",
+    "retired": "引退済み",
+    "now": "富士通陸上競技部の一般種目ブロック長を務め、月刊陸上競技のWebメディアで日本代表のレースを解説している",
+    "achievements": "五輪に3大会連続出場（2004年アテネ、08年北京、12年ロンドン）。北京五輪男子4×100mリレーで銀メダル（3走）",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://www.rikujyokyogi.co.jp/archives/218185",
+        "label": "月陸Online（2026年9月）"
+      }
+    ],
+    "features": [
+      "olympic-medal"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "tsukahara-naoki",
+    "name": "塚原直貴",
+    "kana": "つかはらなおき",
+    "en": "Naoki Tsukahara",
+    "genre": "陸上",
+    "status": "指導者",
+    "retired": "引退済み",
+    "now": "長野県佐久市でクラブチーム「塚原直貴陸上競技クラブ」を設立し、2026年2月から子どもから大人までを対象に指導している",
+    "achievements": "北京五輪陸上男子400mリレーの銀メダリスト",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://www.shinmai.co.jp/news/article/gf01d5ivk7esrgav73iqmv8g",
+        "label": "信濃毎日新聞デジタル（2026年1月）"
+      }
+    ],
+    "features": [
+      "olympic-medal"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "kohiruimaki-takayuki",
+    "name": "小比類巻貴之",
+    "kana": "こひるいまきたかゆき",
+    "en": "Takayuki Kohiruimaki",
+    "genre": "格闘家",
+    "status": "大会主催者",
+    "retired": "引退済み",
+    "now": "キックボクシングのリーグ「GKL（Global Kickboxing League）」の創設者・チェアマンを務め、2026年8月には長崎で初の九州大会を開いた",
+    "achievements": "K-1で史上最多となる3度の優勝",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://news.ntv.co.jp/n/nib/category/society/nicc407db320314585a4ba147dcd8d2985",
+        "label": "NIB長崎国際テレビ（2026年6月）"
+      }
+    ],
+    "features": [
+      "k1",
+      "career-change"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "sato-yoshihiro",
+    "name": "佐藤嘉洋",
+    "kana": "さとうよしひろ",
+    "en": "Yoshihiro Sato",
+    "genre": "格闘家",
+    "status": "団体代表",
+    "retired": 2015,
+    "now": "2015年にプロキックボクサーを引退。日本キックボクシング選手協会の代表理事を務めるほか、キックボクシングのフィットネスジムの経営や講演活動を行っている",
+    "achievements": "キックボクシングで世界4階級制覇。K-1 WORLD MAXで2006・07年の日本トーナメントを連覇し、2010年の世界トーナメントで準優勝",
+    "confirmed": "2026年12月（日本キックボクシング選手協会 役員一覧）",
+    "sources": [
+      {
+        "url": "https://forkickboxer.com/about/member/",
+        "label": "日本キックボクシング選手協会 役員一覧"
+      }
+    ],
+    "features": [
+      "k1"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "uchiyama-takashi",
+    "name": "内山高志",
+    "kana": "うちやまたかし",
+    "en": "Takashi Uchiyama",
+    "genre": "ボクサー",
+    "status": "ジム会長・YouTuber",
+    "retired": "引退済み",
+    "now": "ボクシングジム「KOD LAB」の会長を務めるほか、YouTube「KOチャンネル」で世界戦などの試合を解説している",
+    "achievements": "元WBA世界スーパーフェザー級スーパー王者。プロ戦績27戦24勝（20KO）2敗1分け",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.sanspo.com/article/20261128-U3MT2NSQSJAILHV5LK32UL5C7E/",
+        "label": "サンスポ（2026年11月28日）"
+      },
+      {
+        "url": "https://www.sanspo.com/article/20261130-VFSDZJ3BG5EEJGLAJABPQRCNZM/",
+        "label": "サンスポ（2026年11月30日）"
+      }
+    ],
+    "features": [],
+    "era": "2010s"
+  },
+  {
+    "group": "ドロンズ",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "石本"
+    ],
+    "affiliations": "ドロンズ",
+    "id": "drons-ishimoto",
+    "name": "ドロンズ石本",
+    "kana": "どろんずいしもと",
+    "en": "Drons Ishimoto",
+    "genre": "お笑い芸人",
+    "status": "芸人・飲食店経営",
+    "retired": "現役",
+    "now": "コンビ解散後はピンで活動。芸能の仕事を続けながら、東京・恵比寿の馬肉専門店「馬肉屋たけし」のオーナーを務め、店は2026年末で20年目に入る",
+    "achievements": "お笑いコンビ「ドロンズ」として「電波少年」シリーズで南北アメリカ大陸縦断ヒッチハイクなどに挑戦（2003年に解散）",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.nikkan-gendai.com/articles/view/geino/395156",
+        "label": "日刊ゲンダイDIGITAL（2026年11月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia",
+      "career-change"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "mori-takahiro",
+    "name": "森隆弘",
+    "kana": "もりたかひろ",
+    "en": "Takahiro Mori",
+    "genre": "水泳",
+    "status": "水泳指導者",
+    "retired": "引退済み",
+    "now": "フリーランスの水泳指導者として、個人指導やスポーツクラブなどを通じて競泳を教えている",
+    "achievements": "競泳でアジア大会連続金メダル。2004年アテネ五輪でアジア人初の6位入賞",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://www.nikkan-gendai.com/articles/view/sports/392744",
+        "label": "日刊ゲンダイDIGITAL（2026年9月）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "ICONIQ",
+      "アユミ"
+    ],
+    "affiliations": "—",
+    "id": "ito-yumi",
+    "name": "伊藤ゆみ",
+    "kana": "いとうゆみ",
+    "en": "Yumi Ito",
+    "genre": "歌手・ミュージシャン",
+    "status": "歌手・YouTuber",
+    "retired": "現役",
+    "now": "自身のYouTubeチャンネル「こんにちは、アユミです」で動画を公開している",
+    "achievements": "韓国のグループSugar出身。2009年に「ICONIQ」として日本でデビューし、丸刈りのビジュアルで話題になった",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://kstyle.com/article.ksn?articleNo=2286294",
+        "label": "Kstyle（2026年11月）"
+      }
+    ],
+    "features": [],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "hino-mika",
+    "name": "日野美歌",
+    "kana": "ひのみか",
+    "en": "Mika Hino",
+    "genre": "歌手・ミュージシャン",
+    "status": "歌手",
+    "retired": "現役",
+    "now": "2008年に独立し、横浜の個人事務所を拠点にライブやイベントで歌っている。特攻隊をテーマにした作詞（ペンネーム「歌凛」）や朗読劇にも取り組んでいる",
+    "achievements": "「氷雨」がヒットし、NHK紅白歌合戦に出場",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.nikkan-gendai.com/articles/view/geino/395742",
+        "label": "日刊ゲンダイDIGITAL（2026年11月）"
+      }
+    ],
+    "features": [],
+    "era": "showa"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "jinbo-miki",
+    "name": "神保美喜",
+    "kana": "じんぼみき",
+    "en": "Miki Jinbo",
+    "genre": "俳優・女優",
+    "status": "女優",
+    "retired": "現役",
+    "now": "女優。長年務めた化粧品メーカーDHCのイメージキャラクターは同社の買収を機に終了した。社会貢献として警察署などで講演も行っている",
+    "achievements": "DHCのイメージキャラクターを29歳から33年間務めた",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://www.nikkan-gendai.com/articles/view/geino/391026",
+        "label": "日刊ゲンダイDIGITAL（2026年8月）"
+      }
+    ],
+    "features": [],
+    "era": "1990s"
   }
 ]
