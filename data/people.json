@@ -22580,5 +22580,414 @@
       "tv-nostalgia"
     ],
     "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "ogura-kumiko",
+    "name": "小椋久美子",
+    "kana": "おぐらくみこ",
+    "en": "Kumiko Ogura",
+    "genre": "その他のスポーツ",
+    "status": "解説者・講演",
+    "retired": 2010,
+    "now": "解説や講演、子どもたちへの指導を中心にバドミントンの楽しさを伝える活動をしている。2026年10月には山口で「失敗を成功に導く心の持ち方」をテーマに講演した",
+    "achievements": "元バドミントン女子日本代表。潮田玲子との「オグシオ」で全日本総合選手権5連覇、北京五輪5位入賞",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://koushihaken.nikkansports.com/record/2026/10/%e5%b0%8f%e6%a4%8b%e4%b9%85%e7%be%8e%e5%ad%90%e6%b0%8f%e3%81%8c%e3%80%8c%e5%a4%b1%e6%95%97%e3%82%92%e6%88%90%e5%8a%9f%e3%81%ab%e5%b0%8e%e3%81%8f%e5%bf%83%e3%81%ae%e6%8c%81%e3%81%a1%e6%96%b9%e3%80%8d/",
+        "label": "日刊スポーツ講師派遣ナビ（2026年10月）"
+      },
+      {
+        "url": "https://kumiko-ogura.com/profile/",
+        "label": "小椋久美子オフィシャルサイト"
+      }
+    ],
+    "features": [
+      "japan-national"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "shiota-reiko",
+    "name": "潮田玲子",
+    "kana": "しおたれいこ",
+    "en": "Reiko Shiota",
+    "genre": "その他のスポーツ",
+    "status": "スポーツ団体役員・講演",
+    "retired": "引退済み",
+    "now": "2025年6月から日本バドミントン協会の理事（アスリート委員長）。2026年11月30日には名古屋市で開かれた講演会で「私らしい挑戦の続け方」と題して基調講演を行った",
+    "achievements": "元バドミントン日本代表。小椋久美子との「オグシオ」で2007年世界選手権銅メダル、2008年北京五輪出場。池田信太郎との混合ダブルスで2012年ロンドン五輪に出場",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.nikkinonline.com/article/443940",
+        "label": "ニッキンONLINE（2026年11月30日）"
+      },
+      {
+        "url": "https://www.badspi.jp/202506222121/",
+        "label": "バドスピ（2025年6月）"
+      }
+    ],
+    "features": [
+      "japan-national"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "ikeda-shintaro",
+    "name": "池田信太郎",
+    "kana": "いけだしんたろう",
+    "en": "Shintaro Ikeda",
+    "genre": "その他のスポーツ",
+    "status": "スポーツ団体役員",
+    "retired": "引退済み",
+    "now": "2025年7月から日本バドミントン協会の強化戦略本部長として、予算編成や投資戦略の面から選手強化に携わる。2026年1月の日本代表発表会見後にも本部長として取材に応じた",
+    "achievements": "元バドミントン日本代表。潮田玲子との混合ダブルスで2012年ロンドン五輪に出場",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://www.badspi.jp/%e3%80%90%e6%97%a5%e6%9c%ac%e4%bb%a3%e8%a1%a8%e6%83%85%e5%a0%b1%e3%80%91%e3%80%8c%e9%81%95%e3%81%a3%e3%81%9f%e5%bd%a2%e3%81%a7%e4%b8%80%e7%b7%92%e3%81%ab%e3%82%84%e3%82%8b%e6%99%82%e3%81%8c%e3%81%8f/",
+        "label": "バドスピ（2026年1月30日）"
+      },
+      {
+        "url": "https://www.badspi.jp/202506222121/",
+        "label": "バドスピ（2025年6月）"
+      }
+    ],
+    "features": [
+      "japan-national"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "シーホース三河",
+    "id": "sako-kenichi",
+    "name": "佐古賢一",
+    "kana": "さこけんいち",
+    "en": "Kenichi Sako",
+    "genre": "バスケットボール",
+    "status": "クラブ社長",
+    "retired": "引退済み",
+    "now": "2026年6月25日にBリーグ・シーホース三河の代表取締役社長兼ゼネラルマネージャーに就任。引退後は広島ドラゴンフライズ、レバンガ北海道でヘッドコーチを務めた",
+    "achievements": "“ミスターバスケットボール”と称された元日本代表の名ポイントガード。FIBA殿堂入り",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.bleague.jp/media_news/detail/id=614203",
+        "label": "B.LEAGUE公式サイト（2026年6月25日）"
+      }
+    ],
+    "features": [
+      "japan-national"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "トヨタ自動車アンテロープス",
+    "id": "ogami-yuko",
+    "name": "大神雄子",
+    "kana": "おおがみゆうこ",
+    "en": "Yuko Oga",
+    "genre": "バスケットボール",
+    "status": "ヘッドコーチ",
+    "retired": 2018,
+    "now": "トヨタ自動車アンテロープスのヘッドコーチ。2026年9月のアジア競技大会では女子日本代表のヘッドコーチを務めることになり、11月にはNBA・WNBAなどが主催する女子有望選手キャンプにコーチとして参加した",
+    "achievements": "2004年アテネ五輪に出場。2008年に米WNBAでプレーした（日本人史上2人目のWNBAプレーヤー）。FIBA殿堂入り",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://news.ntv.co.jp/n/ybc/category/sports/ybf3808d3589de4357ac0a402cbca633ac",
+        "label": "YBC NEWS（2026年5月1日）"
+      },
+      {
+        "url": "https://basket-count.com/article/detail/277727",
+        "label": "バスケットカウント（2026年10月27日）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "overseas"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "マーベラス",
+    "id": "nagayo-chigusa",
+    "name": "長与千種",
+    "kana": "ながよちぐさ",
+    "en": "Chigusa Nagayo",
+    "genre": "プロレスラー",
+    "status": "女子プロレス団体代表",
+    "retired": "—",
+    "now": "女子プロレス団体マーベラスを率いる。2026年8月8日の後楽園ホール大会でデビュー46年を報告し、旗揚げ10周年を迎えた団体の日本武道館進出を目標に掲げた",
+    "achievements": "1980年に全日本女子プロレスでデビュー。ライオネス飛鳥と結成したクラッシュギャルズで一大ブームを起こした",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/ring/2026/08/08/0020685883.shtml",
+        "label": "デイリースポーツ（2026年8月8日）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "showa"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "アンカツ"
+    ],
+    "affiliations": "—",
+    "id": "ando-katsumi",
+    "name": "安藤勝己",
+    "kana": "あんどうかつみ",
+    "en": "Katsumi Ando",
+    "genre": "その他のスポーツ",
+    "status": "競馬評論家",
+    "retired": "引退済み",
+    "now": "競馬評論家として活動し、自身のXで重賞レースの見解を発信している。2026年12月5日にもステイヤーズSと鳴尾記念を振り返った",
+    "achievements": "元笠松、JRA騎手。通算4464勝",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://www.chunichi.co.jp/article/1349440",
+        "label": "中日スポーツ（2026年12月5日）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "hosaka-naoki",
+    "name": "保阪尚希",
+    "kana": "ほさかなおき",
+    "en": "Naoki Hosaka",
+    "genre": "俳優・女優",
+    "status": "健康料理研究家・通販コンサルタント",
+    "retired": "—",
+    "now": "健康料理研究家や通販コンサルタントとして活動し、2007年に立ち上げた監修ブランド「保阪流」を展開している",
+    "achievements": "1986年にドラマ「チェッカーズ・イン・涙のリクエスト」でデビュー。1992年の映画「パ☆テ☆オ」で日本アカデミー賞新人俳優賞を受賞し、「家なき子」「サラリーマン金太郎」などに出演",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://nishispo.nishinippon.co.jp/article/1043441",
+        "label": "西スポWEB OTTO!（2026年9月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "kamiyama-yuichiro",
+    "name": "神山雄一郎",
+    "kana": "かみやまゆういちろう",
+    "en": "Yuichiro Kamiyama",
+    "genre": "その他のスポーツ",
+    "status": "競輪選手養成所 所長",
+    "retired": 2024,
+    "now": "2024年12月に競輪選手を引退し、2025年4月1日付で日本競輪選手養成所の所長に就任した",
+    "achievements": "1988年デビュー。GI（特別競輪）を歴代1位の16回優勝し、グランドスラム（全GI優勝）を達成",
+    "confirmed": "2025年1月（JKA発表時点）",
+    "sources": [
+      {
+        "url": "https://www.keirin-autorace.or.jp/NEWS/20250115.html",
+        "label": "公益財団法人JKA（2025年1月15日）"
+      }
+    ],
+    "features": [],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "ohata-daisuke",
+    "name": "大畑大介",
+    "kana": "おおはただいすけ",
+    "en": "Daisuke Ohata",
+    "genre": "その他のスポーツ",
+    "status": "ラグビー普及活動",
+    "retired": "引退済み",
+    "now": "ラグビーの普及活動を続けており、2026年7月には8月の日本代表対オーストラリア戦（花園）をPR。11月には熊本県長洲町のタグラグビー教室でコーチを務めた",
+    "achievements": "元ラグビー日本代表WTB。テストマッチ通算69トライの世界記録を持ち、日本人2人目のワールドラグビー殿堂入り",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://newsdig.tbs.co.jp/articles/-/3064190?page=2",
+        "label": "RKK熊本放送／TBS NEWS DIG（2026年11月5日）"
+      },
+      {
+        "url": "https://www.sponichi.co.jp/sports/news/2026/07/13/articles/20260713s00044000202000c.html",
+        "label": "スポニチ（2026年7月13日）"
+      }
+    ],
+    "features": [
+      "japan-national"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "honda-takeshi",
+    "name": "本田武史",
+    "kana": "ほんだたけし",
+    "en": "Takeshi Honda",
+    "genre": "フィギュアスケート",
+    "status": "プロスケーター・解説者",
+    "retired": "引退済み",
+    "now": "プロフィギュアスケーターとして活動し、2026年11月の「2026NHK杯フィギュア」では男子シングルの解説を担当。2026年夏にはテクニカルスペシャリストの試験も受けた",
+    "achievements": "四大陸選手権の初代王者。日本人選手として初めて公式戦で4回転ジャンプを3回成功させた",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.nhk.jp/g/pr/blog/j8-sakeembp/",
+        "label": "NHK（2026年11月26日）"
+      }
+    ],
+    "features": [
+      "japan-national"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "kaneko-ken",
+    "name": "金子賢",
+    "kana": "かねこけん",
+    "en": "Ken Kaneko",
+    "genre": "俳優・女優",
+    "status": "俳優・ボディコンテスト代表",
+    "retired": "—",
+    "now": "ボディコンテスト「SUMMER STYLE AWARD」（サマスタ）の代表を務め、2026年11月28・29日にはシーズンを締めくくるFINALが開催された",
+    "achievements": "俳優",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://vitup.jp/20261029_ssa_preview/",
+        "label": "VITUP!（2026年10月29日）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "bull-nakano",
+    "name": "ブル中野",
+    "kana": "ぶるなかの",
+    "en": "Bull Nakano",
+    "genre": "プロレスラー",
+    "status": "女子プロレス団体コミッショナー・YouTuber",
+    "retired": "引退済み",
+    "now": "YouTube『ぶるちゃんねる』や女子プロレス団体「SUKEBAN」のコミッショナー兼ブッカーとして活動。自伝『ブル中野自伝 怪物』が2027年1月8日にワニブックスから発売予定",
+    "achievements": "極悪同盟などで女子プロレス黄金時代を牽引し、WWWA世界シングル王座を獲得。1994年にWWF（現WWE）世界女子王座を獲得し、2024年に日本人女子レスラーとして初めてWWE殿堂入り",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://www.hanmoto.com/bd/isbn/9784847077401",
+        "label": "版元ドットコム（2026年10月登録）"
+      }
+    ],
+    "features": [
+      "overseas"
+    ],
+    "era": "showa"
   }
 ]
