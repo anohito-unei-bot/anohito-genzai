@@ -10252,7 +10252,7 @@
       "retired"
     ],
     "era": "1990s",
-    "status": "監督",
+    "status": "クラブ役員",
     "genre": "サッカー",
     "affiliations": "—",
     "retired": "引退済み",
@@ -10260,10 +10260,14 @@
     "name": "高木琢也",
     "kana": "たかぎたくや",
     "en": "Takuya Takagi",
-    "now": "2026年シーズンはJ1・V・ファーレン長崎の監督を務めている（その後の交代の可能性あり）",
+    "now": "2025年6月にV・ファーレン長崎の監督に就任しJ1昇格に導いたが、2026年12月1日付で監督を退任。退任後も取締役としてクラブに残る",
     "achievements": "1992年アジアカップ優勝、「アジアの大砲」",
-    "confirmed": "2026年",
+    "confirmed": "2026年12月",
     "sources": [
+      {
+        "url": "https://news.ntv.co.jp/n/nib/category/sports/nib9cd750b4e874f21bdaa4439b5aa0823",
+        "label": "NIB NEWS NNN（2026年12月）"
+      },
       {
         "url": "https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/jleague-2024-all-club-coach-list/blt0d7329c6a02fb308",
         "label": "GOAL（2026年Jリーグ全クラブ監督一覧）"
@@ -16268,5 +16272,413 @@
         "label": "秋田魁新報（2026年8月）"
       }
     ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "ファブレガス"
+    ],
+    "affiliations": "—",
+    "id": "cesc-fabregas",
+    "name": "セスク・ファブレガス",
+    "kana": "せすくふぁぶれがす",
+    "en": "Cesc Fàbregas",
+    "genre": "サッカー",
+    "status": "監督",
+    "retired": "引退済み",
+    "now": "現役引退後に指導者へ転身し、イタリア・セリエAのコモで監督を務めている。2026-27シーズンはクラブ初出場のUEFAチャンピオンズリーグでも指揮を執っている",
+    "achievements": "スペイン代表で2010年W杯優勝。バルセロナ、アーセナル、チェルシーでプレー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.soccer-king.jp/news/world/cl/20261105/2224855.html",
+        "label": "サッカーキング（2026年11月）"
+      },
+      {
+        "url": "https://www.soccerdigestweb.com/news/detail/id=199524",
+        "label": "サッカーダイジェストWeb（2026年11月）"
+      }
+    ],
+    "features": [
+      "career-change",
+      "overseas",
+      "world-cup"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "オリギ"
+    ],
+    "affiliations": "—",
+    "id": "divock-origi",
+    "name": "ディヴォック・オリギ",
+    "kana": "でぃゔぉっくおりぎ",
+    "en": "Divock Origi",
+    "genre": "サッカー",
+    "status": "引退",
+    "retired": 2026,
+    "now": "2026年6月に31歳で現役引退を発表。パリのファッション学校ESMODでファッションを学び、元選手と共同でスポーツエージェンシー「DLF」を立ち上げているほか、ハーバード・ビジネス・スクールのアスリート向けプログラムにも参加している",
+    "achievements": "リヴァプールで2019年UEFAチャンピオンズリーグ優勝（決勝でゴール）、プレミアリーグ優勝。ベルギー代表",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://www.bbc.com/sport/football/articles/cjy5x9rw9k59o",
+        "label": "BBC Sport（2026年12月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "career-change",
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "ラメラ"
+    ],
+    "affiliations": "—",
+    "id": "erik-lamela",
+    "name": "エリク・ラメラ",
+    "kana": "えりくらめら",
+    "en": "Erik Lamela",
+    "genre": "サッカー",
+    "status": "コーチ",
+    "retired": 2025,
+    "now": "2025年に現役を引退し、マティアス・アルメイダ監督のスタッフとしてコーチに転身。2026年はメキシコのモンテレイでアシスタントコーチを務めている。2026年11月にはメキシコのベテラン向けリーグのチームにも加わった",
+    "achievements": "2021年プスカシュ賞（トッテナム）、2023年UEFAヨーロッパリーグ優勝（セビージャ）",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://www.protothema.gr/sports/article/1919892/o-lamela-epistrefei-stin-energo-drasi/",
+        "label": "Proto Thema（2026年12月）"
+      },
+      {
+        "url": "https://www.onsports.gr/podosfairo/story/880034/erik-lamela-epistrefei-stin-agonistiki-drasi-gia-omada-ekpliksi",
+        "label": "Onsports.gr（2026年12月）"
+      }
+    ],
+    "features": [
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "john-wall",
+    "name": "ジョン・ウォール",
+    "kana": "じょんうぉーる",
+    "en": "John Wall",
+    "genre": "バスケットボール",
+    "status": "解説者",
+    "retired": 2025,
+    "now": "2025年に現役引退。2026-27シーズンはウィザーズの地元中継局Monumental Sports Networkで、一部試合の解説やスタジオ出演を務めている",
+    "achievements": "2010年NBAドラフト全体1位、NBAオールスター5回選出",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://monumentalsports.com/2026/10/monumental-sports-network-announces-2026-27-washington-wizards-local-tv-radio-schedule-john-walls-return-to-broadcast-team/",
+        "label": "Monumental Sports（2026年10月）"
+      },
+      {
+        "url": "https://www.nbcsports.com/john-wall/00000188-9cf0-da6b-abd8-fcfdc2a3022a/news",
+        "label": "NBC Sports（引退報道）"
+      }
+    ],
+    "features": [
+      "nba-star",
+      "draft1",
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "大山親方",
+      "北勝富士大輝"
+    ],
+    "affiliations": "—",
+    "id": "hokutofuji",
+    "name": "北勝富士",
+    "kana": "ほくとふじ",
+    "en": "Hokutofuji",
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2025,
+    "now": "2025年に引退して年寄「大山」を襲名。2026年5月に両国国技館で引退相撲（断髪式）を行い、親方として後進の育成にあたる",
+    "achievements": "最高位は小結",
+    "confirmed": "2026年5月",
+    "sources": [
+      {
+        "url": "https://www.chunichi.co.jp/article/1259445",
+        "label": "中日スポーツ（2026年5月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "千代丸たん"
+    ],
+    "affiliations": "—",
+    "id": "chiyomaru",
+    "name": "千代丸",
+    "kana": "ちよまる",
+    "en": "Chiyomaru",
+    "genre": "相撲力士",
+    "status": "協会・団体",
+    "retired": 2026,
+    "now": "2026年春場所限りで現役を引退し、日本相撲協会の若者頭になった。4月には若者頭として新弟子運動能力検査の補助などを務めた",
+    "achievements": "元幕内（最高位は前頭5枚目）",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/general/2026/04/13/0020237984.shtml",
+        "label": "デイリースポーツ（2026年4月）"
+      },
+      {
+        "url": "https://www.chunichi.co.jp/article/1227034",
+        "label": "中日スポーツ（2026年3月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "でんぱ組.inc",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "でんぱ組.inc",
+    "id": "yumemi-nemu",
+    "name": "夢眠ねむ",
+    "kana": "ゆめみねむ",
+    "en": "Nemu Yumemi",
+    "genre": "アイドル",
+    "status": "転身（書店経営）",
+    "retired": "引退済み",
+    "now": "2019年に東京・下北沢で予約制の書店「夢眠書店」を開き、店主として営んでいる。2026年に7周年を迎えた",
+    "achievements": "でんぱ組.incの元メンバー",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.asahi.com/articles/ASV6D2DY5V6DULLI00FM.html",
+        "label": "朝日新聞（2026年6月）"
+      },
+      {
+        "url": "https://www.1101.com/godaime_maa/2026-05-12.html",
+        "label": "ほぼ日（2026年5月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "koga-sarina",
+    "name": "古賀紗理那",
+    "kana": "こがさりな",
+    "en": "Sarina Koga",
+    "genre": "バレーボール",
+    "status": "普及活動",
+    "retired": 2024,
+    "now": "公立中学校の部活動の地域展開を進めるスポーツ庁の公式アンバサダーに就任。初心者向けのバレーボール教室の開催を目指している",
+    "achievements": "バレーボール女子元日本代表",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/articles/-/411739",
+        "label": "東スポWEB（2026年12月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "nara-kurumi",
+    "name": "奈良くるみ",
+    "kana": "ならくるみ",
+    "en": "Kurumi Nara",
+    "genre": "テニス",
+    "status": "日本代表監督",
+    "retired": 2022,
+    "now": "2022年に現役引退後、女子日本代表のコーチを務め、2026年11月にビリー・ジーン・キング杯女子日本代表の監督就任が発表された（任期は2027年から4年間）",
+    "achievements": "シングルス世界ランキング最高32位",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.sankei.com/article/20261112-2HGFS4YJ7ZIBZE64VHUQ7YY3ZA/",
+        "label": "産経ニュース（2026年11月）"
+      },
+      {
+        "url": "https://www.chunichi.co.jp/article/1338266",
+        "label": "中日新聞（2026年11月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "℃-ute",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "℃-ute",
+    "id": "hagiwara-mai",
+    "name": "萩原舞",
+    "kana": "はぎわらまい",
+    "en": "Mai Hagiwara",
+    "genre": "アイドル",
+    "status": "実業家",
+    "retired": 2017,
+    "now": "2017年6月の℃-ute解散とともに芸能界を引退し、アパレルブランドやスキンケアブランド「IN25」を立ち上げて実業家として活動している",
+    "achievements": "℃-uteの元メンバー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://mdpr.jp/news/detail/4875226",
+        "label": "モデルプレス（2026年11月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "アジアの壁"
+    ],
+    "affiliations": "—",
+    "id": "ihara-masami",
+    "name": "井原正巳",
+    "kana": "いはらまさみ",
+    "en": "Masami Ihara",
+    "genre": "サッカー",
+    "status": "JFA役職",
+    "retired": 2002,
+    "now": "柏・福岡の監督などを経て、2026年12月に日本サッカー協会のナショナルチームダイレクター（日本代表の強化統括責任者）への就任が発表された",
+    "achievements": "日本代表で国際Aマッチ122試合5得点、1998年W杯フランス大会で主将。1995年アジア最優秀選手",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://www.sanspo.com/article/20261204-GHBZZGT7KFGIHL5HBQX44VKHKA/",
+        "label": "サンスポ（2026年12月）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "world-cup"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "斉藤俊秀"
+    ],
+    "affiliations": "—",
+    "id": "saito-toshihide",
+    "name": "齊藤俊秀",
+    "kana": "さいとうとしひで",
+    "en": "Toshihide Saito",
+    "genre": "サッカー",
+    "status": "監督",
+    "retired": 2013,
+    "now": "森保一監督の下で日本代表コーチを約8年務めた後、2026年12月にJ1・V・ファーレン長崎の監督に就任した",
+    "achievements": "日本代表17試合出場、1998年W杯フランス大会メンバー",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://news.ntv.co.jp/n/nib/category/sports/nib9cd750b4e874f21bdaa4439b5aa0823",
+        "label": "NIB NEWS NNN（2026年12月）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "world-cup"
+    ],
+    "era": "1990s"
   }
 ]
