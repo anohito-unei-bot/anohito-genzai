@@ -12492,5 +12492,488 @@
         "label": "ショットナビ（共同通信）"
       }
     ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "音羽山親方"
+    ],
+    "affiliations": "—",
+    "id": "kakuryu",
+    "name": "鶴竜",
+    "kana": "かくりゅう",
+    "en": "Kakuryu",
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": "引退済み",
+    "now": "2023年12月に音羽山部屋を新設して師匠となり、大関・霧島らを指導している",
+    "achievements": "第71代横綱、幕内優勝6回",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.o-sumo.site/sumobeya/otowayama-beya/",
+        "label": "大相撲ナビ（2026年11月更新・音羽山部屋）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "鳴戸親方"
+    ],
+    "affiliations": "—",
+    "id": "kotooshu",
+    "name": "琴欧洲",
+    "kana": "ことおうしゅう",
+    "en": "Kotooshu",
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": "引退済み",
+    "now": "鳴戸部屋の師匠として後進を指導している。2026年12月には島根県警の交通安全啓発ポスターに起用された",
+    "achievements": "元大関、ヨーロッパ出身力士として初の大関",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://news.ntv.co.jp/n/nkt/category/society/nk395a31f68401412b95f6e4bda4deca95",
+        "label": "日本海テレビ（2026年12月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "東関親方"
+    ],
+    "affiliations": "—",
+    "id": "takamisakari",
+    "name": "高見盛",
+    "kana": "たかみさかり",
+    "en": "Takamisakari",
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": "引退済み",
+    "now": "年寄・東関として八角部屋付きの親方を務める。約8年間勤めた審判部を2026年春場所後に離れ、指導普及部・社会貢献部に配属された",
+    "achievements": "元小結、「角界のロボコップ」と呼ばれ人気を集めた",
+    "confirmed": "2026年5月",
+    "sources": [
+      {
+        "url": "https://www.nikkansports.com/battle/sumo/news/202605120000884.html",
+        "label": "日刊スポーツ（2026年5月）"
+      },
+      {
+        "url": "https://www.sumo.or.jp/Oyakata/profile/364/",
+        "label": "日本相撲協会（年寄プロフィール）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "二子山親方"
+    ],
+    "affiliations": "—",
+    "id": "miyabiyama",
+    "name": "雅山",
+    "kana": "みやびやま",
+    "en": "Miyabiyama",
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": "引退済み",
+    "now": "二子山部屋（東京都葛飾区）の師匠として力士を育成し、審判委員も務めている",
+    "achievements": "元大関",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://www.nikkansports.com/battle/sumo/news/202601120000403.html",
+        "label": "日刊スポーツ（2026年1月）"
+      },
+      {
+        "url": "https://sumo.or.jp/ResultRikishiDataSumoBeya/detail/28/",
+        "label": "日本相撲協会（二子山部屋）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "大鳴戸親方"
+    ],
+    "affiliations": "—",
+    "id": "dejima",
+    "name": "出島",
+    "kana": "でじま",
+    "en": "Dejima",
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": "引退済み",
+    "now": "年寄・大鳴戸として藤島部屋付きの親方を務め、審判委員のほか、2026年10月の金沢場所では巡業を仕切る先発親方を務めた",
+    "achievements": "元大関、1999年名古屋場所で幕内優勝",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://www.hokkoku.co.jp/articles/-/2250424",
+        "label": "北國新聞（2026年10月）"
+      },
+      {
+        "url": "https://www.sumo.or.jp/Oyakata/profile/348/",
+        "label": "日本相撲協会（年寄プロフィール）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "miyama-karen",
+    "name": "美山加恋",
+    "kana": "みやまかれん",
+    "en": "Karen Miyama",
+    "genre": "元子役",
+    "status": "俳優",
+    "retired": "—",
+    "now": "俳優として活動し、2026年4月放送のBS11ドラマ『雨上がりのスカイツリー』に出演した",
+    "achievements": "子役時代にドラマ『僕と彼女と彼女の生きる道』に出演",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.bs11.jp/topics/drama/ameagari-no-skytree-4/",
+        "label": "BS11（2026年3月・ドラマ出演発表）"
+      }
+    ],
+    "features": [
+      "child-actor"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "DOZAN11"
+    ],
+    "affiliations": "—",
+    "id": "miki-dozan",
+    "name": "三木道三",
+    "kana": "みきどうざん",
+    "en": "Miki Dozan",
+    "genre": "歌手・ミュージシャン",
+    "status": "音楽活動・会社役員",
+    "retired": "—",
+    "now": "2014年から「DOZAN11」名義で活動するレゲエアーティスト。株式会社DOZAN PARTNERSの取締役会長も務め、2026年はTechGALA Japanに登壇者として名を連ねた",
+    "achievements": "2001年『Lifetime Respect』がオリコン週間1位",
+    "confirmed": "2026年12月（登壇者紹介）",
+    "sources": [
+      {
+        "url": "https://techgala.jp/speakers/s00260/",
+        "label": "TechGALA Japan 2026（登壇者紹介）"
+      }
+    ],
+    "features": [
+      "heisei-singer"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "kikuchi-naoya",
+    "name": "菊地直哉",
+    "kana": "きくちなおや",
+    "en": "Naoya Kikuchi",
+    "genre": "サッカー",
+    "status": "指導者",
+    "retired": "引退済み",
+    "now": "2026年から北海道コンサドーレ札幌のヘッドコーチを務めている",
+    "achievements": "ジュビロ磐田などでプレー、2004年アテネ五輪に出場",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://www.consadeconsa.com/2026/01/09/555519/361983/",
+        "label": "コンサデコンサ（2026年1月・札幌スタッフ発表）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "SKE48・AKB48",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "木崎ゆりあ"
+    ],
+    "affiliations": "—",
+    "id": "kizaki-yuria",
+    "name": "木﨑ゆりあ",
+    "kana": "きざきゆりあ",
+    "en": "Yuria Kizaki",
+    "genre": "アイドル",
+    "status": "俳優",
+    "retired": "—",
+    "now": "俳優として舞台を中心に活動し、2026年11月には舞台『エモハルドラマ 〜エモいってナニ？〜』に出演した",
+    "achievements": "元SKE48・AKB48メンバー",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://kizakiyuria.com/news/30700",
+        "label": "木﨑ゆりあ公式サイト（2026年10月）"
+      }
+    ],
+    "features": [
+      "akb48"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "モーニング娘。",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "tanaka-reina",
+    "name": "田中れいな",
+    "kana": "たなかれいな",
+    "en": "Reina Tanaka",
+    "genre": "アイドル",
+    "status": "歌手",
+    "retired": "—",
+    "now": "歌手として活動し、2026年に単独公演「れーな100％！〜続・復活のR〜2026 Special」を開催した",
+    "achievements": "モーニング娘。6期メンバー",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://ody-inc.com/release/tanaka-reina26091213.html",
+        "label": "オデッセー（2026年・単独公演）"
+      }
+    ],
+    "features": [
+      "morning-musume"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "maeda-tomonori",
+    "name": "前田智徳",
+    "kana": "まえだとものり",
+    "en": "Tomonori Maeda",
+    "genre": "野球",
+    "status": "野球解説者",
+    "retired": "引退済み",
+    "now": "野球解説者として活動し、2026年10月には広島ホームテレビの番組にスタジオ出演してカープのシーズンを総括した",
+    "achievements": "広島東洋カープ一筋でプレー、通算2000安打を達成",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://www.home-tv.co.jp/frontdoor/backnumber/451/",
+        "label": "広島ホームテレビ（2026年10月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "tani-kanon",
+    "name": "谷花音",
+    "kana": "たにかのん",
+    "en": "Kanon Tani",
+    "genre": "元子役",
+    "status": "俳優",
+    "retired": "—",
+    "now": "俳優として活動し、2026年3月公開の縦型ショートドラマ『青春のあの空気』に出演した",
+    "achievements": "子役時代にドラマ『マルモのおきて』に出演",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.daikin.co.jp/press/2026/20260302",
+        "label": "ダイキン工業（2026年3月）"
+      }
+    ],
+    "features": [
+      "child-actor"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "AKB48",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "akimoto-sayaka",
+    "name": "秋元才加",
+    "kana": "あきもとさやか",
+    "en": "Sayaka Akimoto",
+    "genre": "アイドル",
+    "status": "俳優",
+    "retired": "—",
+    "now": "俳優として活動し、2026年4〜5月に三谷幸喜の新作ミュージカル『新宿発8時15分』に出演した",
+    "achievements": "元AKB48メンバー",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://sayaka-akimoto.com/news/news_260113.html",
+        "label": "秋元才加公式サイト（2026年1月・舞台出演）"
+      }
+    ],
+    "features": [
+      "akb48"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "村上純",
+      "池田一真"
+    ],
+    "affiliations": "—",
+    "id": "shizuru",
+    "name": "しずる",
+    "kana": "しずる",
+    "en": "Shizuru",
+    "genre": "お笑い芸人",
+    "status": "お笑い芸人",
+    "retired": "—",
+    "now": "コントを中心に活動し、キングオブコント2026にも挑戦した。2027年2月にルミネtheよしもとで単独ライブ『面白い金』を開催予定",
+    "achievements": "『爆笑レッドカーペット』などで人気を集めたコントコンビ",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000005412.000029501.html",
+        "label": "PR TIMES（2026年10月・単独ライブ発表）"
+      },
+      {
+        "url": "https://magazine.fany.lol/293588/",
+        "label": "FANY Magazine（2026年10月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "nagai-masaru",
+    "name": "永井大",
+    "kana": "ながいまさる",
+    "en": "Masaru Nagai",
+    "genre": "俳優・女優",
+    "status": "俳優",
+    "retired": "—",
+    "now": "俳優として活動し、2026年もNHKラジオ「佐藤二朗とオヤジの時間」などに出演している",
+    "achievements": "『未来戦隊タイムレンジャー』で主人公・浅見竜也を演じた",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://masarunagai.com/news_0309_2/",
+        "label": "永井大公式サイト（2026年3月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "2000s"
   }
 ]
