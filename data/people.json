@@ -14905,5 +14905,455 @@
       "retired"
     ],
     "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "tani-tetsuya",
+    "name": "谷哲也",
+    "kana": "たにてつや",
+    "en": "Tetsuya Tani",
+    "now": "中日の育成野手コーチ（2027年）を務めている",
+    "achievements": "中日で内野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712635/",
+        "label": "BASEBALL KING（中日2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "yanagita-shigeo",
+    "name": "柳田殖生",
+    "kana": "やなぎたしげお",
+    "en": "Shigeo Yanagita",
+    "now": "DeNAの二軍内野守備走塁コーチ（2027年）を務めている",
+    "achievements": "中日・DeNAで内野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711964/",
+        "label": "BASEBALL KING（DeNA2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "omura-iwao",
+    "name": "大村巌",
+    "kana": "おおむらいわお",
+    "en": "Iwao Omura",
+    "now": "DeNAの打撃育成コーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手（外野手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711964/",
+        "label": "BASEBALL KING（DeNA2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "oda-yuya",
+    "name": "小田裕也",
+    "kana": "おだゆうや",
+    "en": "Yuya Oda",
+    "now": "オリックスの二軍外野守備・走塁コーチ（2027年）を務めている",
+    "achievements": "オリックスで外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712095/",
+        "label": "BASEBALL KING（オリックス2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "hayashi-takaya",
+    "name": "林孝哉",
+    "kana": "はやしたかや",
+    "en": "Takaya Hayashi",
+    "now": "日本ハムの一軍ヘッドコーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手（内野手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712051/",
+        "label": "BASEBALL KING（日本ハム2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "yamada-katsuhiko",
+    "name": "山田勝彦",
+    "kana": "やまだかつひこ",
+    "en": "Katsuhiko Yamada",
+    "now": "日本ハムの一軍バッテリーコーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手（捕手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712051/",
+        "label": "BASEBALL KING（日本ハム2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "matoba-naoki",
+    "name": "的場直樹",
+    "kana": "まとばなおき",
+    "en": "Naoki Matoba",
+    "now": "日本ハムの二軍バッテリーコーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手（捕手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712051/",
+        "label": "BASEBALL KING（日本ハム2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "konta-toshimasa",
+    "name": "紺田敏正",
+    "kana": "こんたとしまさ",
+    "en": "Toshimasa Konta",
+    "now": "日本ハムの二軍外野守備走塁コーチ（2027年）を務めている",
+    "achievements": "日本ハムで外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712051/",
+        "label": "BASEBALL KING（日本ハム2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "oda-tomoyuki",
+    "name": "小田智之",
+    "kana": "おだともゆき",
+    "en": "Tomoyuki Oda",
+    "now": "日本ハムの二軍打撃コーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712051/",
+        "label": "BASEBALL KING（日本ハム2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "oshima-hiroyuki",
+    "name": "大島裕行",
+    "kana": "おおしまひろゆき",
+    "en": "Hiroyuki Oshima",
+    "now": "西武のファーム打撃コーチ（2027年）を務めている",
+    "achievements": "西武で外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711435/",
+        "label": "BASEBALL KING（西武2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "onishi-takayuki",
+    "name": "大西崇之",
+    "kana": "おおにしたかゆき",
+    "en": "Takayuki Onishi",
+    "now": "ソフトバンクの一軍外野守備走塁兼作戦コーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手（外野手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712035/",
+        "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "kidokoro-ryuma",
+    "name": "城所龍磨",
+    "kana": "きどころりゅうま",
+    "en": "Ryuma Kidokoro",
+    "now": "ソフトバンクの三軍外野守備走塁コーチ（2027年）を務めている",
+    "achievements": "ソフトバンクで外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712035/",
+        "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "morikasa-shigeru",
+    "name": "森笠繁",
+    "kana": "もりかさしげる",
+    "en": "Shigeru Morikasa",
+    "now": "ソフトバンクの二軍打撃コーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手（外野手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712035/",
+        "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "kaneko-keisuke",
+    "name": "金子圭輔",
+    "kana": "かねこけいすけ",
+    "en": "Keisuke Kaneko",
+    "now": "ソフトバンクの二軍内野守備走塁コーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手（内野手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712035/",
+        "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "shimizu-masami",
+    "name": "清水将海",
+    "kana": "しみずまさみ",
+    "en": "Masami Shimizu",
+    "now": "ソフトバンクの二軍バッテリーコーチ（2027年）を務めている",
+    "achievements": "元プロ野球選手（捕手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712035/",
+        "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
+      }
+    ]
   }
 ]
