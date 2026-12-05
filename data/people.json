@@ -12276,5 +12276,221 @@
         "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
       }
     ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "features": [
+      "retired",
+      "olympic-medal",
+      "japan-national"
+    ],
+    "era": "showa",
+    "id": "nakada-kumi",
+    "name": "中田久美",
+    "kana": "なかだくみ",
+    "en": "Kumi Nakada",
+    "genre": "バレーボール",
+    "status": "監督",
+    "retired": "引退済み",
+    "now": "女子日本代表監督などを経て、2025-26シーズンにSAGA久光スプリングスの監督に9年ぶりに復帰し、SVリーグ初優勝に導いた。2026-27シーズンも指揮を執る",
+    "achievements": "1984年ロサンゼルス五輪銅メダル、15歳で日本代表入りした名セッター",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://sportiva.shueisha.co.jp/clm/otherballgame/volleyball/2026/04/27/saga/",
+        "label": "Sportiva（2026年4月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "features": [
+      "retired",
+      "foreign-npb"
+    ],
+    "era": "2010s",
+    "id": "anthony-mchenry",
+    "name": "アンソニー・マクヘンリー",
+    "kana": "あんそにーまくへんりー",
+    "en": "Anthony McHenry",
+    "genre": "バスケットボール",
+    "status": "指導者",
+    "retired": 2023,
+    "now": "琉球ゴールデンキングスのアシスタントコーチを経て、2026-27シーズンからアソシエイトヘッドコーチとして実質的にチームの指揮を執っている",
+    "achievements": "琉球でbjリーグ優勝4回、背番号5は永久欠番",
+    "confirmed": "2026年5月",
+    "sources": [
+      {
+        "url": "https://www.zaikei.co.jp/releases/3455486/",
+        "label": "財経新聞（2026年5月・球団リリース）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "id": "ahn-sun-ju",
+    "name": "アン・ソンジュ",
+    "kana": "あんそんじゅ",
+    "en": "Ahn Sun-ju",
+    "genre": "ゴルフ",
+    "status": "引退",
+    "retired": 2026,
+    "now": "2026年、日本ツアーの「マスターズGCレディース」を最後に現役を引退した",
+    "achievements": "日本ツアーで賞金女王4回、通算28勝",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://shotnavi.jp/newslive/news_42539.htm",
+        "label": "ショットナビ（2026年・共同通信）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "id": "morita-rikako",
+    "name": "森田理香子",
+    "kana": "もりたりかこ",
+    "en": "Rikako Morita",
+    "genre": "ゴルフ",
+    "status": "ツアー挑戦中",
+    "retired": "—",
+    "now": "2018年を最後に第一線を退いたが、2024年に6年ぶりにツアー復帰。2025年は下部ツアーにも出場し、出場権の獲得を目指している",
+    "achievements": "2013年の賞金女王",
+    "confirmed": "2025年",
+    "sources": [
+      {
+        "url": "https://gendai.media/articles/-/162879",
+        "label": "現代ビジネス（2026年）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "features": [
+      "retired",
+      "overseas"
+    ],
+    "era": "2010s",
+    "id": "stacy-lewis",
+    "name": "ステイシー・ルイス",
+    "kana": "すてぃしーるいす",
+    "en": "Stacy Lewis",
+    "genre": "ゴルフ",
+    "status": "引退",
+    "retired": 2025,
+    "now": "2025年シーズン限りでの現役引退を表明。次に何をするかはまだ決めていないとコメントした",
+    "achievements": "元世界ランク1位、メジャー2勝を含む米ツアー通算13勝",
+    "confirmed": "2025年",
+    "sources": [
+      {
+        "url": "https://shotnavi.jp/newslive/news_40470.htm",
+        "label": "ショットナビ（共同通信）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "features": [
+      "retired",
+      "overseas"
+    ],
+    "era": "2010s",
+    "id": "anna-nordqvist",
+    "name": "アンナ・ノードクイスト",
+    "kana": "あんなのーどくいすと",
+    "en": "Anna Nordqvist",
+    "genre": "ゴルフ",
+    "status": "引退",
+    "retired": 2026,
+    "now": "2026年のFM選手権を最後に現役を引退し、同年のソルハイムカップでは欧州チームのキャプテンを務めた",
+    "achievements": "メジャー3勝、米ツアー通算9勝",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://www.golfdigest-minna.jp/_ct/17862659",
+        "label": "みんなのゴルフダイジェスト（2026年9月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "features": [
+      "retired",
+      "overseas"
+    ],
+    "era": "2020s",
+    "id": "mito-pereira",
+    "name": "ミト・ペレイラ",
+    "kana": "みとぺれいら",
+    "en": "Mito Pereira",
+    "genre": "ゴルフ",
+    "status": "引退",
+    "retired": 2026,
+    "now": "30歳で現役引退を発表し、移動の多い生活から離れて私生活に専念すると語った",
+    "achievements": "東京五輪チリ代表、2022年全米プロ3位タイ",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://shotnavi.jp/newslive/news_40965.htm",
+        "label": "ショットナビ（共同通信）"
+      }
+    ]
   }
 ]
