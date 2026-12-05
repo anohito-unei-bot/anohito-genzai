@@ -14382,5 +14382,528 @@
         "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
       }
     ]
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "okinoumi",
+    "name": "隠岐の海",
+    "kana": "おきのうみ",
+    "en": "Okinoumi",
+    "aliases": [
+      "君ケ浜親方",
+      "君ヶ濱親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2023,
+    "now": "2023年1月に引退して年寄「君ケ浜」を襲名し、八角部屋の部屋付き親方として後進を指導している。日本相撲協会では審判部などを担当している",
+    "achievements": "元関脇（島根県隠岐の島町出身）",
+    "confirmed": "2026年10月（協会職務分掌）",
+    "sources": [
+      {
+        "url": "https://www.nikkansports.com/battle/sumo/news/202301140000427.html",
+        "label": "日刊スポーツ（2023年1月・引退会見）"
+      },
+      {
+        "url": "https://sumo-guide.com/directory-okinoumi-200501-hakkaku-shimane",
+        "label": "大相撲観戦ガイド（2026年11月更新）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "myogiryu",
+    "name": "妙義龍",
+    "kana": "みょうぎりゅう",
+    "en": "Myogiryu",
+    "aliases": [
+      "振分親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2024,
+    "now": "2024年9月に引退して年寄「振分」を襲名し、境川部屋の部屋付き親方として後進を指導している。2026年5月場所ではNHK中継の解説を務めた",
+    "achievements": "元関脇、技能賞6回",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://sumo-guide.com/directory-myougiryuu-200905-sakaigawa-hyogo",
+        "label": "大相撲観戦ガイド（2026年12月更新）"
+      },
+      {
+        "url": "https://fanclub.sumo.or.jp/contents/983692",
+        "label": "大相撲公式ファンクラブ"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "endo-shota",
+    "name": "遠藤",
+    "kana": "えんどう",
+    "en": "Endo",
+    "aliases": [
+      "遠藤聖大",
+      "北陣親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2025,
+    "now": "2025年11月に引退して年寄「北陣」を襲名し、追手風部屋の部屋付き親方として指導している",
+    "achievements": "元小結、幕内在位69場所、金星7個、三賞6回（殊勲1・敢闘1・技能4）",
+    "confirmed": "2025年11月（引退発表）",
+    "sources": [
+      {
+        "url": "https://www.sponichi.co.jp/sports/news/2025/11/01/articles/20251101s00005000225000c.html",
+        "label": "スポニチ（2025年11月）"
+      },
+      {
+        "url": "https://www.sankei.com/article/20251101-ZUXCT5JEBJILXFXJ5KCPWM65JY/",
+        "label": "産経ニュース（2025年11月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "takarafuji",
+    "name": "宝富士",
+    "kana": "たからふじ",
+    "en": "Takarafuji",
+    "aliases": [
+      "桐山親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2025,
+    "now": "2025年10月に引退して年寄「桐山」を襲名し、伊勢ヶ濱部屋の部屋付き親方として後進を指導している。2026年5月に両国国技館で引退相撲を行った",
+    "achievements": "元関脇、初土俵から一度も休場せず通算1398回連続出場",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://isegahama.net/information/202510014073/",
+        "label": "伊勢ヶ濱部屋 公式（2025年10月）"
+      },
+      {
+        "url": "https://sumo-guide.com/directory-takarafuji-200901-isegahama-aomori",
+        "label": "大相撲観戦ガイド"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "terunofuji",
+    "name": "照ノ富士",
+    "kana": "てるのふじ",
+    "en": "Terunofuji",
+    "aliases": [
+      "伊勢ヶ濱親方",
+      "伊勢ヶ濱春雄"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2025,
+    "now": "2025年1月に引退し、同年6月に年寄「伊勢ヶ濱」を継承して伊勢ヶ濱部屋の師匠となった。関脇・熱海富士らを指導している",
+    "achievements": "第73代横綱、幕内優勝10回",
+    "confirmed": "2026年12月（2026年11月場所の番付）",
+    "sources": [
+      {
+        "url": "https://sumo-guide.com/seiseki-isegahama-beya-1979",
+        "label": "大相撲観戦ガイド（伊勢ヶ濱部屋・2026年12月更新）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "aoiyama",
+    "name": "碧山",
+    "kana": "あおいやま",
+    "en": "Aoiyama",
+    "aliases": [
+      "岩友親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2024,
+    "now": "2024年9月に引退して年寄「岩友」を襲名し、春日野部屋の部屋付き親方として後進を指導している",
+    "achievements": "元関脇（ブルガリア出身）、2017年7月場所で13勝2敗の優勝次点",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.sponichi.co.jp/sports/news/2024/09/26/kiji/20240926s00005000214000c.html",
+        "label": "スポニチ（2024年9月・引退会見）"
+      },
+      {
+        "url": "https://sumo-guide.com/directory-aoiyama-200905-kasugano-bulgaria",
+        "label": "大相撲観戦ガイド"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "homasho",
+    "name": "豊真将",
+    "kana": "ほうましょう",
+    "en": "Homasho",
+    "aliases": [
+      "錣山親方",
+      "立田川親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2015,
+    "now": "2023年12月に錣山部屋を継いで師匠（年寄「錣山」）となり、2026年11月場所では新弟子2人が初土俵を踏んだ",
+    "achievements": "元小結、敢闘賞5回・技能賞2回",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.nikkansports.com/battle/sumo/news/202611100001556.html",
+        "label": "日刊スポーツ（2026年11月）"
+      },
+      {
+        "url": "https://sumo-guide.com/directory-houmashou-200403-shikoroyama-yamaguchi",
+        "label": "大相撲観戦ガイド（2026年12月更新）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "takakeisho",
+    "name": "貴景勝",
+    "kana": "たかけいしょう",
+    "en": "Takakeisho",
+    "aliases": [
+      "湊川親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2024,
+    "now": "2026年1月場所後に常盤山部屋を継承して湊川部屋を興し、師匠として幕内・隆の勝らを指導している",
+    "achievements": "元大関、幕内優勝4回",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://hochi.news/articles/20260226-OHT1T51263.html",
+        "label": "スポーツ報知（2026年2月）"
+      },
+      {
+        "url": "https://www.nikkansports.com/m/battle/sumo/news/202511270000912_m.html",
+        "label": "日刊スポーツ（2025年11月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "group": "",
+    "affiliations": "—",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "goromaru-ayumu",
+    "name": "五郎丸歩",
+    "kana": "ごろうまるあゆむ",
+    "en": "Ayumu Goromaru",
+    "aliases": [
+      "五郎丸"
+    ],
+    "genre": "その他のスポーツ",
+    "status": "その他",
+    "retired": 2021,
+    "now": "ラグビーの現場を離れ、一般社団法人「Future Innovation Lab」の代表理事、静岡いわたPR大使などとして地域振興の活動をしている。2025年には静岡で音楽フェスを開いた",
+    "achievements": "ラグビー元日本代表（2015年W杯出場）、「五郎丸ポーズ」で話題に",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://news.yahoo.co.jp/articles/66133c47e93b511a14f481f9da5494b837d2460a",
+        "label": "Yahoo!ニュース オリジナル 特集（2026年10月）"
+      },
+      {
+        "url": "https://www.shizuoka-bluerevs.com/news/1937",
+        "label": "静岡ブルーレヴズ公式（2024年・CRO退任）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "乃木坂46",
+    "affiliations": "乃木坂46",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "nakamoto-himeka",
+    "name": "中元日芽香",
+    "kana": "なかもとひめか",
+    "en": "Himeka Nakamoto",
+    "aliases": [
+      "ひめたん"
+    ],
+    "genre": "アイドル",
+    "status": "その他",
+    "retired": 2017,
+    "now": "心理カウンセラーとして活動しており、2026年11月でカウンセラー9年目を迎えた。12月には大阪でトークセッションに参加する",
+    "achievements": "乃木坂46の元メンバー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://note.com/nakamotohimeka/n/n706326dd3877",
+        "label": "本人note（2026年11月）"
+      }
+    ],
+    "features": [
+      "nogizaka46",
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "AKB48",
+    "affiliations": "AKB48、JKT48",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "nakagawa-haruka",
+    "name": "仲川遥香",
+    "kana": "なかがわはるか",
+    "en": "Haruka Nakagawa",
+    "aliases": [
+      "はるごん"
+    ],
+    "genre": "タレント",
+    "status": "タレント",
+    "retired": "現役",
+    "now": "インドネシアを拠点にタレントとして活動を続けている",
+    "achievements": "AKB48第3期生、2012年にJKT48へ移籍",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://trilltrill.jp/articles/4700711",
+        "label": "TRILL（2026年5月）"
+      },
+      {
+        "url": "https://news.yahoo.co.jp/articles/d99928df527c2c37181fe2f7d2d6fb0f5b92c76d",
+        "label": "ENCOUNT（Yahoo!ニュース・2026年11月）"
+      }
+    ],
+    "features": [
+      "akb48",
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "乃木坂46",
+    "affiliations": "乃木坂46",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "ikoma-rina",
+    "name": "生駒里奈",
+    "kana": "いこまりな",
+    "en": "Rina Ikoma",
+    "aliases": [
+      "生駒ちゃん"
+    ],
+    "genre": "俳優・女優",
+    "status": "俳優",
+    "retired": "現役",
+    "now": "舞台を中心に俳優として活動。2026年はミュージカル『どろんぱ』、少年社中『アケガラス』などに出演した",
+    "achievements": "乃木坂46の元メンバー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.crg.jp/rina-ikoma",
+        "label": "所属事務所 CRG プロフィール"
+      }
+    ],
+    "features": [
+      "nogizaka46"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "AKB48",
+    "affiliations": "AKB48",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "umeda-ayaka",
+    "name": "梅田彩佳",
+    "kana": "うめだあやか",
+    "en": "Ayaka Umeda",
+    "aliases": [],
+    "genre": "俳優・女優",
+    "status": "俳優",
+    "retired": "現役",
+    "now": "ミュージカルを中心に活動。2027年6〜7月上演のミュージカル『余命10年』への出演が決まっている",
+    "achievements": "AKB48の元メンバー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://trustar.co.jp/news/12679/",
+        "label": "所属事務所 TRUSTAR（2026年11月）"
+      }
+    ],
+    "features": [
+      "akb48"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "乃木坂46",
+    "affiliations": "乃木坂46",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "wakatsuki-yumi",
+    "name": "若月佑美",
+    "kana": "わかつきゆみ",
+    "en": "Yumi Wakatsuki",
+    "aliases": [],
+    "genre": "俳優・女優",
+    "status": "俳優",
+    "retired": "現役",
+    "now": "俳優として活動。舞台『HUNTER×HUNTER』THE STAGE 4 前編にネフェルピトー役で出演する",
+    "achievements": "乃木坂46の元メンバー",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://hunter-stage.jp/",
+        "label": "『HUNTER×HUNTER』THE STAGE 4 公式サイト"
+      }
+    ],
+    "features": [
+      "nogizaka46"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "乃木坂46",
+    "affiliations": "乃木坂46",
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "hashimoto-nanami",
+    "name": "橋本奈々未",
+    "kana": "はしもとななみ",
+    "en": "Nanami Hashimoto",
+    "aliases": [
+      "ななみん"
+    ],
+    "genre": "アイドル",
+    "status": "芸能活動終了（一般の方）",
+    "retired": 2017,
+    "now": "2017年2月に乃木坂46を卒業し、芸能界を引退した",
+    "achievements": "乃木坂46の元メンバー",
+    "confirmed": "2017年2月（引退）",
+    "sources": [
+      {
+        "url": "https://mantan-web.jp/article/20170220dog00m200033000c.html",
+        "label": "MANTANWEB（2017年2月）"
+      },
+      {
+        "url": "https://natalie.mu/music/news/206113",
+        "label": "音楽ナタリー（2016年10月）"
+      }
+    ],
+    "features": [
+      "nogizaka46",
+      "retired"
+    ],
+    "era": "2010s"
   }
 ]
