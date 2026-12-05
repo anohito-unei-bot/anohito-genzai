@@ -10669,5 +10669,289 @@
       "retired"
     ],
     "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "藤島親方"
+    ],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "id": "musoyama",
+    "name": "武双山",
+    "kana": "むそうやま",
+    "en": "Musoyama",
+    "genre": "相撲力士",
+    "status": "親方",
+    "now": "年寄・藤島として部屋を率い、2026年3月に日本相撲協会の理事に就任して広報部長を務めている",
+    "achievements": "元大関、2000年初場所で幕内優勝",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.sakigake.jp/news/article/20260325CO0101/",
+        "label": "秋田魁新報（2026年3月・相撲協会新体制）"
+      }
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "九重親方"
+    ],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "id": "chiyotaikai",
+    "name": "千代大海",
+    "kana": "ちよたいかい",
+    "en": "Chiyotaikai",
+    "genre": "相撲力士",
+    "status": "親方",
+    "now": "年寄・九重として九重部屋を率い、日本相撲協会の審判部副部長を務めている",
+    "achievements": "元大関、幕内優勝3回",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.sakigake.jp/news/article/20260325CO0101/",
+        "label": "秋田魁新報（2026年3月・相撲協会新体制）"
+      }
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "高田川親方"
+    ],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "id": "akinoshima",
+    "name": "安芸乃島",
+    "kana": "あきのしま",
+    "en": "Akinoshima",
+    "genre": "相撲力士",
+    "status": "親方",
+    "now": "年寄・高田川として部屋を率い、2026年3月から日本相撲協会の巡業部長を務めている",
+    "achievements": "元関脇、金星16個は史上最多",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.sakigake.jp/news/article/20260325CO0101/",
+        "label": "秋田魁新報（2026年3月・相撲協会新体制）"
+      }
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "武隈親方"
+    ],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "id": "goeido",
+    "name": "豪栄道",
+    "kana": "ごうえいどう",
+    "en": "Goeido",
+    "genre": "相撲力士",
+    "status": "親方",
+    "now": "年寄・武隈として部屋を率い、日本相撲協会の巡業担当として地方巡業の運営に携わっている",
+    "achievements": "元大関、2016年秋場所で全勝優勝",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://www.pref.aomori.lg.jp/release/files/2026/80372.pdf",
+        "label": "青森県（2026年4月・知事表敬）"
+      }
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "八角理事長",
+      "八角親方"
+    ],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "id": "hokutoumi",
+    "name": "北勝海",
+    "kana": "ほくとうみ",
+    "en": "Hokutoumi",
+    "genre": "相撲力士",
+    "status": "日本相撲協会理事長",
+    "now": "日本相撲協会の理事長（八角理事長）として、2026年から実質6期目の体制に入った",
+    "achievements": "第61代横綱、幕内優勝8回",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.sakigake.jp/news/article/20260325CO0101/",
+        "label": "秋田魁新報（2026年3月・相撲協会新体制）"
+      }
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired"
+    ],
+    "id": "tanahashi-hiroshi",
+    "name": "棚橋弘至",
+    "kana": "たなはしひろし",
+    "en": "Hiroshi Tanahashi",
+    "genre": "プロレスラー",
+    "status": "新日本プロレス社長",
+    "now": "2026年1月4日の東京ドーム大会で現役を引退。引退後も新日本プロレスの社長を続けている",
+    "achievements": "IWGPヘビー級王座を何度も戴冠した「100年に一人の逸材」",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://www.wrestlinginc.com/2067181/hiroshi-tanahashi-njpw-retirement-tired",
+        "label": "Wrestling Inc.（2026年1月）"
+      }
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "野人"
+    ],
+    "affiliations": "—",
+    "retired": 2020,
+    "features": [
+      "retired"
+    ],
+    "id": "nakanishi-manabu",
+    "name": "中西学",
+    "kana": "なかにしまなぶ",
+    "en": "Manabu Nakanishi",
+    "genre": "プロレスラー",
+    "status": "引退",
+    "now": "2020年に引退後、愛知県に移住。インターネット放送局で月1回の冠番組を持ちながら、一般の仕事もしている",
+    "achievements": "新日本プロレスでIWGPヘビー級王座獲得、元レスリング五輪代表",
+    "confirmed": "2025年10月",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/articles/-/867866",
+        "label": "Number Web（2025年10月）"
+      }
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired"
+    ],
+    "id": "tenzan-hiroyoshi",
+    "name": "天山広吉",
+    "kana": "てんざんひろよし",
+    "en": "Hiroyoshi Tenzan",
+    "genre": "プロレスラー",
+    "status": "引退",
+    "now": "2026年5月に引退を発表し、8月15日の両国国技館大会で最後の試合を行うと表明した",
+    "achievements": "IWGPヘビー級王座4回、「テンコジ」タッグで活躍",
+    "confirmed": "2026年5月",
+    "sources": [
+      {
+        "url": "https://www.wrestlinginc.com/2169821/njpw-hiroyoshi-tenzan-impending-retirement/",
+        "label": "Wrestling Inc.（2026年5月）"
+      }
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired",
+      "overseas"
+    ],
+    "id": "aj-styles",
+    "name": "AJスタイルズ",
+    "kana": "えーじぇいすたいるず",
+    "en": "AJ Styles",
+    "genre": "プロレスラー",
+    "status": "WWE指導者",
+    "now": "2026年1月のロイヤルランブルを最後に現役を退き、WWEで若手の指導やアンバサダーを務めている。2026年にWWE殿堂入り",
+    "achievements": "WWE王座獲得、新日本プロレスではIWGPヘビー級王者",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.aol.com/articles/aj-styles-shares-wholesome-post-002807407.html",
+        "label": "Wrestlezone/AOL（2026年）"
+      }
+    ],
+    "era": "2010s"
   }
 ]
