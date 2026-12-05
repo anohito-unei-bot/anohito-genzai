@@ -17112,5 +17112,512 @@
         "label": "Number Web（2026年6月）"
       }
     ]
+  },
+  {
+    "id": "ito-sho",
+    "name": "伊藤翔",
+    "kana": "いとうしょう",
+    "en": "Sho Ito",
+    "aliases": [],
+    "genre": "サッカー",
+    "status": "引退",
+    "retired": 2025,
+    "now": "2025シーズン限りで現役を引退（2026年3月に横浜FCが発表）。2026年4月3日に引退会見を開いた",
+    "affiliations": "グルノーブル、清水エスパルス、横浜F・マリノス、鹿島アントラーズ、松本山雅FC、横浜FC",
+    "achievements": "J1通算280試合48得点",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://yokohamafc.com/2026/03/26/sho_ito/",
+        "label": "横浜FC公式（2026年3月）"
+      },
+      {
+        "url": "https://www.soccerdigestweb.com/news/detail2/id=189462",
+        "label": "サッカーダイジェストWeb（2026年4月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "kashiwagi-yosuke",
+    "name": "柏木陽介",
+    "kana": "かしわぎようすけ",
+    "en": "Yosuke Kashiwagi",
+    "aliases": [],
+    "genre": "サッカー",
+    "status": "引退",
+    "retired": 2023,
+    "now": "2023シーズン限りで現役を引退。2025年12月21日に岐阜で引退試合「仲間に感謝、岐阜から未来を」を開催した",
+    "affiliations": "サンフレッチェ広島、浦和レッズ、FC岐阜",
+    "achievements": "J1通算392試合56得点、2016年Jリーグベストイレブン、日本代表で国際Aマッチ11試合出場",
+    "confirmed": "2025年12月",
+    "sources": [
+      {
+        "url": "https://www.jleague.jp/sp/news/article/26343/",
+        "label": "Jリーグ公式（2023年11月）"
+      },
+      {
+        "url": "https://www.fc-gifu.com/news_information/156160.html",
+        "label": "FC岐阜公式（2025年12月）"
+      }
+    ],
+    "features": [
+      "japan-national",
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "morioka-kaoru",
+    "name": "森岡薫",
+    "kana": "もりおかかおる",
+    "en": "Kaoru Morioka",
+    "aliases": [
+      "キング・オブ・Fリーグ"
+    ],
+    "genre": "その他のスポーツ",
+    "status": "クラブGM",
+    "retired": 2026,
+    "now": "2025-26シーズン限りでフットサルの現役を引退し、ペスカドーラ町田のGMに就任。2026年8月22日に引退試合を行い、下部組織でのピヴォ指導や小学生の全国大会づくりにも意欲を示している",
+    "affiliations": "名古屋オーシャンズ、ペスカドーラ町田",
+    "achievements": "Fリーグ通算311ゴール、フットサル日本代表としてW杯出場",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://real-sports.jp/page/articles/202610220/",
+        "label": "REAL SPORTS（2026年10月）"
+      },
+      {
+        "url": "https://www.pescadola-machida.com/68503/",
+        "label": "ペスカドーラ町田公式（2025年4月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "nishiuchi-mariya",
+    "name": "西内まりや",
+    "kana": "にしうちまりや",
+    "en": "Mariya Nishiuchi",
+    "aliases": [],
+    "genre": "俳優・女優",
+    "status": "芸能活動終了（一般の方）",
+    "retired": 2025,
+    "now": "2025年5月に芸能界引退を発表し、同月末でエージェントとの契約を終了した（本人発表）",
+    "affiliations": "—",
+    "achievements": "2014年「LOVE EVOLUTION」で日本レコード大賞最優秀新人賞",
+    "confirmed": "2025年5月（発表）",
+    "sources": [
+      {
+        "url": "https://natalie.mu/music/news/623963",
+        "label": "音楽ナタリー（2025年5月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "kobayashi-kaho",
+    "name": "小林歌穂",
+    "kana": "こばやしかほ",
+    "en": "Kaho Kobayashi",
+    "aliases": [],
+    "genre": "アイドル",
+    "status": "芸能活動終了（一般の方）",
+    "retired": 2025,
+    "now": "2025年6月28日をもって私立恵比寿中学を卒業し、芸能活動を終了すると発表した",
+    "affiliations": "私立恵比寿中学",
+    "achievements": "私立恵比寿中学メンバー（2014年1月加入）",
+    "confirmed": "2025年3月（発表）",
+    "sources": [
+      {
+        "url": "https://natalie.mu/music/news/617998",
+        "label": "音楽ナタリー（2025年3月）"
+      },
+      {
+        "url": "https://www.shiritsuebichu.jp/news/14669/",
+        "label": "私立恵比寿中学公式（2025年3月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "私立恵比寿中学",
+    "era": "2010s",
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "nakada-kana",
+    "name": "中田花奈",
+    "kana": "なかだかな",
+    "en": "Kana Nakada",
+    "aliases": [
+      "かなりん"
+    ],
+    "genre": "アイドル",
+    "status": "転身（プロ雀士）",
+    "retired": 2020,
+    "now": "乃木坂46卒業後の2021年に日本プロ麻雀連盟のプロテストに合格。2023年にMリーグのドラフトで指名され、BEAST X所属のMリーガーとして2026-27シーズンも出場している",
+    "affiliations": "乃木坂46、BEAST X（Mリーグ）",
+    "achievements": "乃木坂46元メンバー（2011〜2020年）",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://jankaku.com/m-league/players/nakada-kana",
+        "label": "雀カク（2026年12月時点）"
+      }
+    ],
+    "features": [
+      "nogizaka46",
+      "career-change"
+    ],
+    "group": "乃木坂46",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "hidenoumi",
+    "name": "英乃海",
+    "kana": "ひでのうみ",
+    "en": "Hidenoumi",
+    "aliases": [],
+    "genre": "相撲力士",
+    "status": "引退",
+    "retired": 2026,
+    "now": "2026年春場所限りで現役を引退。4月の引退会見で、日本相撲協会には残らないと語った",
+    "affiliations": "木瀬部屋",
+    "achievements": "元幕内（最高位は東前頭6枚目、幕内在位13場所）",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://www.sankei.com/article/20260403-F3UIRUWQVJKU5OE2CLY7IX7EV4/",
+        "label": "産経ニュース（2026年4月）"
+      },
+      {
+        "url": "https://dohyounomokugekisya.net/archives/56499.html",
+        "label": "土俵の目撃者（2026年の引退力士一覧）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "tsurugisho",
+    "name": "剣翔",
+    "kana": "つるぎしょう",
+    "en": "Tsurugisho",
+    "aliases": [],
+    "genre": "相撲力士",
+    "status": "転身（飲食店経営）",
+    "retired": 2026,
+    "now": "2026年春場所後に現役を引退。4月の引退会見で、協会には残らず焼き肉店を経営する予定だと語った",
+    "affiliations": "追手風部屋",
+    "achievements": "元幕内（最高位は前頭6枚目、幕内在位20場所）",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://hochi.news/articles/20260414-OHT1T51133.html",
+        "label": "スポーツ報知（2026年4月）"
+      },
+      {
+        "url": "https://dohyounomokugekisya.net/archives/56499.html",
+        "label": "土俵の目撃者（2026年の引退力士一覧）"
+      }
+    ],
+    "features": [
+      "retired",
+      "career-change"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "daishomaru",
+    "name": "大翔丸",
+    "kana": "だいしょうまる",
+    "en": "Daishomaru",
+    "aliases": [],
+    "genre": "相撲力士",
+    "status": "引退",
+    "retired": 2026,
+    "now": "2026年名古屋場所限りで現役を引退。引退会見では今後の人生設計は未定とし、「これからいろいろ知っていきたい」と語った",
+    "affiliations": "追手風部屋",
+    "achievements": "元幕内（最高位は前頭5枚目、幕内在位19場所）",
+    "confirmed": "2026年7月",
+    "sources": [
+      {
+        "url": "https://hochi.news/articles/20260726-OHT1T51349.html",
+        "label": "スポーツ報知（2026年7月）"
+      },
+      {
+        "url": "https://dohyounomokugekisya.net/archives/56499.html",
+        "label": "土俵の目撃者（2026年の引退力士一覧）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "daiamami",
+    "name": "大奄美",
+    "kana": "だいあまみ",
+    "en": "Daiamami",
+    "aliases": [],
+    "genre": "相撲力士",
+    "status": "引退",
+    "retired": 2026,
+    "now": "2026年初場所中に現役を引退。引退会見では協会には残らないとし、「ご飯やさんをやってみたい気持ちはある」と語った",
+    "affiliations": "追手風部屋",
+    "achievements": "元幕内（最高位は前頭11枚目、幕内在位12場所）",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://www.sponichi.co.jp/sakusaku/sports/news/2026/01/20/articles/20260120s00005000163000c.html",
+        "label": "スポニチ（2026年1月）"
+      },
+      {
+        "url": "https://dohyounomokugekisya.net/archives/56499.html",
+        "label": "土俵の目撃者（2026年の引退力士一覧）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "tolgay-arslan",
+    "name": "トルガイ・アルスラン",
+    "kana": "とるがいあるすらん",
+    "en": "Tolgay Arslan",
+    "aliases": [
+      "トルガイ"
+    ],
+    "genre": "サッカー",
+    "status": "クラブスタッフ",
+    "retired": 2026,
+    "now": "明治安田J1百年構想リーグ限りで現役を引退。2026年6月の引退会見で、今後はサンフレッチェ広島の強化部で欧州との架け橋となる「国際部」の役割を担う見込みだと語った",
+    "affiliations": "サンフレッチェ広島ほか",
+    "achievements": "J1通算23試合10得点、2025年FUJIFILM SUPER CUPでゴールを挙げ優勝",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.sanfrecce.co.jp/news/team/12438",
+        "label": "サンフレッチェ広島公式（2026年6月）"
+      },
+      {
+        "url": "https://www.jleague.jp/sp/news/article/33987/",
+        "label": "Jリーグ公式（2026年5月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "rokutan-yuji",
+    "name": "六反勇治",
+    "kana": "ろくたんゆうじ",
+    "en": "Yuji Rokutan",
+    "aliases": [],
+    "genre": "サッカー",
+    "status": "引退",
+    "retired": 2025,
+    "now": "2025シーズン限りで現役を引退した（2026年1月に藤枝MYFCが発表）",
+    "affiliations": "アビスパ福岡、横浜F・マリノス、ベガルタ仙台、清水エスパルス、横浜FC、FC琉球、藤枝MYFC",
+    "achievements": "J1通算175試合1得点",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://myfc.co.jp/news/20260109/1180242/",
+        "label": "藤枝MYFC公式（2026年1月）"
+      },
+      {
+        "url": "https://www.jleague.jp/news/article/33111/",
+        "label": "Jリーグ公式（2026年1月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "ricardo-quaresma",
+    "name": "リカルド・クアレスマ",
+    "kana": "りかるどくあれすま",
+    "en": "Ricardo Quaresma",
+    "aliases": [
+      "クアレスマ"
+    ],
+    "genre": "サッカー",
+    "status": "解説・メディア",
+    "retired": 2022,
+    "now": "2022年5月のヴィトーリア・ギマランイスでの試合が最後の公式戦。2026年W杯ではCazéTVの欧州版LiveMode TVの中継に出演した",
+    "affiliations": "バルセロナ、インテル、チェルシー、ポルト、ベシクタシュ、ヴィトーリア・ギマランイスほか",
+    "achievements": "ポルトガル代表80試合出場、EURO2016優勝",
+    "confirmed": "2026年7月",
+    "sources": [
+      {
+        "url": "https://www.sportingnews.com/br/futebol/noticias/ricardo-quaresma-parou-jogar-desde-quando-cazetv/76f26255b09a4dcac5613e6f",
+        "label": "Sporting News ブラジル版（2026年7月）"
+      }
+    ],
+    "features": [
+      "world-cup"
+    ],
+    "group": "",
+    "era": "2000s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "giovani-dos-santos",
+    "name": "ジョバニ・ドス・サントス",
+    "kana": "じょばにどすさんとす",
+    "en": "Giovani dos Santos",
+    "aliases": [
+      "ジオバニ・ドス・サントス"
+    ],
+    "genre": "サッカー",
+    "status": "転身（実業家）",
+    "retired": 2021,
+    "now": "2021年にクラブ・アメリカを最後に現役を退き、その後は実業界に転じたと報じられている",
+    "affiliations": "バルセロナ、クラブ・アメリカほか",
+    "achievements": "2005年U-17W杯優勝、2012年ロンドン五輪金メダル（メキシコ代表）",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.abola.pt/noticias/antiga-promessa-do-barcelona-com-nova-e-lucrativa-vida-longe-dos-relvados-2026111513481905354",
+        "label": "A Bola（2026年11月）"
+      }
+    ],
+    "features": [
+      "prodigy",
+      "olympic-medal",
+      "career-change"
+    ],
+    "group": "",
+    "era": "2000s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
+  },
+  {
+    "id": "papiss-cisse",
+    "name": "パピス・シセ",
+    "kana": "ぱぴすしせ",
+    "en": "Papiss Cissé",
+    "aliases": [
+      "パピス・デンバ・シセ"
+    ],
+    "genre": "サッカー",
+    "status": "その他",
+    "retired": "引退済み",
+    "now": "プロを退いた後、2026年11月にニューカッスルのファンイベントでOBとして登壇。地元の日曜リーグのベテランチームでもプレーしている",
+    "affiliations": "フライブルク、ニューカッスル、山東魯能、フェネルバフチェほか",
+    "achievements": "ニューカッスルで4年間に43得点",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.chroniclelive.co.uk/sport/football/football-news/papiss-cisse-you-leave-newcastle-34979382",
+        "label": "Chronicle Live（2026年11月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "group": "",
+    "era": "2010s",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05"
   }
 ]
