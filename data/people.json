@@ -22159,5 +22159,426 @@
     ],
     "features": [],
     "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "masuko-naomi",
+    "name": "益子直美",
+    "kana": "ますこなおみ",
+    "en": "Naomi Masuko",
+    "genre": "バレーボール",
+    "status": "スポーツ団体役員",
+    "retired": "引退済み",
+    "now": "日本スポーツ協会副会長・日本スポーツ少年団本部長。一般社団法人「監督が怒ってはいけない大会」の代表理事として、10年以上「怒らない指導」の普及に取り組んでいる",
+    "achievements": "元バレーボール女子日本代表のエース",
+    "confirmed": "2026年7月",
+    "sources": [
+      {
+        "url": "https://the-ans.jp/coaching/new-era-coaching/704445/",
+        "label": "THE ANSWER（2026年7月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "showa"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "ogiwara-tsugiharu",
+    "name": "荻原次晴",
+    "kana": "おぎわらつぎはる",
+    "en": "Tsugiharu Ogiwara",
+    "genre": "その他のスポーツ",
+    "status": "スポーツキャスター",
+    "retired": "引退済み",
+    "now": "スポーツキャスターとして活動するほか、スポーツの普及・振興にも取り組む。2026年12月6日には味の素スタジアムのランニング・ウォーキングイベントにゲスト出演した",
+    "achievements": "元ノルディック複合日本代表。1995年世界選手権で団体金メダル、1998年長野冬季五輪に出場",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://shibukei.com/release/680708/",
+        "label": "シブヤ経済新聞（味の素プレスリリース、2026年11月）"
+      }
+    ],
+    "features": [],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "tanimoto-ayumi",
+    "name": "谷本歩実",
+    "kana": "たにもとあゆみ",
+    "en": "Ayumi Tanimoto",
+    "genre": "柔道",
+    "status": "スポーツ団体役員",
+    "retired": "引退済み",
+    "now": "日本パラリンピック委員会（JPC）の強化本部長。2026年10月の愛知・名古屋アジアパラ大会では日本選手団副団長を務めた（オリンピアンがパラの国際総合大会で副団長を担うのは初）",
+    "achievements": "柔道女子で五輪2連覇",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://www.nikkei.com/article/DGXZQOKC22BRY0S6A420C2000000/",
+        "label": "日本経済新聞（共同、2026年4月）"
+      }
+    ],
+    "features": [
+      "olympic-medal"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "おニャン子クラブ",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "おニャン子クラブ",
+    "id": "nitta-eri",
+    "name": "新田恵利",
+    "kana": "にったえり",
+    "en": "Eri Nitta",
+    "genre": "アイドル",
+    "status": "タレント",
+    "retired": "現役",
+    "now": "タレントとして活動。2026年12月5日に東京・羽田で開かれた80〜90年代アイドルのライブイベント「青春プレイバック！アイドル黄金世代」への出演が発表された",
+    "achievements": "おニャン子クラブの会員番号4番",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/gossip/2026/11/07/0021010504.shtml",
+        "label": "デイリースポーツ（2026年11月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "showa"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "chiba-reiko",
+    "name": "千葉麗子",
+    "kana": "ちばれいこ",
+    "en": "Reiko Chiba",
+    "genre": "アイドル",
+    "status": "芸能活動引退",
+    "retired": 1995,
+    "now": "1995年に芸能活動を引退",
+    "achievements": "電脳アイドルとして人気を集め、「恐竜戦隊ジュウレンジャー」やドラマ「南くんの恋人」に出演",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://nishispo.nishinippon.co.jp/article/1044975",
+        "label": "西スポWEB OTTO!（2026年10月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "ふーみん"
+    ],
+    "affiliations": "—",
+    "id": "hosokawa-fumie",
+    "name": "細川ふみえ",
+    "kana": "ほそかわふみえ",
+    "en": "Fumie Hosokawa",
+    "genre": "グラビアアイドル",
+    "status": "女優・タレント",
+    "retired": "現役",
+    "now": "2000年にイエローキャブから独立し、個人事務所で女優・タレントとして活動。2026年12月にはイエローキャブ元社長・野田義治さんの死去を受け、オリコンニュースに追悼コメントを寄せた",
+    "achievements": "“ふーみん”の愛称で1990年代に一世を風靡",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://www.sankei.com/article/20261204-NMIKZDVIHNPCVCWAYO7LA2K7VM/?outputType=theme_oriconnews",
+        "label": "産経ニュース（オリコン配信、2026年12月）"
+      }
+    ],
+    "features": [],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "okabe-takanobu",
+    "name": "岡部孝信",
+    "kana": "おかべたかのぶ",
+    "en": "Takanobu Okabe",
+    "genre": "その他のスポーツ",
+    "status": "スキー指導者・評論家",
+    "retired": "引退済み",
+    "now": "雪印メグミルク・スキー部総監督。スポーツ報知の評論家として、2026年ミラノ・コルティナ五輪のジャンプ競技を解説した",
+    "achievements": "1998年長野五輪スキージャンプ男子団体金メダリスト",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://hochi.news/articles/20260217-OHT1T51183.html",
+        "label": "スポーツ報知（2026年2月）"
+      }
+    ],
+    "features": [
+      "olympic-medal"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "sasaki-akira",
+    "name": "佐々木明",
+    "kana": "ささきあきら",
+    "en": "Akira Sasaki",
+    "genre": "その他のスポーツ",
+    "status": "プロスキーヤー",
+    "retired": 2025,
+    "now": "2025年12月に44歳で現役引退を表明。2026年12月19日には新潟・ロッテアライリゾートのシーズン開幕イベントで原田雅彦氏とトークショーに登壇予定",
+    "achievements": "アルペンスキー日本代表として冬季五輪に4大会連続出場。W杯男子回転で3度表彰台",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.joc.or.jp/news/20251208037711.html",
+        "label": "JOC（共同、2025年12月）"
+      },
+      {
+        "url": "https://mantan-web.jp/prtimes/article/20261127prt00m200000416a.html",
+        "label": "MANTANWEB（PR TIMES、2026年11月）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "jonouchi-sanae",
+    "name": "城之内早苗",
+    "kana": "じょうのうちさなえ",
+    "en": "Sanae Jonouchi",
+    "genre": "歌手・ミュージシャン",
+    "status": "歌手",
+    "retired": "現役",
+    "now": "演歌歌手として活動。2026年11月に2曲を同時配信し、各地の祭りやイベントにも出演している",
+    "achievements": "1986年に「あじさい橋」でソロデビュー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://sanae-jyounouchi.online/",
+        "label": "城之内早苗 オフィシャルサイト（2026年11月時点）"
+      }
+    ],
+    "features": [],
+    "era": "showa"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "izumi-hiroshi",
+    "name": "泉浩",
+    "kana": "いずみひろし",
+    "en": "Hiroshi Izumi",
+    "genre": "柔道",
+    "status": "柔道指導者",
+    "retired": "引退済み",
+    "now": "柔道エジプト代表のヘッドコーチとして指導にあたっている",
+    "achievements": "2004年アテネ五輪柔道男子90キロ級銀メダリスト",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/prime/article/17001104",
+        "label": "デイリースポーツ・プライム（2026年10月）"
+      }
+    ],
+    "features": [
+      "olympic-medal",
+      "overseas"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "CoCo",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "まきぼー"
+    ],
+    "affiliations": "CoCo",
+    "id": "miyamae-maki",
+    "name": "宮前真樹",
+    "kana": "みやまえまき",
+    "en": "Maki Miyamae",
+    "genre": "アイドル",
+    "status": "アイドルプロデューサー",
+    "retired": "引退済み",
+    "now": "30歳で芸能界を引退。現在は2026年デビューの8人組アイドルグループ「＆chocolamie（ショコラミ）」をプロデュースしている。2026年11月には『週刊プレイボーイ』で27年ぶりにグラビアに登場した",
+    "achievements": "1989年にアイドルグループ「CoCo」のメンバーとしてデビュー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://news.yahoo.co.jp/articles/20a94038489b945bd8bee8adbcfb7b47f23ede2c",
+        "label": "ピンズバNEWS（Yahoo!ニュース、2026年11月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "toyama-kyoko",
+    "name": "遠山景織子",
+    "kana": "とおやまきょうこ",
+    "en": "Kyoko Toyama",
+    "genre": "俳優・女優",
+    "status": "女優",
+    "retired": "現役",
+    "now": "女優として舞台や映画を中心に活動。2026年9月に劇団CATMINT公演「Our Stories」に出演し、10月公開の映画「キオク」に特別出演した",
+    "achievements": "映画「高校教師」、ドラマ「若者のすべて」「南くんの恋人〜my little lover」などに出演",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://thetv.jp/person/0000005605/",
+        "label": "WEBザテレビジョン プロフィール"
+      },
+      {
+        "url": "https://ameblo.jp/toyamakyoko/entry-12972329015.html",
+        "label": "遠山景織子オフィシャルブログ（2026年）"
+      }
+    ],
+    "features": [],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "yamamoto-takahiro",
+    "name": "山本隆弘",
+    "kana": "やまもとたかひろ",
+    "en": "Takahiro Yamamoto",
+    "genre": "バレーボール",
+    "status": "バレーボール解説者",
+    "retired": "引退済み",
+    "now": "バレーボール解説者として活動。2026年6月のネーションズリーグ男子・日本対アメリカ戦の後、TBSのアフタートークで試合を解説した",
+    "achievements": "",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://newsdig.tbs.co.jp/articles/-/2762300",
+        "label": "TBS NEWS DIG（2026年6月）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "ribbon",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "ribbon",
+    "id": "matsuno-arimi",
+    "name": "松野有里巳",
+    "kana": "まつのありみ",
+    "en": "Arimi Matsuno",
+    "genre": "アイドル",
+    "status": "元アイドル",
+    "retired": 1994,
+    "now": "1994年に芸能界を引退。2026年5月31日、ribbonの佐藤愛子とともにイベント「昭和アイドルアーカイブス ribbon SPECIAL!」にゲスト出演した",
+    "achievements": "1989年に永作博美・佐藤愛子とribbonを結成し「リトル☆デイト」でデビュー。同曲はアニメ「らんま1/2 熱闘編」の主題歌でオリコン初登場10位",
+    "confirmed": "2026年5月",
+    "sources": [
+      {
+        "url": "https://encount.press/archives/1003599/",
+        "label": "ENCOUNT（2026年5月）"
+      }
+    ],
+    "features": [
+      "tv-nostalgia"
+    ],
+    "era": "1990s"
   }
 ]
