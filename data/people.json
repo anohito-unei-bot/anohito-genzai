@@ -11389,5 +11389,256 @@
         "label": "ゲキサカ（引退表明）"
       }
     ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2020s",
+    "id": "takagi-miho",
+    "name": "高木美帆",
+    "kana": "たかぎみほ",
+    "en": "Miho Takagi",
+    "genre": "その他のスポーツ",
+    "status": "引退",
+    "now": "2026年4月に現役引退会見を開いた。スピードスケートについて「人生の一部になっている」と語り、区切りをつけた",
+    "achievements": "五輪メダル通算10個（女子最多）、W杯38勝、1500m世界記録保持者",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/general/2026/04/07/0020213583.shtml",
+        "label": "デイリースポーツ（2026年4月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "りくりゅう"
+    ],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2020s",
+    "id": "miura-riku",
+    "name": "三浦璃来",
+    "kana": "みうらりく",
+    "en": "Riku Miura",
+    "genre": "フィギュアスケート",
+    "status": "プロスケーター",
+    "now": "2026年4月に木原龍一とのペアで現役引退を発表。競技人口の拡大や後進の育成を新たな目標に掲げている",
+    "achievements": "2026年ミラノ・コルティナ五輪ペア金メダル（日本初）、世界選手権2回優勝",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/general/2026/04/18/0020255430.shtml",
+        "label": "デイリースポーツ（2026年4月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2020s",
+    "id": "kihara-ryuichi",
+    "name": "木原龍一",
+    "kana": "きはらりゅういち",
+    "en": "Ryuichi Kihara",
+    "genre": "フィギュアスケート",
+    "status": "プロスケーター",
+    "now": "2026年4月に三浦璃来とのペアで現役引退を発表。競技人口の拡大や後進の育成を新たな目標に掲げている",
+    "achievements": "2026年ミラノ・コルティナ五輪ペア金メダル（日本初）、世界選手権2回優勝",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/general/2026/04/18/0020255430.shtml",
+        "label": "デイリースポーツ（2026年4月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2010s",
+    "id": "watabe-akito",
+    "name": "渡部暁斗",
+    "kana": "わたべあきと",
+    "en": "Akito Watabe",
+    "genre": "その他のスポーツ",
+    "status": "引退",
+    "now": "ミラノ・コルティナ五輪を花道に、2025-26シーズンで27年間の競技生活に幕を下ろした",
+    "achievements": "ノルディック複合の第一人者、ソチ・平昌五輪で銀、北京五輪で銅メダル",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/articles/-/869504",
+        "label": "Number Web（2026年）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired"
+    ],
+    "era": "2020s",
+    "id": "yoshimura-sayaka",
+    "name": "吉村紗也香",
+    "kana": "よしむらさやか",
+    "en": "Sayaka Yoshimura",
+    "genre": "その他のスポーツ",
+    "status": "引退",
+    "now": "2026年6月、2025-26シーズン限りでの現役引退を発表した",
+    "achievements": "フォルティウスのスキップとして2026年ミラノ・コルティナ五輪に出場",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/general/2026/06/24/0020512541.shtml",
+        "label": "デイリースポーツ（2026年6月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2020s",
+    "id": "sakamoto-kaori",
+    "name": "坂本花織",
+    "kana": "さかもとかおり",
+    "en": "Kaori Sakamoto",
+    "genre": "フィギュアスケート",
+    "status": "引退",
+    "now": "2026年ミラノ・コルティナ五輪を最後に現役を引退すると表明していた",
+    "achievements": "世界選手権3連覇、2022年北京五輪銅メダル",
+    "confirmed": "2025年6月（引退表明）",
+    "sources": [
+      {
+        "url": "https://africa.espn.com/olympics/figureskating/story/_/id/45549618/3-world-champion-kaori-sakamoto-retire-2026-games",
+        "label": "ESPN（2025年6月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2020s",
+    "id": "higuchi-wakaba",
+    "name": "樋口新葉",
+    "kana": "ひぐちわかば",
+    "en": "Wakaba Higuchi",
+    "genre": "フィギュアスケート",
+    "status": "プロスケーター",
+    "now": "2026年3月に22年間の競技生活からの引退を発表し、プロスケーターとして活動を続けている",
+    "achievements": "2022年北京五輪団体銀メダル",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://fs-gossips.com/15804/",
+        "label": "FS Gossips（2026年3月・報知新聞の翻訳）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "藤井凛華"
+    ],
+    "affiliations": "—",
+    "retired": 2026,
+    "features": [
+      "child-actor",
+      "retired"
+    ],
+    "era": "2020s",
+    "id": "fujii-rinka",
+    "name": "藤井凜華",
+    "kana": "ふじいりんか",
+    "en": "Rinka Fujii",
+    "genre": "元子役",
+    "status": "芸能界引退",
+    "now": "2026年8月に芸能界引退を発表し、9月26日のポッドキャストのイベントを最後に活動を終えた",
+    "achievements": "子役時代から約13年、女優・タレントとして活動",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://fanplus.co.kr/ja-JP/community/misc/133656632",
+        "label": "fanplus（2026年8月）"
+      }
+    ]
   }
 ]
