@@ -16680,5 +16680,437 @@
       "world-cup"
     ],
     "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "overseas"
+    ],
+    "era": "2010s",
+    "id": "nico-rosberg",
+    "name": "ニコ・ロズベルグ",
+    "kana": "にころずべるぐ",
+    "en": "Nico Rosberg",
+    "genre": "モータースポーツ",
+    "status": "解説者",
+    "now": "英Skyの解説を続け、2026年からは米Apple TVのF1番組でも共同司会を務めている",
+    "achievements": "2016年F1ワールドチャンピオン",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.si.com/racing/formula-1/nico-rosberg-broadcasting-after-f1-retirement",
+        "label": "Sports Illustrated（2026年）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "overseas"
+    ],
+    "era": "2000s",
+    "id": "jenson-button",
+    "name": "ジェンソン・バトン",
+    "kana": "じぇんそんばとん",
+    "en": "Jenson Button",
+    "genre": "モータースポーツ",
+    "status": "解説者",
+    "now": "英SkyのF1中継で解説者を務めている",
+    "achievements": "2009年F1ワールドチャンピオン",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.si.com/racing/formula-1/nico-rosberg-broadcasting-after-f1-retirement",
+        "label": "Sports Illustrated（2026年）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "overseas"
+    ],
+    "era": "1990s",
+    "id": "martin-brundle",
+    "name": "マーティン・ブランドル",
+    "kana": "まーてぃんぶらんどる",
+    "en": "Martin Brundle",
+    "genre": "モータースポーツ",
+    "status": "解説者",
+    "now": "英SkyのF1中継で解説者を務めている",
+    "achievements": "1980〜90年代のF1ドライバー、1990年ル・マン24時間優勝",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.si.com/racing/formula-1/nico-rosberg-broadcasting-after-f1-retirement",
+        "label": "Sports Illustrated（2026年）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "overseas",
+      "career-change"
+    ],
+    "era": "showa",
+    "id": "paolo-barilla",
+    "name": "パオロ・バリッラ",
+    "kana": "ぱおろばりっら",
+    "en": "Paolo Barilla",
+    "genre": "モータースポーツ",
+    "status": "実業家",
+    "now": "F1を離れて家業のパスタメーカー・バリラの経営に携わり、同社は2025年にF1の公式パスタパートナーになった",
+    "achievements": "1985年ル・マン24時間優勝、1989〜90年にF1に参戦",
+    "confirmed": "2025年",
+    "sources": [
+      {
+        "url": "https://formula1.com/en/latest/article/planes-pasta-and-paralympic-gold-10-unexpected-careers-f1-drivers-pursued-away-from-the-track.4PNphB91H0zG4aRsfHKC5r",
+        "label": "Formula1.com"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "id": "tateoka-soichiro",
+    "name": "立岡宗一郎",
+    "kana": "たておかそういちろう",
+    "en": "Soichiro Tateoka",
+    "genre": "野球",
+    "status": "コーチ",
+    "now": "現役を引退し、巨人の三軍コーチに就任した",
+    "achievements": "ソフトバンク・巨人で外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/articles/photo/321940",
+        "label": "東スポ（三軍コーチ就任）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "id": "ito-kenji",
+    "name": "伊藤健士",
+    "kana": "いとうけんじ",
+    "en": "Kenji Ito",
+    "genre": "バレーボール",
+    "status": "コーチ",
+    "now": "大阪ブルテオンのコーチを務めながら、男子日本代表のコーチとしてロラン・ティリ監督を支えている",
+    "achievements": "東レアローズでプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/articles/photo/867994",
+        "label": "Number Web（2026年）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "japan-national",
+      "career-change"
+    ],
+    "era": "2010s",
+    "id": "miyashita-haruka",
+    "name": "宮下遥",
+    "kana": "みやしたはるか",
+    "en": "Haruka Miyashita",
+    "genre": "バレーボール",
+    "status": "クラブ運営",
+    "now": "SVリーグ グロースのヴィアティン四日市で、バレーボール事業部のバイスディレクターとしてクラブ運営に携わっている",
+    "achievements": "元女子日本代表セッター、2016年リオ五輪出場",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/articles/-/872642",
+        "label": "Number Web（2026年）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [
+      "ミシェル・ウィー"
+    ],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "overseas",
+      "prodigy"
+    ],
+    "era": "2000s",
+    "id": "michelle-wie-west",
+    "name": "ミシェル・ウィー・ウェスト",
+    "kana": "みしぇるうぃーうぇすと",
+    "en": "Michelle Wie West",
+    "genre": "ゴルフ",
+    "status": "競技復帰",
+    "now": "2022年に競技を離れたが、2026年2月にLPGAと連携した女子の新リーグ「WTGL」への参戦を発表した",
+    "achievements": "2014年全米女子オープン優勝、10代で「天才少女」と呼ばれた",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://www.golfdigest.com/story/michelle-wie-west-come-out-of-retirement-will-join-wtgl-compete-again",
+        "label": "Golf Digest（2026年2月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "showa",
+    "id": "higuchi-hisako",
+    "name": "樋口久子",
+    "kana": "ひぐちひさこ",
+    "en": "Hisako Higuchi",
+    "genre": "ゴルフ",
+    "status": "引退",
+    "now": "80歳を迎え規定によりJLPGAの役職を退任し、2026年3月に退任セレモニーが開かれた",
+    "achievements": "1977年全米女子プロ選手権優勝（アジア人初のメジャー制覇）、国内最多72勝、日本人初の世界ゴルフ殿堂入り",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.golfdigest-minna.jp/_ct/17830383",
+        "label": "みんなのゴルフダイジェスト（2026年3月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s",
+    "id": "pour-lui",
+    "name": "プー・ルイ",
+    "kana": "ぷーるい",
+    "en": "Pour Lui",
+    "genre": "アイドル",
+    "status": "会社経営",
+    "now": "株式会社プープーランドの社長として会社を経営している",
+    "achievements": "アイドルグループBiSのリーダーとして活動",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://times.abema.tv/articles/-/10225814",
+        "label": "ABEMA TIMES（2026年2月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "id": "kyoguchi-hiroto",
+    "name": "京口紘人",
+    "kana": "きょうぐちひろと",
+    "en": "Hiroto Kyoguchi",
+    "genre": "ボクサー",
+    "status": "タレント・解説者",
+    "now": "2025年に現役を引退し、タレント業や解説者として活動していく意向を明かした",
+    "achievements": "IBFミニマム級、WBAライトフライ級の世界2階級制覇",
+    "confirmed": "2025年7月",
+    "sources": [
+      {
+        "url": "https://www.tokyo-sports.co.jp/articles/-/350784",
+        "label": "東スポ（2025年7月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "id": "kimura-sho",
+    "name": "木村翔",
+    "kana": "きむらしょう",
+    "en": "Sho Kimura",
+    "genre": "ボクサー",
+    "status": "ジム経営",
+    "now": "2025年4月に引退興行を行い、故郷の熊谷でボクシングジムを開いた",
+    "achievements": "中国でゾウ・シミンを破りWBO世界フライ級王座を獲得",
+    "confirmed": "2025年",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/articles/photo/865730",
+        "label": "Number Web"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "japan-national"
+    ],
+    "era": "2010s",
+    "id": "nakamura-shogo",
+    "name": "中村匠吾",
+    "kana": "なかむらしょうご",
+    "en": "Shogo Nakamura",
+    "genre": "陸上",
+    "status": "監督",
+    "now": "2026年春に現役を引退し、明治学院大学陸上競技部（長距離ブロック）の監督に就任した",
+    "achievements": "2021年東京五輪マラソン代表、駒澤大学で箱根駅伝1区を走った",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/premier/movies/19592",
+        "label": "Number Web（2026年4月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "id": "hosoda-ai",
+    "name": "細田あい",
+    "kana": "ほそだあい",
+    "en": "Ai Hosoda",
+    "genre": "陸上",
+    "status": "引退",
+    "now": "2026年3月の東京マラソンをラストレースに現役を引退した",
+    "achievements": "MGC3位、ベルリンマラソンで当時日本歴代7位の記録",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://number.bunshun.jp/premier/movies/19680",
+        "label": "Number Web（2026年6月）"
+      }
+    ]
   }
 ]
