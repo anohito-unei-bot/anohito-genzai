@@ -18911,5 +18911,335 @@
       "olympic-medal"
     ],
     "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "id": "wada-ryuji",
+    "name": "和田竜二",
+    "kana": "わだりゅうじ",
+    "en": "Ryuji Wada",
+    "genre": "その他のスポーツ",
+    "status": "調教師",
+    "now": "騎手を引退し、2026年3月1日付で調教師になった",
+    "achievements": "騎手としてJRA通算1,534勝、GⅠ8勝を含む重賞50勝",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://www.jra.go.jp/news/202604/040401.html",
+        "label": "JRA（2026年4月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "id": "fujioka-yusuke",
+    "name": "藤岡佑介",
+    "kana": "ふじおかゆうすけ",
+    "en": "Yusuke Fujioka",
+    "genre": "その他のスポーツ",
+    "status": "調教師",
+    "now": "騎手を引退し、2026年3月1日付で調教師免許を取得した",
+    "achievements": "JRAの騎手として活躍",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://www.jra.go.jp/news/202602/021002.html",
+        "label": "JRA（2026年2月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "id": "shibata-yoshitomi",
+    "name": "柴田善臣",
+    "kana": "しばたよしとみ",
+    "en": "Yoshitomi Shibata",
+    "genre": "その他のスポーツ",
+    "status": "引退",
+    "now": "42年間の騎手生活を終えて引退し、2027年3月からJRAアドバイザーとして後進の指導にあたる予定",
+    "achievements": "JRAのベテラン騎手として長く活躍",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/umaya/news/2026/11/02/0020992208.shtml",
+        "label": "デイリースポーツ（2026年11月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "showa",
+    "id": "kunieda-sakae",
+    "name": "国枝栄",
+    "kana": "くにえださかえ",
+    "en": "Sakae Kunieda",
+    "genre": "その他のスポーツ",
+    "status": "引退",
+    "now": "2026年3月3日をもって調教師を引退した",
+    "achievements": "アーモンドアイ、アパパネの2頭の牝馬三冠馬を管理。JRA通算1,123勝",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.jra.go.jp/special/2026_intaitrainer/",
+        "label": "JRA（2026年引退調教師紹介）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "id": "suguro-hisanori",
+    "name": "勝呂壽統",
+    "kana": "すぐろひさのり",
+    "en": "Hisanori Suguro",
+    "genre": "野球",
+    "status": "監督",
+    "now": "2027年からBCリーグに参入する東京レジスターズの初代監督に就任した",
+    "achievements": "元プロ野球選手（内野手）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711650/",
+        "label": "BASEBALL KING"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "showa",
+    "id": "nishimura-norifumi",
+    "name": "西村徳文",
+    "kana": "にしむらのりふみ",
+    "en": "Norifumi Nishimura",
+    "genre": "野球",
+    "status": "GM",
+    "now": "九州アジアリーグの独立球団・宮崎サンシャインズのGMに就任した",
+    "achievements": "ロッテ一筋で現役・指導者生活31年。ロッテ監督として2010年に3位から日本一",
+    "confirmed": "2025年12月",
+    "sources": [
+      {
+        "url": "https://www.tv-tokyo.co.jp/sports/articles/2025/12/041013.html",
+        "label": "テレ東スポーツ（2025年12月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "id": "okazaki-taichi",
+    "name": "岡崎太一",
+    "kana": "おかざきたいち",
+    "en": "Taichi Okazaki",
+    "genre": "野球",
+    "status": "コーチ",
+    "now": "独立リーグ・石川ミリオンスターズの監督を経て、阪神のファームバッテリーコーチに就任した",
+    "achievements": "阪神で捕手としてプレー",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://www.baseballchannel.jp/npb/298924/",
+        "label": "ベースボールチャンネル（2026年10月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "グループ卒業",
+    "features": [
+      "nogizaka46"
+    ],
+    "era": "2020s",
+    "id": "umezawa-minami",
+    "name": "梅澤美波",
+    "kana": "うめざわみなみ",
+    "en": "Minami Umezawa",
+    "genre": "アイドル",
+    "status": "グループ卒業",
+    "now": "2026年5月21日の東京ドーム公演を卒業コンサートとして、乃木坂46を卒業した",
+    "achievements": "乃木坂46の3期生、キャプテンを務めた",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://realsound.jp/2026/03/post-2331591_2.html",
+        "label": "Real Sound（2026年3月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "グループ卒業",
+    "features": [
+      "nogizaka46"
+    ],
+    "era": "2020s",
+    "id": "yoda-yuki",
+    "name": "与田祐希",
+    "kana": "よだゆうき",
+    "en": "Yuki Yoda",
+    "genre": "アイドル",
+    "status": "タレント",
+    "now": "2025年2月の卒業コンサートで乃木坂46を卒業し、1年後の2026年2月にInstagramで近況を報告した",
+    "achievements": "乃木坂46の3期生",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://www.thefirsttimes.jp/?p=769574",
+        "label": "THE FIRST TIMES（2026年2月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "グループ卒業",
+    "features": [
+      "nogizaka46"
+    ],
+    "era": "2020s",
+    "id": "sato-rika",
+    "name": "佐藤璃果",
+    "kana": "さとうりか",
+    "en": "Rika Sato",
+    "genre": "アイドル",
+    "status": "グループ卒業",
+    "now": "2026年2月に、加入から6年の節目で乃木坂46からの卒業を発表した",
+    "achievements": "乃木坂46の4期生",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://www.crank-in.net/person/188475/articlelist/5",
+        "label": "クランクイン!（2026年2月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "グループ卒業",
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s",
+    "id": "saito-fuyuka",
+    "name": "齋藤冬優花",
+    "kana": "さいとうふゆか",
+    "en": "Fuyuka Saito",
+    "genre": "アイドル",
+    "status": "ダンサー",
+    "now": "2024年12月に櫻坂46を卒業し、振付師TAKAHIROが主宰するダンスクリエイティブカンパニー「INFINITY」に所属した",
+    "achievements": "欅坂46・櫻坂46の1期生",
+    "confirmed": "2025年3月",
+    "sources": [
+      {
+        "url": "https://www.excite.co.jp/news/article/Crankin_164033/",
+        "label": "クランクイン!（2025年3月）"
+      }
+    ]
   }
 ]
