@@ -18266,5 +18266,283 @@
       "career-change"
     ],
     "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "career-change",
+      "japan-national"
+    ],
+    "era": "2000s",
+    "id": "hanyu-naotake",
+    "name": "羽生直剛",
+    "kana": "はにゅうなおたけ",
+    "en": "Naotake Hanyu",
+    "genre": "サッカー",
+    "status": "実業家",
+    "now": "2020年に株式会社Ambition22を設立し、オシム元監督の哲学を生かした組織変革・研修プログラムを展開している",
+    "achievements": "ジェフ千葉などでプロ16年、公式戦500試合以上に出場。元日本代表",
+    "confirmed": "2026年4月",
+    "sources": [
+      {
+        "url": "https://sogyotecho.jp/ambition22-hanyu-interview/",
+        "label": "創業手帳（2026年4月取材）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "career-change"
+    ],
+    "era": "2010s",
+    "id": "ishigami-naoya",
+    "name": "石神直哉",
+    "kana": "いしがみなおや",
+    "en": "Naoya Ishigami",
+    "genre": "サッカー",
+    "status": "実業",
+    "now": "2020年末に現役を引退し、高齢者向けのリハビリ特化型デイサービス事業に携わっている",
+    "achievements": "元Jリーガー（DF）",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://dime.jp/genre/2015681/",
+        "label": "DIME"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "japan-national"
+    ],
+    "era": "1990s",
+    "id": "yamada-takahiro",
+    "name": "山田隆裕",
+    "kana": "やまだたかひろ",
+    "en": "Takahiro Yamada",
+    "genre": "サッカー",
+    "status": "指導者",
+    "now": "大学サッカー部や小学生アカデミーで指導し、2025年11月に岐阜のFCボンボネーラのヘッドコーチに就任した",
+    "achievements": "「元祖イケメンJリーガー」と呼ばれた元日本代表",
+    "confirmed": "2025年12月",
+    "sources": [
+      {
+        "url": "https://sportiva.shueisha.co.jp/clm/football/jleague_other/2025/12/21/post_172/",
+        "label": "web Sportiva（2025年12月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "id": "yoshimoto-takeshi",
+    "name": "吉本岳史",
+    "kana": "よしもとたけし",
+    "en": "Takeshi Yoshimoto",
+    "genre": "サッカー",
+    "status": "監督",
+    "now": "2026-27シーズンからJ2徳島ヴォルティスの監督を務めている",
+    "achievements": "名古屋・横浜FC・水戸などでプレー。高知をJ3初昇格に導いた",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/soccer/2026/06/08/0020451376.shtml",
+        "label": "デイリースポーツ（2026年6月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "akb48",
+      "career-change"
+    ],
+    "era": "2010s",
+    "id": "shimada-haruka",
+    "name": "島田晴香",
+    "kana": "しまだはるか",
+    "en": "Haruka Shimada",
+    "genre": "アイドル",
+    "status": "会社経営",
+    "now": "2020年に株式会社Dctを設立し、アイドルを卒業した後輩たちのセカンドキャリア支援に取り組んでいる",
+    "achievements": "AKB48で約8年半活動（2017年卒業）",
+    "confirmed": "—",
+    "sources": [
+      {
+        "url": "https://www.excite.co.jp/news/article/Crankin_107646/",
+        "label": "クランクイン!"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "akb48"
+    ],
+    "era": "2020s",
+    "id": "omori-maho",
+    "name": "大盛真歩",
+    "kana": "おおもりまほ",
+    "en": "Maho Omori",
+    "genre": "アイドル",
+    "status": "引退",
+    "now": "2026年10月に芸能界を引退した",
+    "achievements": "AKB48ドラフト3期生として約8年半活動",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://advertimes.com/20261015/article560675",
+        "label": "AdverTimes（2026年10月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "グループ卒業",
+    "features": [
+      "akb48"
+    ],
+    "era": "2020s",
+    "id": "mukaichi-mion",
+    "name": "向井地美音",
+    "kana": "むかいちみおん",
+    "en": "Mion Mukaichi",
+    "genre": "アイドル",
+    "status": "グループ卒業",
+    "now": "2026年4月3日の卒業コンサートをもってAKB48を卒業した",
+    "achievements": "AKB48の3代目総監督",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://weverse.io/akb48/artist/1-169899918?hl=zh-tw",
+        "label": "AKB48公式（Weverse）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "olympic-medal",
+      "japan-national"
+    ],
+    "era": "2010s",
+    "id": "sato-ayano",
+    "name": "佐藤綾乃",
+    "kana": "さとうあやの",
+    "en": "Ayano Sato",
+    "genre": "その他のスポーツ",
+    "status": "引退",
+    "now": "2025-26シーズン限りでスピードスケートの現役を引退した",
+    "achievements": "団体パシュートで平昌五輪金・北京五輪銀・ミラノ五輪銅と3大会連続メダル",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/general/2026/03/15/0020128793.shtml",
+        "label": "デイリースポーツ（2026年3月）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "retired": "引退済み",
+    "features": [
+      "retired",
+      "japan-national"
+    ],
+    "era": "2010s",
+    "id": "ichinohe-seitaro",
+    "name": "一戸誠太郎",
+    "kana": "いちのへせいたろう",
+    "en": "Seitaro Ichinohe",
+    "genre": "その他のスポーツ",
+    "status": "引退",
+    "now": "ミラノ・コルティナ五輪の代表を逃し、2025-26シーズン限りでスピードスケートの現役を引退した",
+    "achievements": "男子長距離の第一人者として平昌・北京の冬季五輪に出場",
+    "confirmed": "2025年12月",
+    "sources": [
+      {
+        "url": "https://www.hokkaido-np.co.jp/article/1257836/",
+        "label": "北海道新聞"
+      }
+    ]
   }
 ]
