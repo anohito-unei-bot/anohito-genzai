@@ -18544,5 +18544,372 @@
         "label": "北海道新聞"
       }
     ]
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "hirao-atsunobu",
+    "name": "平尾充庸",
+    "kana": "ひらおあつのぶ",
+    "en": "Atsunobu Hirao",
+    "genre": "バスケットボール",
+    "status": "クラブスタッフ（プレーヤーズメンター）",
+    "retired": 2026,
+    "now": "2026年9月27日の試合を最後に現役を引退。10月1日付で茨城ロボッツの「プレーヤーズメンター 兼 クラブリレーションリーダー」に就任し、選手とコーチ陣の橋渡しや、ファン・地域との関係づくりを担っている",
+    "achievements": "茨城ロボッツで2020-21シーズンにキャプテンとしてクラブ初のB1昇格を達成。Bリーグ通算496試合に出場（レギュラーシーズン）",
+    "confirmed": "2026年9月（新役職就任発表時点）",
+    "sources": [
+      {
+        "url": "https://www.ibarakirobots.win/news/20260930_03_team/",
+        "label": "茨城ロボッツ公式（2026年9月）"
+      },
+      {
+        "url": "https://www.bleague.jp/media_news/detail/id=624147",
+        "label": "B.LEAGUE公式（2026年9月）"
+      },
+      {
+        "url": "https://www.ibarakirobots.win/news/20260927_01_team/",
+        "label": "茨城ロボッツ公式・引退報告（2026年9月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "kaneto-rie",
+    "name": "金藤理絵",
+    "kana": "かねとうりえ",
+    "en": "Rie Kaneto",
+    "genre": "水泳",
+    "status": "水泳の普及活動",
+    "retired": 2018,
+    "now": "岐阜を拠点に水泳の普及に取り組み、岐阜県水泳連盟の顧問を務める。自身の名を冠した大会「RIE KANETO Memorial Cup」の名誉会長を務め、2026年8月には水泳教室で指導した",
+    "achievements": "2016年リオデジャネイロ五輪 女子200m平泳ぎ金メダル",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://www.zf-web.com/news/2026/08/05/114117.html",
+        "label": "岐阜放送（2026年8月）"
+      },
+      {
+        "url": "https://www.zf-web.com/news/2026/09/02/180000-1.html",
+        "label": "岐阜放送（2026年9月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "kikuchi-shohei",
+    "name": "菊地祥平",
+    "kana": "きくちしょうへい",
+    "en": "Shohei Kikuchi",
+    "genre": "バスケットボール",
+    "status": "コーチ",
+    "retired": 2026,
+    "now": "2025-26シーズン限りで現役を引退し、2026-27シーズンから川崎ブレイブサンダースのディベロップメントサポートコーチとして指導者のキャリアをスタートした",
+    "achievements": "東芝ブレイブサンダース（現・川崎）でキャリアを始め、アルバルク東京では主力として優勝に貢献",
+    "confirmed": "2026年6月（コーチ就任発表時点）",
+    "sources": [
+      {
+        "url": "https://www.bleague.jp/media_news/detail/id=614113",
+        "label": "B.LEAGUE公式（2026年6月）"
+      },
+      {
+        "url": "https://www.alvark-tokyo.jp/news/detail/team/id=23990",
+        "label": "アルバルク東京公式（2026年6月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "chiyosakae",
+    "name": "千代栄",
+    "kana": "ちよさかえ",
+    "en": "Chiyosakae",
+    "genre": "相撲力士",
+    "status": "引退（一般の方）",
+    "retired": 2026,
+    "now": "2026年3月の春場所を最後に、17年間の力士生活を終えて現役を引退した",
+    "achievements": "最高位は西十両8枚目（2023年秋場所）",
+    "confirmed": "2026年3月（引退時点）",
+    "sources": [
+      {
+        "url": "https://www.chunichi.co.jp/article/1225530",
+        "label": "中日スポーツ（2026年3月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "yuma-sumo",
+    "name": "勇磨",
+    "kana": "ゆうま",
+    "en": "Yuma",
+    "genre": "相撲力士",
+    "status": "引退（一般の方）",
+    "retired": 2026,
+    "now": "2026年5月の夏場所限りで現役を引退し、6月に両国国技館で断髪式を行った",
+    "achievements": "2023年名古屋場所で新十両。十両在位3場所",
+    "confirmed": "2026年6月（断髪式時点）",
+    "sources": [
+      {
+        "url": "https://hochi.news/articles/20260606-OHT1T51243.html",
+        "label": "スポーツ報知（2026年6月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "AKB48",
+    "affiliations": "AKB48",
+    "aliases": [],
+    "id": "iriyama-anna",
+    "name": "入山杏奈",
+    "kana": "いりやまあんな",
+    "en": "Anna Iriyama",
+    "genre": "アイドル",
+    "status": "女優・会社代表",
+    "retired": "現役",
+    "now": "メキシコと日本の2拠点で活動しながら、2025年12月に訪問看護事業の会社を設立し、代表として訪問看護ステーションの立ち上げを進めている",
+    "achievements": "14歳からAKB48で活動した",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.sponichi.co.jp/entertainment/news/2026/11/24/kiji/20261124s00041000273000c.html",
+        "label": "スポニチ（2026年11月）"
+      },
+      {
+        "url": "https://note.com/vilada/n/n3b1bd66ce433",
+        "label": "本人が代表の会社のnote（2026年11月）"
+      }
+    ],
+    "features": [
+      "akb48",
+      "career-change",
+      "overseas"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "ota-atsuya",
+    "name": "太田敦也",
+    "kana": "おおたあつや",
+    "en": "Atsuya Ota",
+    "genre": "バスケットボール",
+    "status": "クラブのフロントスタッフ",
+    "retired": 2025,
+    "now": "2025年6月の現役引退後は、三遠ネオフェニックスのフロントスタッフとして活動。2026年10月には豊橋創造大学の大学祭で講演し、セカンドキャリアについて語った",
+    "achievements": "元日本代表。三遠ネオフェニックス一筋18シーズンのセンター",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://higashiaichi.jp/news/detail.php?id=28120",
+        "label": "東愛知新聞（2026年10月）"
+      },
+      {
+        "url": "https://www.bleague.jp/media_news/detail/id=540523",
+        "label": "B.LEAGUE公式（2025年10月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "sakurai-ryota",
+    "name": "桜井良太",
+    "kana": "さくらいりょうた",
+    "en": "Ryota Sakurai",
+    "genre": "バスケットボール",
+    "status": "レバンガ北海道 GM",
+    "retired": 2024,
+    "now": "2024年5月のリーグ最終戦で現役を引退し、同年7月からレバンガ北海道のゼネラルマネージャー（GM）を務めている",
+    "achievements": "個人通算636試合連続出場の記録を持つ。背番号11はレバンガ北海道の永久欠番",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://zaisatsu.jp/news/article-64619/",
+        "label": "財界さっぽろ（2026年6月）"
+      },
+      {
+        "url": "https://number.bunshun.jp/premier/movies/19238",
+        "label": "NumberPREMIER（2025年12月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "nakamura-ryoto",
+    "name": "中村亮土",
+    "kana": "なかむらりょうと",
+    "en": "Ryoto Nakamura",
+    "genre": "その他のスポーツ",
+    "status": "ビジネスに挑戦",
+    "retired": 2026,
+    "now": "2026年6月6日の試合を最後に現役を引退。一度ラグビーを離れてビジネスの世界に挑戦し、将来の目標として「日本ラグビー協会会長」を掲げている",
+    "achievements": "ラグビー元日本代表CTB。東京サントリーサンゴリアスで12年間プレーした",
+    "confirmed": "2026年6月（引退時点）",
+    "sources": [
+      {
+        "url": "https://hochi.news/articles/20260606-OHT1T51418.html",
+        "label": "スポーツ報知（2026年6月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "Juice=Juice",
+    "affiliations": "Juice=Juice",
+    "aliases": [],
+    "id": "kanazawa-tomoko",
+    "name": "金澤朋子",
+    "kana": "かなざわともこ",
+    "en": "Tomoko Kanazawa",
+    "genre": "アイドル",
+    "status": "芸能界引退",
+    "retired": 2022,
+    "now": "2022年5月末で芸能界を引退した",
+    "achievements": "Juice=Juiceの元メンバー",
+    "confirmed": "2022年5月（引退発表時点）",
+    "sources": [
+      {
+        "url": "https://natalie.mu/music/news/477977",
+        "label": "音楽ナタリー（2022年5月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "kano-maiko",
+    "name": "狩野舞子",
+    "kana": "かのうまいこ",
+    "en": "Maiko Kano",
+    "genre": "バレーボール",
+    "status": "タレント・YouTuber",
+    "retired": "引退済み",
+    "now": "競技解説やイベント出演などで活動し、YouTubeチャンネルも運営。2026年12月には千葉テレビの特番で異競技のスポーツバトルに挑戦する。ゴルフにも取り組んでいる",
+    "achievements": "2012年ロンドン五輪 女子バレーボール銅メダル",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://news.infoseek.co.jp/article/mynavi_3243945/",
+        "label": "マイナビニュース（Infoseekニュース・2026年11月）"
+      },
+      {
+        "url": "https://news.yahoo.co.jp/articles/1c5dda8134e6b84c504ac3c5c025b0083d0ef5f3",
+        "label": "ALBA Net（Yahoo!ニュース・2026年12月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2010s"
   }
 ]
