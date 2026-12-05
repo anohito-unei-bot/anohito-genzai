@@ -42,6 +42,13 @@ function adSlot(name, r) {
   return C.showAdPlaceholders ? `<div class="ad ad-ph" aria-hidden="true">広告スペース</div>` : "";
 }
 
+// 運営者自身のアクセスを除外する（?notrack=1 でこのブラウザだけ計測オフ、?notrack=0 で再開）
+function gaSnippet() {
+  if (!C.ga4Id) return "";
+  const id = esc(C.ga4Id);
+  return `<script>(function(){var k='anohito_notrack',id='${id}',p=new URLSearchParams(location.search).get('notrack'),on=false,msg='';try{if(p==='1'){localStorage.setItem(k,'1');msg='このブラウザからのアクセスは計測しません';}else if(p==='0'){localStorage.removeItem(k);msg='計測を再開しました';}on=localStorage.getItem(k)==='1';}catch(e){}if(p==='1'||on)window['ga-disable-${id}']=true;if(msg)document.addEventListener('DOMContentLoaded',function(){var b=document.createElement('div');b.setAttribute('role','status');b.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:10000;background:#1a1a1a;color:#fff;padding:10px 16px;border-radius:8px;font-size:13px;line-height:1.5;box-shadow:0 2px 10px rgba(0,0,0,.25);max-width:min(92vw,36em);text-align:center';b.textContent=msg;document.body.appendChild(b);});})();</script><script async src="https://www.googletagmanager.com/gtag/js?id=${id}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${id}');</script>`;
+}
+
 function layout({ rel, title, desc, body, crumbs = [], jsonld = [], index = true, type = "website", headerSearch = true }) {
   const r = up(rel);
   const url = C.siteUrl.replace(/\/$/, "") + "/" + rel.replace(/index\.html$/, "");
@@ -61,7 +68,7 @@ ${index ? "" : '<meta name="robots" content="noindex,follow">\n'}<link rel="cano
 <meta property="og:image" content="${esc(C.siteUrl.replace(/\/$/, ""))}/assets/icons/icon-512.png">
 <link rel="stylesheet" href="${r}assets/style.css">
 ${C.adsenseClient ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(C.adsenseClient)}" crossorigin="anonymous"></script>` : ""}
-${C.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(C.ga4Id)}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${esc(C.ga4Id)}');</script>` : ""}
+${gaSnippet()}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 </head><body>
 <header class="top"><div class="wrap">
