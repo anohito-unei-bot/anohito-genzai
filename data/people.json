@@ -15355,5 +15355,481 @@
         "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
       }
     ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "takekaze",
+    "name": "豪風",
+    "kana": "たけかぜ",
+    "en": "Takekaze",
+    "aliases": [
+      "押尾川親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方（部屋師匠）",
+    "retired": 2019,
+    "now": "押尾川親方として2022年2月に押尾川部屋を再興し、師匠として力士を指導している",
+    "affiliations": "押尾川部屋",
+    "achievements": "元関脇",
+    "confirmed": "2026年11月（九州場所時点）",
+    "sources": [
+      {
+        "url": "https://sumo-guide.com/seiseki-oshiogawa-beya-2022",
+        "label": "大相撲のはてなに効く！観戦ガイド（押尾川部屋・2026年九州場所）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "tokushoryu",
+    "name": "徳勝龍",
+    "kana": "とくしょうりゅう",
+    "en": "Tokushoryu",
+    "aliases": [
+      "千田川親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2023,
+    "now": "年寄・千田川として、2025年4月から錦戸部屋の部屋付き親方を務め後進を指導している",
+    "affiliations": "錦戸部屋",
+    "achievements": "元前頭2枚目。2020年初場所で幕尻優勝",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://sumo-guide.com/directory-tokushouryuu-200901-kise-nara",
+        "label": "大相撲のはてなに効く！観戦ガイド（力士名鑑）"
+      },
+      {
+        "url": "https://www.sponichi.co.jp/sakusaku/sports/news/2025/02/01/articles/20250201s00005000232000c.html",
+        "label": "スポニチ（2025年2月・引退相撲）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "hakuho",
+    "name": "白鵬",
+    "kana": "はくほう",
+    "en": "Hakuho",
+    "aliases": [
+      "白鵬翔",
+      "宮城野親方"
+    ],
+    "genre": "相撲力士",
+    "status": "協会・団体",
+    "retired": 2021,
+    "now": "2025年6月に日本相撲協会を退職。2026年10月に国際相撲連盟の会長に就任し、相撲の世界普及に取り組んでいる",
+    "affiliations": "国際相撲連盟",
+    "achievements": "第69代横綱。幕内優勝45回、63連勝（双葉山に次ぐ史上2位）",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.yomiuri.co.jp/sports/sumo/20261016-GYT1T00317/",
+        "label": "読売新聞（2026年10月・国際相撲連盟会長就任）"
+      },
+      {
+        "url": "https://www.sanspo.com/article/20261106-5VEZV3MTNJBUZFIQH4YSL6CBAY/",
+        "label": "サンスポ（2026年11月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "kaisei",
+    "name": "魁聖",
+    "kana": "かいせい",
+    "en": "Kaisei",
+    "aliases": [
+      "友綱親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2022,
+    "now": "年寄・友綱を襲名し、2023年から浅香山部屋の部屋付き親方として後進の指導にあたっている",
+    "affiliations": "浅香山部屋",
+    "achievements": "元関脇。ブラジル出身初の幕内・三役力士",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://sumo-guide.com/directory-kaisei-200609-tomoduna-brazil",
+        "label": "大相撲のはてなに効く！観戦ガイド（力士名鑑）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "kyokutenho",
+    "name": "旭天鵬",
+    "kana": "きょくてんほう",
+    "en": "Kyokutenho",
+    "aliases": [
+      "大島親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方（部屋師匠）",
+    "retired": 2015,
+    "now": "大島部屋の師匠（大島親方）として力士を指導。2026年九州場所で弟子の旭海雄が部屋初の新入幕を果たした",
+    "affiliations": "大島部屋",
+    "achievements": "元関脇",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://hochi.news/articles/20261026-OHT1T51108.html",
+        "label": "スポーツ報知（2026年10月）"
+      },
+      {
+        "url": "https://sumo-guide.com/seiseki-ooshima-beya-1922",
+        "label": "大相撲のはてなに効く！観戦ガイド（大島部屋・2026年九州場所）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "asasekiryu",
+    "name": "朝赤龍",
+    "kana": "あさせきりゅう",
+    "en": "Asasekiryu",
+    "aliases": [
+      "高砂親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方（部屋師匠）",
+    "retired": 2017,
+    "now": "第8代高砂親方として名門・高砂部屋を率い、朝乃山らを指導している",
+    "affiliations": "高砂部屋",
+    "achievements": "元関脇",
+    "confirmed": "2026年11月（九州場所時点）",
+    "sources": [
+      {
+        "url": "https://sumo-guide.com/seiseki-takasago-beya-1871",
+        "label": "大相撲のはてなに効く！観戦ガイド（高砂部屋・2026年九州場所）"
+      },
+      {
+        "url": "https://www.nikkansports.com/battle/sumo/news/202611180000539.html",
+        "label": "日刊スポーツ（2026年11月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "wakanosato",
+    "name": "若の里",
+    "kana": "わかのさと",
+    "en": "Wakanosato",
+    "aliases": [
+      "西岩親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方（部屋師匠）",
+    "retired": 2015,
+    "now": "西岩部屋の師匠（西岩親方）として力士を指導し、ABEMAの大相撲中継などで解説も務めている",
+    "affiliations": "西岩部屋",
+    "achievements": "元関脇",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://sumo-guide.com/seiseki-nishiiwa-beya-2018",
+        "label": "大相撲のはてなに効く！観戦ガイド（西岩部屋）"
+      },
+      {
+        "url": "https://www.sanspo.com/article/20261105-Z34DI2EYNZBVZHEMENFYUGBKFQ/",
+        "label": "サンスポ（2026年11月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "kitataiki",
+    "name": "北太樹",
+    "kana": "きたたいき",
+    "en": "Kitataiki",
+    "aliases": [
+      "小野川親方"
+    ],
+    "genre": "相撲力士",
+    "status": "親方",
+    "retired": 2018,
+    "now": "年寄・小野川として山響部屋の部屋付き親方を務め、後進の指導にあたっている",
+    "affiliations": "山響部屋",
+    "achievements": "元前頭2枚目。十両優勝2回",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://sumo-guide.com/directory-kitataiki-199803-yamahibiki-tokyo",
+        "label": "大相撲のはてなに効く！観戦ガイド（力士名鑑）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "araki-erika",
+    "name": "荒木絵里香",
+    "kana": "あらきえりか",
+    "en": "Erika Araki",
+    "aliases": [],
+    "genre": "バレーボール",
+    "status": "協会・団体",
+    "retired": 2021,
+    "now": "日本バレーボール協会理事（2025年6月就任）やSVリーグ理事を務め、女子日本代表の戦いを解説するなど競技に携わっている",
+    "affiliations": "日本バレーボール協会",
+    "achievements": "五輪4大会出場、2012年ロンドン五輪銅メダル",
+    "confirmed": "2026年9月",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E6%9C%A8%E7%B5%B5%E9%87%8C%E9%A6%99",
+        "label": "Wikipedia"
+      },
+      {
+        "url": "https://sportiva.shueisha.co.jp/clm/otherballgame/volleyball/2026/09/18/post_96/",
+        "label": "web Sportiva（2026年9月・インタビュー）"
+      }
+    ],
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "abe-yuki",
+    "name": "阿部勇樹",
+    "kana": "あべゆうき",
+    "en": "Yuki Abe",
+    "aliases": [],
+    "genre": "サッカー",
+    "status": "指導者",
+    "retired": 2021,
+    "now": "2025年から浦和レッズユースの監督を務めている",
+    "affiliations": "浦和レッドダイヤモンズユース",
+    "achievements": "ジェフ千葉・浦和レッズなどで活躍した元日本代表",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://www.urawa-reds.co.jp/reds_ikusei/youth_staff/",
+        "label": "浦和レッズ育成公式（2026年ユーススタッフ）"
+      },
+      {
+        "url": "https://number.bunshun.jp/articles/-/870009",
+        "label": "Number Web（2026年5月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "japan-national"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "kawaguchi-yoshikatsu",
+    "name": "川口能活",
+    "kana": "かわぐちよしかつ",
+    "en": "Yoshikatsu Kawaguchi",
+    "aliases": [],
+    "genre": "サッカー",
+    "status": "指導者",
+    "retired": 2018,
+    "now": "ジュビロ磐田でGKコーチを務めている",
+    "affiliations": "ジュビロ磐田",
+    "achievements": "元日本代表GK",
+    "confirmed": "2026年3月",
+    "sources": [
+      {
+        "url": "https://www.football-zone.net/archives/633411",
+        "label": "フットボールゾーン（2026年3月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "japan-national"
+    ],
+    "era": "1990s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "kishikawa-seiya",
+    "name": "岸川聖也",
+    "kana": "きしかわせいや",
+    "en": "Seiya Kishikawa",
+    "aliases": [],
+    "genre": "卓球",
+    "status": "日本代表監督",
+    "retired": "引退済み",
+    "now": "2025年4月から卓球男子日本代表（ナショナルチーム）監督。2026年の世界卓球ロンドン大会（団体戦）でチームを10年ぶりの決勝に導き銀メダルを獲得した",
+    "affiliations": "日本卓球協会",
+    "achievements": "2008年北京・2012年ロンドン五輪日本代表。世界卓球で銅メダル7個",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://plus.world-tt.com/news/%E9%8A%80%E3%83%A1%E3%83%80%E3%83%AB%E6%8C%87%E6%8F%AE%E5%AE%98%E3%81%AB%E8%81%9E%E3%81%8F-%E5%B2%B8%E5%B7%9D%E8%81%96%E4%B9%9F%EF%BC%88%E7%94%B7%E5%AD%90%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB",
+        "label": "卓球王国PLUS（2026年8月号インタビュー）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "mura-takahito",
+    "name": "無良崇人",
+    "kana": "むらたかひと",
+    "en": "Takahito Mura",
+    "aliases": [],
+    "genre": "フィギュアスケート",
+    "status": "プロスケーター",
+    "retired": 2018,
+    "now": "プロスケーターとしてアイスショーに出演するほか、佐藤駿選手のコーチや解説も務めている",
+    "affiliations": "ORANGE CHEERS",
+    "achievements": "2014年四大陸選手権優勝",
+    "confirmed": "2024年10月",
+    "sources": [
+      {
+        "url": "https://www.seiko.co.jp/magazine/article/00155.html",
+        "label": "Seiko HEART BEAT Magazine（2024年10月）"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/%E7%84%A1%E8%89%AF%E5%B4%87%E4%BA%BA",
+        "label": "Wikipedia"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "id": "neko-hiroshi",
+    "name": "猫ひろし",
+    "kana": "ねこひろし",
+    "en": "Neko Hiroshi",
+    "aliases": [],
+    "genre": "お笑い芸人",
+    "status": "お笑い芸人",
+    "retired": "—",
+    "now": "マラソンランナーとして大会出場を続け、2026年8月にカンボジアのアンコールエンパイアマラソン（フル）で2位（2時間46分28秒）。12月には宇佐神宮マラソンに出場予定",
+    "affiliations": "—",
+    "achievements": "お笑い芸人。マラソンランナーとしても活動",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://x.com/cathiroshi/status/2083746864147689675",
+        "label": "猫ひろし公式X（2026年8月）"
+      },
+      {
+        "url": "https://x.com/cathiroshi/status/2128140792271360031",
+        "label": "猫ひろし公式X（2026年12月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "2000s"
   }
 ]
