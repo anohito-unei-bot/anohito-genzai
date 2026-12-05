@@ -17898,5 +17898,373 @@
         "label": "AdverTimes（2025年7月）"
       }
     ]
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [
+      "矢後太規"
+    ],
+    "id": "yago",
+    "name": "矢後",
+    "kana": "やご",
+    "en": "Yago",
+    "genre": "相撲力士",
+    "status": "大学相撲部コーチ",
+    "retired": 2026,
+    "now": "2026年9月の秋場所中に現役を引退。引退会見で、今後は母校・中央大学相撲部のコーチを務める予定と語った",
+    "achievements": "2016年にアマチュア横綱。最高位は西前頭10枚目",
+    "confirmed": "2026年9月（引退会見時点）",
+    "sources": [
+      {
+        "url": "https://www.daily.co.jp/general/2026/09/26/0020862297.shtml",
+        "label": "デイリースポーツ（2026年9月）"
+      },
+      {
+        "url": "https://kachimai.jp/article/?no=2026092600492",
+        "label": "十勝毎日新聞（2026年9月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2020s"
+  },
+  {
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "daishoho",
+    "name": "大翔鵬",
+    "kana": "だいしょうほう",
+    "en": "Daishoho",
+    "genre": "相撲力士",
+    "status": "引退（一般の方）",
+    "retired": 2026,
+    "now": "2026年2月に現役を引退（日本相撲協会発表）",
+    "achievements": "最高位は前頭9枚目、幕内在位9場所",
+    "confirmed": "2026年2月（引退発表）",
+    "sources": [
+      {
+        "url": "https://hochi.news/articles/20260213-OHT1T51212.html",
+        "label": "スポーツ報知（2026年2月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "horie-shota",
+    "name": "堀江翔太",
+    "kana": "ほりえしょうた",
+    "en": "Shota Horie",
+    "genre": "その他のスポーツ",
+    "status": "ラグビーコーチ",
+    "retired": 2024,
+    "now": "現役時代に所属した埼玉パナソニックワイルドナイツで、2025年8月からFWコーチを務めている",
+    "achievements": "ラグビー日本代表76キャップ",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://www.nikkansports.com/sports/news/202508010000513.html",
+        "label": "日刊スポーツ（2025年8月・コーチ就任）"
+      },
+      {
+        "url": "https://www.justrugby.jp/check-it-out/2026/01/24/11595",
+        "label": "Just RUGBY（2026年1月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "aoyama-toshihiro",
+    "name": "青山敏弘",
+    "kana": "あおやまとしひろ",
+    "en": "Toshihiro Aoyama",
+    "genre": "サッカー",
+    "status": "コーチ",
+    "retired": 2024,
+    "now": "引退後はサンフレッチェ広島で指導者となり、コーチを務めている",
+    "achievements": "サンフレッチェ広島で3度のJ1優勝に貢献し、2015年にJリーグ最優秀選手（MVP）。元日本代表",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.yomiuri.co.jp/sports/soccer/worldcup/20260613-GYT1T00150/",
+        "label": "読売新聞オンライン（2026年6月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "japan-national"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "murakami-mai",
+    "name": "村上茉愛",
+    "kana": "むらかみまい",
+    "en": "Mai Murakami",
+    "genre": "体操",
+    "status": "日本体操協会 女子強化本部長",
+    "retired": "引退済み",
+    "now": "日本体操協会の体操女子強化本部長を務め、2026年10月の世界選手権では女子団体の銅メダル獲得を見届けた",
+    "achievements": "2021年東京五輪 種目別ゆか銅メダル、2021年世界選手権ゆか金メダル",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://news.infoseek.co.jp/article/cbc_3117520/",
+        "label": "CBCテレビ（Infoseekニュース・2026年11月）"
+      },
+      {
+        "url": "https://www.tbsradio.jp/articles/114436/",
+        "label": "TBSラジオ（2026年11月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2020s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "ono-shohei",
+    "name": "大野将平",
+    "kana": "おおのしょうへい",
+    "en": "Shohei Ono",
+    "genre": "柔道",
+    "status": "柔道コーチ",
+    "retired": "引退済み",
+    "now": "約2年間の英国留学を経て、旭化成柔道部のコーチを務めている。2026年11月には地元・山口で一日警察署長を務め、警察学校生に柔道を指導した",
+    "achievements": "柔道男子73kg級で五輪2連覇（2016年リオ、2021年東京）",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://news.infoseek.co.jp/article/kry_2026112703791297/",
+        "label": "KRY山口放送（Infoseekニュース・2026年11月）"
+      },
+      {
+        "url": "https://www.daily.co.jp/general/2025/12/06/0019785922.shtml",
+        "label": "デイリースポーツ（2025年12月）"
+      }
+    ],
+    "features": [
+      "retired",
+      "olympic-medal"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "doi-misaki",
+    "name": "土居美咲",
+    "kana": "どいみさき",
+    "en": "Misaki Doi",
+    "genre": "テニス",
+    "status": "著書出版",
+    "retired": 2023,
+    "now": "2026年10月に初の著書『楽しむの真意 158cmの私が世界30位になれた理由』を出版した",
+    "achievements": "世界ランキング最高30位、2016年ウィンブルドンでベスト16",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://tennismagazine.jp/magazine/detail/245",
+        "label": "テニスマガジン（2026年10月・書籍紹介）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [
+      "松本康太",
+      "西川晃啓"
+    ],
+    "id": "regular",
+    "name": "レギュラー",
+    "kana": "れぎゅらー",
+    "en": "Regular",
+    "genre": "お笑い芸人",
+    "status": "介護芸人",
+    "retired": "現役",
+    "now": "レクリエーション介護士などの資格を取り、全国の介護施設を回ってお笑いと介護を組み合わせたレクリエーション活動や講演を行っている",
+    "achievements": "「あるある探検隊」のリズムネタで人気を集めた",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://www.chunichi.co.jp/article/1333001",
+        "label": "中日新聞（2026年10月）"
+      },
+      {
+        "url": "https://kaigo-postseven.com/227744",
+        "label": "介護ポストセブン（2026年）"
+      }
+    ],
+    "features": [
+      "ippatsu",
+      "career-change"
+    ],
+    "era": "2000s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "",
+    "affiliations": "—",
+    "aliases": [],
+    "id": "miyahara-satoko",
+    "name": "宮原知子",
+    "kana": "みやはらさとこ",
+    "en": "Satoko Miyahara",
+    "genre": "フィギュアスケート",
+    "status": "プロスケーター",
+    "retired": 2022,
+    "now": "プロスケーターとしてアイスショーに出演。2026年5月の「Fantasy on Ice 2026」ではフラメンコダンサーのSIROCOとの共演演目を披露した",
+    "achievements": "全日本選手権4連覇、2018年平昌五輪4位",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://sports.yahoo.co.jp/column/detail/2026060400002-spnavi",
+        "label": "スポーツナビ（2026年6月）"
+      },
+      {
+        "url": "https://deepedgeplus.kyodonews.jp/ice-show/177664/",
+        "label": "Deep Edge Plus（2026年5月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "モーニング娘。",
+    "affiliations": "モーニング娘。",
+    "aliases": [],
+    "id": "ogata-haruna",
+    "name": "尾形春水",
+    "kana": "おがたはるな",
+    "en": "Haruna Ogata",
+    "genre": "アイドル",
+    "status": "プロデューサー",
+    "retired": 2018,
+    "now": "2026年秋にアイドルや俳優を育てるプロジェクト「FULL HOUSE PROJECT」を立ち上げ、プロデューサーとして活動している",
+    "achievements": "モーニング娘。の元メンバー（12期）",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.asahi.com/articles/ASVCF3QMWVCFPTIL018M.html",
+        "label": "朝日新聞（2026年11月）"
+      },
+      {
+        "url": "https://maitsumedia.com/4647/",
+        "label": "アイドルメディアMAITSU（2026年）"
+      }
+    ],
+    "features": [
+      "morning-musume",
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "group": "アンジュルム",
+    "affiliations": "アンジュルム",
+    "aliases": [],
+    "id": "wada-ayaka",
+    "name": "和田彩花",
+    "kana": "わだあやか",
+    "en": "Ayaka Wada",
+    "genre": "アイドル",
+    "status": "ミュージシャン",
+    "retired": 2019,
+    "now": "2023年に東京とパリでオルタナティヴ・バンド「LOLOET」を結成し音楽活動を行うほか、2026年は前橋国際芸術祭のアンバサダーを務めた",
+    "achievements": "アンジュルム（旧スマイレージ）の元リーダー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://www.tobu.co.jp/monthly/interview/202611.html",
+        "label": "東武鉄道「マンスリーとーぶ」（2026年11月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s"
   }
 ]
