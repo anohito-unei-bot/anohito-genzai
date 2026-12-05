@@ -12975,5 +12975,455 @@
       "tv-nostalgia"
     ],
     "era": "2000s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "ishii-takashi",
+    "name": "石井貴",
+    "kana": "いしいたかし",
+    "en": "Takashi Ishii",
+    "now": "楽天の育成投手コーチ（2027年）を務めている",
+    "achievements": "西武の先発右腕として活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711370/",
+        "label": "BASEBALL KING（楽天2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "koike-masaaki",
+    "name": "小池正晃",
+    "kana": "こいけまさあき",
+    "en": "Masaaki Koike",
+    "now": "中日の一軍打撃走塁コーチ（2027年）を務めている",
+    "achievements": "横浜・中日で外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712635/",
+        "label": "BASEBALL KING（中日2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "tanaka-hiroyasu",
+    "name": "田中浩康",
+    "kana": "たなかひろやす",
+    "en": "Hiroyasu Tanaka",
+    "now": "DeNAの一軍ベンチコーチ（2027年）を務めている",
+    "achievements": "ヤクルトの二塁手として活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711964/",
+        "label": "BASEBALL KING（DeNA2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "kawada-yusuke",
+    "name": "河田雄祐",
+    "kana": "かわだゆうすけ",
+    "en": "Yusuke Kawada",
+    "now": "DeNAの一軍外野守備走塁兼ベースコーチ（2027年）を務めている",
+    "achievements": "広島・西武で外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711964/",
+        "label": "BASEBALL KING（DeNA2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "kato-takeshi",
+    "name": "加藤健",
+    "kana": "かとうたけし",
+    "en": "Takeshi Kato",
+    "now": "DeNAの一軍バッテリーコーチ（2027年）を務めている",
+    "achievements": "巨人で長く捕手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711964/",
+        "label": "BASEBALL KING（DeNA2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "atsuzawa-kazuyuki",
+    "name": "厚澤和幸",
+    "kana": "あつざわかずゆき",
+    "en": "Kazuyuki Atsuzawa",
+    "now": "オリックスの一軍投手コーチ（2027年）を務めている",
+    "achievements": "日本ハムで投手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712095/",
+        "label": "BASEBALL KING（オリックス2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "kondo-kazuki",
+    "name": "近藤一樹",
+    "kana": "こんどうかずき",
+    "en": "Kazuki Kondo",
+    "now": "オリックスの二軍投手コーチ（2027年）を務めている",
+    "achievements": "近鉄・オリックス・ヤクルトでプレー、2018年最優秀中継ぎ",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712095/",
+        "label": "BASEBALL KING（オリックス2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "yamasaki-katsuki",
+    "name": "山崎勝己",
+    "kana": "やまさきかつき",
+    "en": "Katsuki Yamasaki",
+    "now": "オリックスの一軍バッテリーコーチ兼ディフェンス担当（2027年）を務めている",
+    "achievements": "ソフトバンク・オリックスで捕手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712095/",
+        "label": "BASEBALL KING（オリックス2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "kagiya-yohei",
+    "name": "鍵谷陽平",
+    "kana": "かぎやようへい",
+    "en": "Yohei Kagiya",
+    "now": "日本ハムの投手コーチ補佐兼投手コーディネーター補佐（2027年）を務めている",
+    "achievements": "日本ハム・巨人でリリーフとして活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712051/",
+        "label": "BASEBALL KING（日本ハム2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "doi-yoshihiro",
+    "name": "土肥義弘",
+    "kana": "どいよしひろ",
+    "en": "Yoshihiro Doi",
+    "now": "西武のファーム投手チーフコーチ（2027年）を務めている",
+    "achievements": "西武・横浜で左腕投手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711435/",
+        "label": "BASEBALL KING（西武2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "watanabe-tomoo",
+    "name": "渡辺智男",
+    "kana": "わたなべともお",
+    "en": "Tomoo Watanabe",
+    "now": "西武のファーム投手コーチ（2027年）を務めている",
+    "achievements": "1985年夏の甲子園で伊野商を優勝に導いたエース、西武で最優秀防御率",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711435/",
+        "label": "BASEBALL KING（西武2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2000s",
+    "status": "コーチ",
+    "id": "akada-shogo",
+    "name": "赤田将吾",
+    "kana": "あかだしょうご",
+    "en": "Shogo Akada",
+    "now": "西武のファーム外野守備・走塁コーチ（2027年）を務めている",
+    "achievements": "西武・オリックス・日本ハムで外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711435/",
+        "label": "BASEBALL KING（西武2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "2010s",
+    "status": "コーチ",
+    "id": "enoki-daiki",
+    "name": "榎田大樹",
+    "kana": "えのきだだいき",
+    "en": "Daiki Enoki",
+    "now": "西武のファーム投手コーチ（2027年）を務めている",
+    "achievements": "阪神・西武で左腕投手として活躍",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/711435/",
+        "label": "BASEBALL KING（西武2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "muramatsu-arihito",
+    "name": "村松有人",
+    "kana": "むらまつありひと",
+    "en": "Arihito Muramatsu",
+    "now": "ソフトバンクの一軍野手チーフコーチ（2027年）を務めている",
+    "achievements": "ダイエーで1996年盗塁王",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712035/",
+        "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
+      }
+    ]
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "aliases": [],
+    "affiliations": "—",
+    "genre": "野球",
+    "retired": "引退済み",
+    "features": [
+      "retired"
+    ],
+    "era": "1990s",
+    "status": "コーチ",
+    "id": "ogoshi-motoi",
+    "name": "大越基",
+    "kana": "おおこしもとい",
+    "en": "Motoi Ogoshi",
+    "now": "ソフトバンクの三軍監督（2027年）を務めている",
+    "achievements": "仙台育英で甲子園準優勝、ダイエーで投手・外野手としてプレー",
+    "confirmed": "2026年",
+    "sources": [
+      {
+        "url": "https://baseballking.jp/ns/712035/",
+        "label": "BASEBALL KING（ソフトバンク2027年コーチ陣）"
+      }
+    ]
   }
 ]
