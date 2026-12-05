@@ -19241,5 +19241,449 @@
         "label": "クランクイン!（2025年3月）"
       }
     ]
+  },
+  {
+    "group": "Berryz工房",
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "Berryz工房",
+    "id": "shimizu-saki",
+    "name": "清水佐紀",
+    "kana": "しみずさき",
+    "en": "Saki Shimizu",
+    "genre": "アイドル",
+    "status": "芸能界引退",
+    "retired": 2021,
+    "now": "2021年11月末で所属事務所との専属マネージメント契約を終え、芸能界を引退した",
+    "achievements": "Berryz工房のキャプテン",
+    "confirmed": "2021年3月（引退発表時点）",
+    "sources": [
+      {
+        "url": "https://www.oricon.co.jp/news/2186141/",
+        "label": "オリコンニュース（2021年3月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "Berryz工房",
+    "featured": false,
+    "private": true,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "Berryz工房",
+    "id": "tokunaga-chinami",
+    "name": "徳永千奈美",
+    "kana": "とくながちなみ",
+    "en": "Chinami Tokunaga",
+    "genre": "アイドル",
+    "status": "芸能活動終了（一般の方）",
+    "retired": 2015,
+    "now": "2015年3月のBerryz工房の無期限活動停止後、芸能活動を再開していない",
+    "achievements": "Berryz工房の元メンバー",
+    "confirmed": "2026年6月",
+    "sources": [
+      {
+        "url": "https://www.oricon.co.jp/news/2462949/full/",
+        "label": "オリコンニュース（2026年6月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2000s"
+  },
+  {
+    "group": "Berryz工房",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "Berryz工房",
+    "id": "sudo-maasa",
+    "name": "須藤茉麻",
+    "kana": "すどうまあさ",
+    "en": "Maasa Sudo",
+    "genre": "アイドル",
+    "status": "芸能活動",
+    "retired": "現役",
+    "now": "夏焼雅・熊井友理奈とともに、2027年3月21日に「Berryz工房 Special Live 2027」を開くことが発表された",
+    "achievements": "Berryz工房のメンバー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://up-front-create.com/event/4e81a1871f41b84caaf18b1884786716463294825d3887d0b78af3314b9af220/",
+        "label": "アップフロントクリエイト公式（2026年11月）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "Berryz工房",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "Berryz工房、Buono!",
+    "id": "natsuyaki-miyabi",
+    "name": "夏焼雅",
+    "kana": "なつやきみやび",
+    "en": "Miyabi Natsuyaki",
+    "genre": "アイドル",
+    "status": "フリーで芸能活動",
+    "retired": "現役",
+    "now": "2026年4月末でアップフロントクリエイトを退所し、5月から個人で活動。ライブやイベント、番組MC、アパレルブランドのプロデュースのほか、2026年7月から自身がプロデュースするアイドルのオーディションを始めた",
+    "achievements": "Berryz工房のサブキャプテン、Buono!のメンバー。Berryz工房として2007年のNHK紅白歌合戦に初出場",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://miyabiroom0825.com/profile",
+        "label": "夏焼雅オフィシャルサイト（2026年確認）"
+      },
+      {
+        "url": "https://www.entamealive.com/news/55885/",
+        "label": "エンタメアライブ（2026年6月）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "℃-ute",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "℃-ute",
+    "id": "yajima-maimi",
+    "name": "矢島舞美",
+    "kana": "やじままいみ",
+    "en": "Maimi Yajima",
+    "genre": "アイドル",
+    "status": "俳優",
+    "retired": "現役",
+    "now": "俳優として舞台に出演。2026年11〜12月には宅間孝行作・演出のタクフェス第14弾『北の島から』に華蓮役で出演した",
+    "achievements": "℃-uteのリーダー",
+    "confirmed": "2026年10月",
+    "sources": [
+      {
+        "url": "https://bezzy.jp/2026/10/92081/",
+        "label": "Bezzy（2026年10月）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "℃-ute",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "なっきぃ"
+    ],
+    "affiliations": "℃-ute",
+    "id": "nakajima-saki",
+    "name": "中島早貴",
+    "kana": "なかじまさき",
+    "en": "Saki Nakajima",
+    "genre": "アイドル",
+    "status": "芸能活動再開",
+    "retired": "現役",
+    "now": "語学と環境問題の勉強のための海外留学で2021年末から芸能活動を休止していたが、2026年2月に「中島早貴バースデーイベント2026-お久しぶりのBirthday Partyへようこそ-」を開いた",
+    "achievements": "℃-uteの元メンバー",
+    "confirmed": "2026年2月",
+    "sources": [
+      {
+        "url": "https://www.oricon.co.jp/news/2210282/full/",
+        "label": "オリコンニュース（2021年10月）"
+      },
+      {
+        "url": "https://www.upfc.jp/m-line/news_detail.php?@uid=P3tTAdsBIqKNpV6g",
+        "label": "M-line club公式ファンクラブ（2026年2月）"
+      }
+    ],
+    "features": [],
+    "era": "2010s"
+  },
+  {
+    "group": "Berryz工房",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "Berryz工房",
+    "id": "kumai-yurina",
+    "name": "熊井友理奈",
+    "kana": "くまいゆりな",
+    "en": "Yurina Kumai",
+    "genre": "アイドル",
+    "status": "芸能活動",
+    "retired": "現役",
+    "now": "須藤茉麻・夏焼雅とともに、2027年3月21日に「Berryz工房 Special Live 2027」を開くことが発表された",
+    "achievements": "Berryz工房のメンバー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://up-front-create.com/event/4e81a1871f41b84caaf18b1884786716463294825d3887d0b78af3314b9af220/",
+        "label": "アップフロントクリエイト公式（2026年11月）"
+      }
+    ],
+    "features": [],
+    "era": "2000s"
+  },
+  {
+    "group": "アイドリング!!!",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "アイドリング!!!",
+    "id": "endo-mai",
+    "name": "遠藤舞",
+    "kana": "えんどうまい",
+    "en": "Mai Endo",
+    "genre": "アイドル",
+    "status": "ボイストレーナー",
+    "retired": 2017,
+    "now": "2017年末で芸能界を引退し、ボイストレーナーとして現役のアイドルや歌手にも歌唱指導を行っている",
+    "achievements": "アイドリング!!!の元リーダー",
+    "confirmed": "2026年8月",
+    "sources": [
+      {
+        "url": "https://www.oricon.co.jp/news/2096505/full/",
+        "label": "オリコンニュース（2017年8月）"
+      },
+      {
+        "url": "https://www.nikkansports.com/entertainment/news/202608200000794.html",
+        "label": "日刊スポーツ（2026年8月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "でんぱ組.inc",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "でんぱ組.inc",
+    "id": "furukawa-mirin",
+    "name": "古川未鈴",
+    "kana": "ふるかわみりん",
+    "en": "Mirin Furukawa",
+    "genre": "アイドル",
+    "status": "MC・タレント",
+    "retired": "—",
+    "now": "でんぱ組.incは2025年1月の幕張イベントホール公演で活動を終えた。2026年はアイドルと1対1で対談するビデオポッドキャスト番組「ONE IDOL」のMCを務めている",
+    "achievements": "でんぱ組.incの元メンバー",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://thetv.jp/news/detail/1462246/",
+        "label": "WEBザテレビジョン（2026年11月）"
+      },
+      {
+        "url": "https://realsound.jp/2025/01/post-1880604.html",
+        "label": "Real Sound（2025年1月）"
+      }
+    ],
+    "features": [],
+    "era": "2010s"
+  },
+  {
+    "group": "でんぱ組.inc",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [
+      "えいたそ"
+    ],
+    "affiliations": "でんぱ組.inc",
+    "id": "naruse-eimi",
+    "name": "成瀬瑛美",
+    "kana": "なるせえいみ",
+    "en": "Eimi Naruse",
+    "genre": "アイドル",
+    "status": "作家・タレント",
+    "retired": "グループ卒業",
+    "now": "ファンタジア文庫からデビュー作『迷子な星たちへアンコール！』を出し、2026年12月に発売記念のトークショー・サイン会の開催が発表された",
+    "achievements": "でんぱ組.incの元メンバー",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://www.chiba-tv.com/plus/detail/2026122285159",
+        "label": "チバテレ＋プラス／ラノベニュースオンライン（2026年12月）"
+      }
+    ],
+    "features": [
+      "career-change"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "soeda-go",
+    "name": "添田豪",
+    "kana": "そえだごう",
+    "en": "Go Soeda",
+    "genre": "テニス",
+    "status": "日本代表監督",
+    "retired": 2022,
+    "now": "2022年10月の全日本選手権を最後に現役を引退。2023年からデビスカップ男子日本代表監督を務め、2026年11月に2027年も続投することが決まった（就任5年目）",
+    "achievements": "シングルス世界ランキング最高47位",
+    "confirmed": "2026年11月",
+    "sources": [
+      {
+        "url": "https://godai.gr.jp/deviscup-gosoeda-godai/",
+        "label": "GODAIグループ（2026年11月）"
+      },
+      {
+        "url": "https://www.nikkansports.com/sports/news/202210280000769.html",
+        "label": "日刊スポーツ（2022年10月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "dosho-sara",
+    "name": "土性沙羅",
+    "kana": "どしょうさら",
+    "en": "Sara Dosho",
+    "genre": "レスリング",
+    "status": "指導者",
+    "retired": "引退済み",
+    "now": "2025年4月から母校・至学館大学レスリング部のコーチとして後輩を指導している",
+    "achievements": "2016年リオデジャネイロ五輪 女子69kg級金メダル",
+    "confirmed": "2026年1月",
+    "sources": [
+      {
+        "url": "https://asutsuna.jp/sara_dosho/531/",
+        "label": "アスツナ（2026年1月）"
+      },
+      {
+        "url": "https://wrestling-spirits.jp/2025/06/06/267975/",
+        "label": "レスリング・スピリッツ（2025年6月）"
+      }
+    ],
+    "features": [
+      "olympic-medal"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "東芝ブレイブルーパス東京",
+    "id": "ono-hitoshi",
+    "name": "大野均",
+    "kana": "おおのひとし",
+    "en": "Hitoshi Ono",
+    "genre": "その他のスポーツ",
+    "status": "チームアンバサダー",
+    "retired": 2020,
+    "now": "2020年に現役を引退。東芝ブレイブルーパス東京の2026-27シーズン新体制でもアンバサダーに名を連ね、2026年12月には日本ラグビー協会の創立100周年記念式典に登壇した",
+    "achievements": "ラグビー日本代表98キャップ（引退時の歴代最多）、2007年から3大会連続でW杯出場",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://newsdig.tbs.co.jp/articles/-/3134222?page=2",
+        "label": "TBS NEWS DIG（2026年12月）"
+      },
+      {
+        "url": "https://league-one.jp/news/6072",
+        "label": "ジャパンラグビー リーグワン公式（2026年7月）"
+      },
+      {
+        "url": "https://www.daily.co.jp/general/2020/05/19/0013352986.shtml",
+        "label": "デイリースポーツ（2020年5月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
+  },
+  {
+    "group": "",
+    "featured": false,
+    "private": false,
+    "deceased": null,
+    "updated": "2026-12-06",
+    "added": "2026-12-06",
+    "aliases": [],
+    "affiliations": "—",
+    "id": "mihara-mai",
+    "name": "三原舞依",
+    "kana": "みはらまい",
+    "en": "Mai Mihara",
+    "genre": "フィギュアスケート",
+    "status": "プロスケーター",
+    "retired": 2026,
+    "now": "現役を引退し、プロスケーターとしてアイスショーに出るための練習を続けながら、フィギュアスケート教室の手伝いもしている",
+    "achievements": "四大陸選手権優勝2回、グランプリファイナル優勝1回",
+    "confirmed": "2026年12月",
+    "sources": [
+      {
+        "url": "https://dot.asahi.com/articles/-/299234?page=1",
+        "label": "AERA DIGITAL（2026年12月）"
+      }
+    ],
+    "features": [
+      "retired"
+    ],
+    "era": "2010s"
   }
 ]
